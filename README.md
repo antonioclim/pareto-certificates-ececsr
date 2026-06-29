@@ -6,7 +6,7 @@ The kit reproduces the synthetic computational checks, certificate diagnostics a
 
 ## Version status
 
-Version 1.1.0 is the final ECECSR reproducibility archive associated with the manuscript submission. The immutable Zenodo version DOI is https://doi.org/10.5281/zenodo.21037655. The source repository is https://github.com/antonioclim/pareto-certificates-ececsr and the versioned GitHub release is https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0.
+Version 1.1.0 is the final ECECSR reproducibility archive associated with the manuscript submission. The immutable Zenodo version DOI is https://doi.org/10.5281/zenodo.21037654. The source repository is https://github.com/antonioclim/pareto-certificates-ececsr and the versioned GitHub release is https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0.
 
 ## Licence and permitted use
 
@@ -83,7 +83,7 @@ The fresh figure files will be written to `reproduced_figures/`. To intentionall
 
 Please cite the exact versioned Zenodo record associated with this release:
 
-Clim, A. (2026). *Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models: companion Python verification kit* (Version 1.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21037655.
+Clim, A. (2026). *Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models: companion Python verification kit* (Version 1.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21037654.
 
 The source repository for the release is https://github.com/antonioclim/pareto-certificates-ececsr; the versioned GitHub release is https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0.
 

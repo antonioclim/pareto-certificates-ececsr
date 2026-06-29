@@ -25,7 +25,7 @@ Custom proprietary research-reproducibility licence; see `LICENSE.txt`.
 - Related manuscript: Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models, ECECSR submission package.
 - GitHub repository: https://github.com/antonioclim/pareto-certificates-ececsr
 - GitHub release: https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0
-- Zenodo DOI: https://doi.org/10.5281/zenodo.21037655
+- Zenodo DOI: https://doi.org/10.5281/zenodo.21037654
 
 ## Notes for deposit
 Verify before final submission that the Zenodo record version, GitHub release tag `v1.1.0`, `CITATION.cff`, `pyproject.toml`, `README.md`, `REPRODUCE.md`, `MANIFEST.md` and the manuscript all use the same final title, version, DOI and release URL.

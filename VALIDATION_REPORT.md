@@ -34,4 +34,4 @@ The kit contains synthetic instances only. No personal data, institutional data,
 
 ## DOI status
 
-The final manuscript, cover letter and author statements use the immutable Zenodo version DOI https://doi.org/10.5281/zenodo.21037655 and the GitHub release URL https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0.
+The final manuscript, cover letter and author statements use the immutable Zenodo version DOI https://doi.org/10.5281/zenodo.21037654 and the GitHub release URL https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0.
