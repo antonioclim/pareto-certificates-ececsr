@@ -1,6 +1,6 @@
 # Release notes for v1.1.0
 
-Zenodo version DOI: https://doi.org/10.5281/zenodo.21037655
+Zenodo version DOI: https://doi.org/10.5281/zenodo.21037654
 GitHub release URL: https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0
 
 This release supports the ECECSR-oriented manuscript "Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models".
@@ -27,4 +27,4 @@ python scripts/check_integrity.py
 
 ## DOI note
 
-The DOI in the manuscript and cover letter is the immutable Zenodo version DOI for this release: https://doi.org/10.5281/zenodo.21037655.
+The DOI in the manuscript and cover letter is the immutable Zenodo version DOI for this release: https://doi.org/10.5281/zenodo.21037654.
