@@ -21,8 +21,8 @@
     "Python",
     "reproducibility"
   ],
-  "notes": "Custom proprietary research-reproducibility licence; see LICENSE.txt in the archive. The immutable Zenodo version DOI is https://doi.org/10.5281/zenodo.21037655. The source repository is https://github.com/antonioclim/pareto-certificates-ececsr and the GitHub release is https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0.",
-  "doi": "10.5281/zenodo.21037655",
+  "notes": "Custom proprietary research-reproducibility licence; see LICENSE.txt in the archive. The immutable Zenodo version DOI is https://doi.org/10.5281/zenodo.21037654. The source repository is https://github.com/antonioclim/pareto-certificates-ececsr and the GitHub release is https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0.",
+  "doi": "10.5281/zenodo.21037654",
   "related_identifiers": [
     {
       "relation": "isSupplementTo",
