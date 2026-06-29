@@ -1,0 +1,14 @@
+[project]
+name = "pareto-certificates-ececsr-reproducibility-kit"
+version = "1.1.0"
+description = "Companion Python verification kit for reproducible Pareto-efficiency certificates in finite multi-criteria economic decision models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Proprietary Research-Reproducibility Licence v1.0"}
+authors = [{name = "Antonio Clim", email = "antonio.clim@csie.ase.ro"}]
+keywords = ["multi-objective optimisation", "Pareto efficiency", "certificates", "delayed constraint generation"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
