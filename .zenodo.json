@@ -1,0 +1,38 @@
+{
+  "title": "Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models: companion Python verification kit",
+  "upload_type": "software",
+  "description": "Companion kit reproducing synthetic computational checks for an ECECSR-oriented manuscript on reproducible Pareto-efficiency certificates in finite multi-criteria economic decision models. The archive contains no personal, institutional or third-party research data.",
+  "creators": [
+    {
+      "name": "Clim, Antonio",
+      "orcid": "0000-0003-4745-0431",
+      "affiliation": "Department of Economic Informatics and Cybernetics, Bucharest University of Economic Studies"
+    }
+  ],
+  "version": "1.1.0",
+  "keywords": [
+    "multi-objective optimisation",
+    "multi-criteria decision models",
+    "Pareto efficiency",
+    "optimality certificates",
+    "scalarisation",
+    "augmented Chebyshev scalarisation",
+    "delayed constraint generation",
+    "Python",
+    "reproducibility"
+  ],
+  "notes": "Custom proprietary research-reproducibility licence; see LICENSE.txt in the archive. The immutable Zenodo version DOI is https://doi.org/10.5281/zenodo.21037655. The source repository is https://github.com/antonioclim/pareto-certificates-ececsr and the GitHub release is https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0.",
+  "doi": "10.5281/zenodo.21037655",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0",
+      "scheme": "url"
+    },
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/antonioclim/pareto-certificates-ececsr",
+      "scheme": "url"
+    }
+  ]
+}
