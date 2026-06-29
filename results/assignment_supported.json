@@ -1,0 +1,245 @@
+[
+  {
+    "size": 10,
+    "seed": 1,
+    "median_ms": 2.953,
+    "repeats_ms": [
+      11.327,
+      2.843,
+      2.798,
+      3.307,
+      2.953,
+      2.641,
+      3.012
+    ],
+    "certified": true,
+    "reason": "verified_by_separation",
+    "claim": "pareto_efficient",
+    "iters": 3,
+    "lam": [
+      0.7736797246280143,
+      0.22632027537198574
+    ],
+    "separator_value": 0.0,
+    "strict_gap": null,
+    "stability_radius": null,
+    "master_margin": 9.474076922935494,
+    "witness": null
+  },
+  {
+    "size": 10,
+    "seed": 2,
+    "median_ms": 0.025,
+    "repeats_ms": [
+      0.044,
+      0.04,
+      0.036,
+      0.024,
+      0.025,
+      0.025,
+      0.024
+    ],
+    "certified": true,
+    "reason": "verified_by_separation",
+    "claim": "pareto_efficient",
+    "iters": 1,
+    "lam": [
+      0.5,
+      0.5
+    ],
+    "separator_value": 0.0,
+    "strict_gap": null,
+    "stability_radius": null,
+    "master_margin": null,
+    "witness": null
+  },
+  {
+    "size": 10,
+    "seed": 3,
+    "median_ms": 4.597,
+    "repeats_ms": [
+      4.5,
+      4.736,
+      4.639,
+      4.799,
+      4.158,
+      4.597,
+      4.458
+    ],
+    "certified": true,
+    "reason": "verified_by_separation",
+    "claim": "pareto_efficient",
+    "iters": 4,
+    "lam": [
+      0.6166674479034107,
+      0.38333255209658934
+    ],
+    "separator_value": 0.0,
+    "strict_gap": null,
+    "stability_radius": null,
+    "master_margin": 1.8827646247142837,
+    "witness": null
+  },
+  {
+    "size": 20,
+    "seed": 1,
+    "median_ms": 0.028,
+    "repeats_ms": [
+      0.056,
+      0.035,
+      0.029,
+      0.027,
+      0.026,
+      0.028,
+      0.027
+    ],
+    "certified": true,
+    "reason": "verified_by_separation",
+    "claim": "pareto_efficient",
+    "iters": 1,
+    "lam": [
+      0.5,
+      0.5
+    ],
+    "separator_value": 0.0,
+    "strict_gap": null,
+    "stability_radius": null,
+    "master_margin": null,
+    "witness": null
+  },
+  {
+    "size": 20,
+    "seed": 2,
+    "median_ms": 4.707,
+    "repeats_ms": [
+      4.67,
+      4.707,
+      4.498,
+      4.603,
+      4.735,
+      4.989,
+      6.484
+    ],
+    "certified": true,
+    "reason": "verified_by_separation",
+    "claim": "pareto_efficient",
+    "iters": 4,
+    "lam": [
+      0.5950033126983024,
+      0.4049966873016976
+    ],
+    "separator_value": 0.0,
+    "strict_gap": null,
+    "stability_radius": null,
+    "master_margin": 3.4767375659603204,
+    "witness": null
+  },
+  {
+    "size": 20,
+    "seed": 3,
+    "median_ms": 0.029,
+    "repeats_ms": [
+      0.054,
+      0.035,
+      0.031,
+      0.029,
+      0.029,
+      0.029,
+      0.028
+    ],
+    "certified": true,
+    "reason": "verified_by_separation",
+    "claim": "pareto_efficient",
+    "iters": 1,
+    "lam": [
+      0.5,
+      0.5
+    ],
+    "separator_value": 0.0,
+    "strict_gap": null,
+    "stability_radius": null,
+    "master_margin": null,
+    "witness": null
+  },
+  {
+    "size": 40,
+    "seed": 1,
+    "median_ms": 4.55,
+    "repeats_ms": [
+      4.55,
+      4.136,
+      4.597,
+      4.289,
+      4.847,
+      4.529,
+      4.596
+    ],
+    "certified": true,
+    "reason": "verified_by_separation",
+    "claim": "pareto_efficient",
+    "iters": 4,
+    "lam": [
+      0.708072704993337,
+      0.29192729500666303
+    ],
+    "separator_value": 0.0,
+    "strict_gap": null,
+    "stability_radius": null,
+    "master_margin": 17.746682566879525,
+    "witness": null
+  },
+  {
+    "size": 40,
+    "seed": 2,
+    "median_ms": 7.887,
+    "repeats_ms": [
+      7.383,
+      7.319,
+      7.998,
+      8.683,
+      7.35,
+      8.313,
+      7.887
+    ],
+    "certified": true,
+    "reason": "verified_by_separation",
+    "claim": "pareto_efficient",
+    "iters": 6,
+    "lam": [
+      0.6148643481349104,
+      0.3851356518650896
+    ],
+    "separator_value": 0.0,
+    "strict_gap": null,
+    "stability_radius": null,
+    "master_margin": 0.5976758634963533,
+    "witness": null
+  },
+  {
+    "size": 40,
+    "seed": 3,
+    "median_ms": 7.659,
+    "repeats_ms": [
+      7.659,
+      7.981,
+      7.948,
+      7.525,
+      7.268,
+      7.707,
+      7.574
+    ],
+    "certified": true,
+    "reason": "verified_by_separation",
+    "claim": "pareto_efficient",
+    "iters": 6,
+    "lam": [
+      0.581406774335058,
+      0.41859322566494195
+    ],
+    "separator_value": 0.0,
+    "strict_gap": null,
+    "stability_radius": null,
+    "master_margin": 1.0263692262707265,
+    "witness": null
+  }
+]
