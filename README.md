@@ -2,6 +2,8 @@
 
 **Antonio Clim** · Version **1.2.0**
 
+[![DOI 10.5281/zenodo.25233881](https://zenodo.org/badge/DOI/10.5281/zenodo.25233881.svg)](https://doi.org/10.5281/zenodo.25233881)
+
 How much would prices have to change for a particular bid to win or tie? A buyer screens bids for capacity and price, then minimises the sum of the quoted price and the cost of delivery time at a common non-negative daily rate. Each quoted price can move independently by up to the same amount. The buyer reapplies the price ceiling after these changes. The calculation measures sensitivity to joint price changes in a synthetic catalogue.
 
 ## Why an extra cent matters
@@ -41,6 +43,8 @@ The [numerical search](src/pareto_certificates/search.py) always returns `certif
 3. For the fixed implicit models, [the independent verifier](scripts/verify_witnesses.py) records a verified decision, regenerated domain and exact normalised weights. The [assignment duals](evidence/verified.json) can be checked without an optimiser. Knapsack verification recomputes an optimum.
 
 ## Citation, provenance and rights
+
+To reproduce the calculations, download [version 1.2.0 from Zenodo](https://doi.org/10.5281/zenodo.25233881) or export [Git tag `v1.2.0`](https://github.com/antonioclim/pareto-certificates-ececsr/tree/v1.2.0). If you use `main`, record the full commit hash.
 
 See [CITATION.md](CITATION.md) and [CITATION.cff](CITATION.cff) for citation details, the [release notes](RELEASE_NOTES.md) for changes and [RIGHTS.md](RIGHTS.md) for the scope of the MIT and CC BY 4.0 licences.
 

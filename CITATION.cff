@@ -9,6 +9,10 @@ authors:
   affiliation: Department of Economic Informatics and Cybernetics, Bucharest University of Economic Studies
   email: antonio.clim@csie.ase.ro
 version: 1.2.0
+date-released: '2026-12-15'
+doi: 10.5281/zenodo.25233881
+commit: 9389c7cba06c8193d2260564707b995ecf8e8e8d
+url: https://zenodo.org/records/25233881
 repository-code: https://github.com/antonioclim/pareto-certificates-ececsr
 keywords:
 - multi-objective optimisation
