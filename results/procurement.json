@@ -1,0 +1,442 @@
+{
+  "A_domain_comparison": {
+    "K0_mu_0": {
+      "gap": "1",
+      "minimisers": [
+        "A"
+      ],
+      "scores": {
+        "A": "15/2",
+        "B": "17/2",
+        "D": "9",
+        "E": "17/2"
+      },
+      "verdict": "certifiedParetoEfficient"
+    },
+    "V_mu_0": {
+      "gap": "-3/2",
+      "minimisers": [
+        "C"
+      ],
+      "scores": {
+        "A": "15/2",
+        "B": "17/2",
+        "C": "6",
+        "D": "9",
+        "E": "17/2"
+      },
+      "verdict": "notCertifiedByThisCertificate"
+    },
+    "V_mu_1": {
+      "gap": "0",
+      "minimisers": [
+        "A",
+        "B",
+        "E"
+      ],
+      "scores": {
+        "A": "15/2",
+        "B": "15/2",
+        "C": "8",
+        "D": "8",
+        "E": "15/2"
+      },
+      "verdict": "certifiedParetoEfficient"
+    },
+    "V_mu_3/4": {
+      "gap": "0",
+      "minimisers": [
+        "A",
+        "C"
+      ],
+      "scores": {
+        "A": "15/2",
+        "B": "31/4",
+        "C": "15/2",
+        "D": "33/4",
+        "E": "31/4"
+      },
+      "verdict": "certifiedParetoEfficient"
+    },
+    "V_mu_7/8": {
+      "gap": "1/8",
+      "minimisers": [
+        "A"
+      ],
+      "scores": {
+        "A": "15/2",
+        "B": "61/8",
+        "C": "31/4",
+        "D": "65/8",
+        "E": "61/8"
+      },
+      "verdict": "certifiedParetoEfficient"
+    },
+    "V_mu_interval": {
+      "lower_inclusive": "3/4",
+      "rival_minus_A_affine_in_mu": {
+        "B": {
+          "intercept": "1",
+          "slope": -1
+        },
+        "C": {
+          "intercept": "-3/2",
+          "slope": 2
+        },
+        "D": {
+          "intercept": "3/2",
+          "slope": -1
+        },
+        "E": {
+          "intercept": "1",
+          "slope": -1
+        }
+      },
+      "upper_inclusive": "1"
+    },
+    "V_without_multipliers": {
+      "lower": "2/5",
+      "supported": false,
+      "upper": "-1"
+    },
+    "weights": [
+      "1/2",
+      "1/2"
+    ]
+  },
+  "B_on_K0": {
+    "certified": false,
+    "conditional_claim": "weak_pareto",
+    "given_weight": {
+      "weights": [
+        "1/4",
+        "3/4"
+      ],
+      "winner": "B"
+    },
+    "given_weight_solves": 1,
+    "proposed": true,
+    "search_calls": 2,
+    "search_claim": null,
+    "search_trace": [
+      {
+        "weights": [
+          "1/2",
+          "1/2"
+        ],
+        "winner": "A"
+      },
+      {
+        "weights": [
+          "0",
+          "1"
+        ],
+        "winner": "B"
+      }
+    ],
+    "verified_on_K0": {
+      "days": {
+        "A": 5,
+        "B": 1,
+        "D": 4,
+        "E": 6
+      },
+      "gap_days": "3",
+      "verdict": "certifiedParetoEfficient"
+    }
+  },
+  "D_on_K0": {
+    "Delta0": 3,
+    "delta": "5/9",
+    "gap": "5/18",
+    "r": [
+      9,
+      0
+    ],
+    "rho": "5/54",
+    "scores": {
+      "A": "10/3",
+      "B": "104/27",
+      "D": "55/18",
+      "E": "110/27"
+    },
+    "search_calls": 2,
+    "search_reason": "finite_witness_refusal",
+    "search_trace": [
+      {
+        "weights": [
+          "1/2",
+          "1/2"
+        ],
+        "winner": "A"
+      },
+      {
+        "weights": [
+          "0",
+          "1"
+        ],
+        "winner": "B"
+      }
+    ],
+    "verdict": "certifiedParetoEfficient",
+    "w": [
+      "4/9",
+      "5/9"
+    ]
+  },
+  "D_purchasing_rules": {
+    "D_vs_A_minimum_v": "4000",
+    "D_vs_B_maximum_v": "2000/3",
+    "costs_at_switch_EUR": {
+      "A": "17500",
+      "B": "17500",
+      "D": "20000",
+      "E": "20000"
+    },
+    "crossings_and_samples_EUR_per_day": {
+      "0": [
+        "A"
+      ],
+      "1000": [
+        "A"
+      ],
+      "1000/3": [
+        "A"
+      ],
+      "1250": [
+        "A"
+      ],
+      "1500": [
+        "A",
+        "B"
+      ],
+      "2000/3": [
+        "A"
+      ],
+      "2500/3": [
+        "A"
+      ],
+      "2750": [
+        "B"
+      ],
+      "4000": [
+        "B"
+      ],
+      "4001": [
+        "B"
+      ]
+    },
+    "geometric_benchmark": {
+      "A_share": "3/4",
+      "B_share": "1/4",
+      "admissible_award": false,
+      "days": 4,
+      "price_EUR": 11500
+    },
+    "hard_budget_minimise_days": [
+      {
+        "fastest": [],
+        "from_EUR_inclusive": 0,
+        "to_EUR_exclusive": 10000
+      },
+      {
+        "fastest": [
+          "A"
+        ],
+        "from_EUR_inclusive": 10000,
+        "to_EUR_exclusive": 11000
+      },
+      {
+        "fastest": [
+          "A"
+        ],
+        "from_EUR_inclusive": 11000,
+        "to_EUR_exclusive": 14000
+      },
+      {
+        "fastest": [
+          "D"
+        ],
+        "from_EUR_inclusive": 14000,
+        "to_EUR_exclusive": 16000
+      },
+      {
+        "fastest": [
+          "B"
+        ],
+        "from_EUR_inclusive": 16000,
+        "to_EUR_exclusive": null
+      }
+    ],
+    "linear_rule": "Minimise price in EUR plus v times days, v >= 0",
+    "minimising_v_EUR_per_day": "1500",
+    "minimum_D_excess_EUR": "2500"
+  },
+  "K0": [
+    "A",
+    "B",
+    "D",
+    "E"
+  ],
+  "V": {
+    "A": {
+      "days": 5,
+      "g": 0,
+      "lots": 10,
+      "price": 10
+    },
+    "B": {
+      "days": 1,
+      "g": -1,
+      "lots": 11,
+      "price": 16
+    },
+    "C": {
+      "days": 4,
+      "g": 2,
+      "lots": 8,
+      "price": 8
+    },
+    "D": {
+      "days": 4,
+      "g": -1,
+      "lots": 11,
+      "price": 14
+    },
+    "E": {
+      "days": 6,
+      "g": -1,
+      "lots": 11,
+      "price": 11
+    }
+  },
+  "capacity_rule": "g = 10 - available lots <= 0",
+  "case": "Synthetic single-supplier procurement",
+  "coding_and_capacity": {
+    "C_capacity_10_original_scales": {
+      "eligible": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "front": [
+        "B",
+        "C"
+      ]
+    },
+    "coded_bids": {
+      "A": [
+        0,
+        1
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "D": [
+        1,
+        1
+      ],
+      "E": [
+        0,
+        1
+      ]
+    },
+    "coded_front": [
+      "A",
+      "B",
+      "E"
+    ],
+    "mean_thresholds": [
+      "12750",
+      "4"
+    ],
+    "minimise_both": true,
+    "original_front": [
+      "A",
+      "B",
+      "D"
+    ],
+    "rule": "0 below the eligible mean, 1 at or above the mean",
+    "units": [
+      "EUR",
+      "days"
+    ]
+  },
+  "direct_and_linear_on_K0": {
+    "A": {
+      "dominators": [],
+      "efficient": true,
+      "price_weight_interval": {
+        "lower": "2/5",
+        "supported": true,
+        "upper": "1"
+      },
+      "rivals_compared": 3
+    },
+    "B": {
+      "dominators": [],
+      "efficient": true,
+      "price_weight_interval": {
+        "lower": "0",
+        "supported": true,
+        "upper": "2/5"
+      },
+      "rivals_compared": 3
+    },
+    "D": {
+      "dominators": [],
+      "efficient": true,
+      "price_weight_interval": {
+        "lower": "3/5",
+        "supported": false,
+        "upper": "1/5"
+      },
+      "rivals_compared": 3
+    },
+    "E": {
+      "dominators": [
+        "A"
+      ],
+      "efficient": false,
+      "price_weight_interval": {
+        "better_at_all_weights": "A",
+        "supported": false
+      },
+      "rivals_compared": 3
+    }
+  },
+  "kit_version": "1.2.0",
+  "objectives_minimised": [
+    "contract price (EUR thousands)",
+    "delivery (days)"
+  ],
+  "strictly_increasing_scale": {
+    "days_to_score": {
+      "1": 1,
+      "4": 2,
+      "5": 5,
+      "6": 6
+    },
+    "efficient_bids": [
+      "A",
+      "B",
+      "D"
+    ],
+    "price_in_thousands_plus_1.5_times_score": {
+      "A": "35/2",
+      "B": "35/2",
+      "D": "17",
+      "E": "20"
+    },
+    "unique_minimum": "D"
+  },
+  "verification": {
+    "Chebyshev_parameter_cross_check_absolute_tolerance": 1e-12,
+    "exact_calculation": "Integer bids and rational scalarisations",
+    "search_tolerance": 1e-09,
+    "tie_break": "First eligible bid in catalogue order"
+  }
+}

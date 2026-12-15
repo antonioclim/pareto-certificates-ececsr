@@ -1,0 +1,112 @@
+{
+  "counts": {
+    "cases": 52080,
+    "masks_projected_once_per_profile": 48372,
+    "profiles": 6720,
+    "slope_0_at_minimum": 51999,
+    "slope_1_without_minimum": 81
+  },
+  "examples": {
+    "ABDE": [
+      {
+        "attained": true,
+        "cap": 14000,
+        "infimum": "0",
+        "right_derivative": "0"
+      },
+      {
+        "attained": true,
+        "cap": 15000,
+        "infimum": "0",
+        "right_derivative": "0"
+      },
+      {
+        "attained": true,
+        "cap": 15750,
+        "infimum": "0",
+        "right_derivative": "0"
+      },
+      {
+        "attained": false,
+        "cap": 16000,
+        "infimum": "0",
+        "right_derivative": "1"
+      },
+      {
+        "attained": false,
+        "cap": 16500,
+        "infimum": "500",
+        "right_derivative": "1"
+      },
+      {
+        "attained": false,
+        "cap": 16750,
+        "infimum": "750",
+        "right_derivative": "1"
+      },
+      {
+        "attained": true,
+        "cap": 17250,
+        "infimum": "1250",
+        "right_derivative": "0"
+      },
+      {
+        "attained": true,
+        "cap": 18000,
+        "infimum": "1250",
+        "right_derivative": "0"
+      }
+    ],
+    "ABDEG": [
+      {
+        "attained": true,
+        "cap": 14000,
+        "infimum": "0",
+        "right_derivative": "0"
+      },
+      {
+        "attained": false,
+        "cap": 15000,
+        "infimum": "0",
+        "right_derivative": "1"
+      },
+      {
+        "attained": true,
+        "cap": 15750,
+        "infimum": "750",
+        "right_derivative": "0"
+      },
+      {
+        "attained": true,
+        "cap": 16000,
+        "infimum": "750",
+        "right_derivative": "0"
+      },
+      {
+        "attained": true,
+        "cap": 16500,
+        "infimum": "750",
+        "right_derivative": "0"
+      },
+      {
+        "attained": false,
+        "cap": 16750,
+        "infimum": "750",
+        "right_derivative": "1"
+      },
+      {
+        "attained": true,
+        "cap": 17250,
+        "infimum": "1250",
+        "right_derivative": "0"
+      },
+      {
+        "attained": true,
+        "cap": 18000,
+        "infimum": "1250",
+        "right_derivative": "0"
+      }
+    ]
+  },
+  "ordered_case_sha256": "192ec213f97e65722ecf4ed20d9676c8263516e65416813682259d93d381206d"
+}

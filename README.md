@@ -1,92 +1,47 @@
-# Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models: companion Python verification kit
+# Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models
 
-This archive is the version 1.1.0 companion reproducibility kit for Antonio Clim's ECECSR-oriented manuscript **Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models**.
+**Antonio Clim** · Version **1.2.0**
 
-The kit reproduces the synthetic computational checks, certificate diagnostics and Figure 1 used by the manuscript. It is an audit and verification package. It is not a multi-objective optimiser, it does not compute full Pareto frontiers except in deliberately small diagnostic controls and it contains no real-world, personal, institutional or third-party research data.
+How much would prices have to change for a particular bid to win or tie? A buyer screens bids for capacity and price, then minimises the sum of the quoted price and the cost of delivery time at a common non-negative daily rate. Each quoted price can move independently by up to the same amount. The buyer reapplies the price ceiling after these changes. The calculation measures sensitivity to joint price changes in a synthetic catalogue.
 
-## Version status
+## Why an extra cent matters
 
-Version 1.1.0 is the final ECECSR reproducibility archive associated with the manuscript submission. The immutable Zenodo version DOI is https://doi.org/10.5281/zenodo.21037654. The source repository is https://github.com/antonioclim/pareto-certificates-ececsr and the versioned GitHub release is https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0.
+For bid D in the catalogue with G, a ceiling of €16,500 gives a minimum adjustment of €750. Raising the ceiling to €16,750 leaves the infimum at €750 but makes it unattainable. At exactly €750, rival B still meets the new ceiling. Together, B and A rule out every non-negative daily rate for D. An extra cent allows B to cross the ceiling. The smallest feasible adjustment on a cent grid is then €750.01 at a rate of €2,500 per day.
 
-## Licence and permitted use
+From the root of a clean copy of the full distribution, check the file inventory and verify the two examples with Python 3.11 or later. These commands use only the standard library.
 
-This repository is not open-source software. It is released under the **Proprietary Research-Reproducibility Licence v1.0**. The code may be inspected and run locally solely for scholarly evaluation and reproduction of the results reported in the associated manuscript. Redistribution, modification, republication, sublicensing, commercial use, incorporation into other software, derivative works, model-training use and automated benchmark-mining use are not permitted without prior written permission from the copyright holder. See `LICENSE.txt` for the binding licence text.
+~~~sh
+python -I -B verify.py
+python -B -S src/pareto_certificates/price_verify.py price/examples/plusG_16500_trusted.json price/examples/plusG_16500_proof.json
+python -B -S src/pareto_certificates/price_verify.py price/examples/plusG_16750_trusted.json price/examples/plusG_16750_proof.json
+~~~
 
-## Contents
+Both records give `"infimum": "750"`. The value of `attained` changes from `true` to `false` and `minimum_on_grid` changes from `"750"` to `"75001/100"`. The supplied catalogues illustrate the file format. To assess a new claim, obtain an independent copy of the ordered catalogue from its custodian.
 
-- `src/pareto_certificates/core.py` - linear certificate verification, Pareto diagnostics, strict-gap stability and augmented Chebyshev finite-image certificates.
-- `src/pareto_certificates/search.py` - LP-based delayed constraint generation with weak and strict modes.
-- `src/pareto_certificates/fractional.py` - candidate-relative Dinkelbach-style parametric certificate for ratio objectives.
-- `src/pareto_certificates/instances.py` - synthetic bi-objective knapsack and assignment instances, exact separation oracles and small-instance enumeration utilities.
-- `experiments/` - scripts that reproduce the computational diagnostics.
-- `tests/` - property and metamorphic tests tied to the mathematical statements.
-- `figures/` - source and archived output for Figure 1.
-- `results/` - archived reference JSON outputs used by the manuscript.
-- `.github/workflows/reproduce.yml` - optional GitHub Actions workflow for tests, reproduction and integrity checks.
-- `reproduced_results/` - default location for fresh experiment outputs created by reproduction runs; this directory is intentionally not included in the release archive.
-- `reproduced_figures/` - default location for freshly regenerated figure files; this directory is intentionally not included in the release archive.
+- Open the [interactive price explorer](figures/price_explorer.html) locally and select the catalogue with G.
+- Use the [price guide](price/README.md) to construct a profile, inspect the binding rivals or verify a certificate.
+- Follow the [reproduction guide](REPRODUCE.md) to run the experiments, tests and figure comparisons. The [evidence map](MANIFEST.md) connects the calculations to the corresponding sections of the article.
+- Consult the [supplementary proofs](research/README.md) and [validation report](VALIDATION_REPORT.md) for the assumptions, counterexamples and limits of the checks.
 
-## Installation
+## Interpreting a search
 
-A recent Python 3.10+ environment is recommended. This release was validated under Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, pytest 9.0.2 and Matplotlib 3.10.8.
+The [numerical search](src/pareto_certificates/search.py) always returns `certified=False` and `claim=None`. The search status determines which checks to make next.
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-pip install -r requirements-figures.txt
-```
+| Result | Interpretation and next check |
+|---|---|
+| `proposed=True` and `reason=candidate_by_separation` | `conditional_claim` records what would follow under the oracle assumptions. Verify feasibility, data and a global minimum at the proposed weights. A strict claim based on a gap also needs a verified comparison excluding the selected decision. |
+| `reason=finite_witness_refusal` | The returned inequalities rule out linear support when the penalty multipliers are zero. Check the original costs and domain membership of each rival. The candidate may still be efficient. |
+| Repeated cut, exhausted budget, unconfirmed margin or solver failure | The result is inconclusive. An incomplete pool can omit a binding competitor. |
+| Failure of a strict test at given weights | Another choice of weights may yield a positive gap. |
 
-On Windows PowerShell, activate the environment with:
+## Three ways to verify a claim
 
-```powershell
-.venv\Scripts\Activate.ps1
-```
+1. Given the complete set of feasible two-criterion images, `certify_explicit_support(Y, i0)` constructs the closed supporting interval exactly, checks a rational choice against every row and returns a scoped claim or at most two rival indices. A zero-weight tie can yield weak efficiency for a dominated decision. The optional `include_dominator=True` requests an explicit dominating row when one exists.
+2. For a given comparison table and fixed parameters, `check_linear_certificate` and `check_chebyshev_certificate` use the exact rational values of binary64 inputs. Each constraint with a positive multiplier must bind at the feasible candidate. The linear gap excludes the selected decision. The Chebyshev gap excludes every decision with the selected image. Both depend on the comparison domain supplied by the caller.
+3. For the fixed implicit models, [the independent verifier](scripts/verify_witnesses.py) records a verified decision, regenerated domain and exact normalised weights. The [assignment duals](evidence/verified.json) can be checked without an optimiser. Knapsack verification recomputes an optimum.
 
-## Validation
+## Citation, provenance and rights
 
-Run the tests and integrity check:
+See [CITATION.md](CITATION.md) and [CITATION.cff](CITATION.cff) for citation details, the [release notes](RELEASE_NOTES.md) for changes and [RIGHTS.md](RIGHTS.md) for the scope of the MIT and CC BY 4.0 licences.
 
-```bash
-python -m pytest tests -q
-python scripts/check_integrity.py
-```
-
-Reproduce the synthetic experiments without altering the archived reference results:
-
-```bash
-python experiments/run_all.py
-python scripts/validate_reproduction.py
-```
-
-The fresh outputs will be written to `reproduced_results/`. To intentionally overwrite or redirect outputs, set `PARETO_CERT_RESULTS_DIR`.
-
-Regenerate Figure 1 without altering the archived reference figure:
-
-```bash
-python figures/make_fig1.py
-```
-
-The fresh figure files will be written to `reproduced_figures/`. To intentionally overwrite or redirect figure outputs, set `PARETO_CERT_FIGURE_DIR`.
-
-## Main technical components
-
-1. verification of finite linear/Lagrangian certificates over declared verification domains;
-2. distinction between weak and strict certificate modes;
-3. augmented Chebyshev certification on full finite objective images;
-4. stability-radius checks based on strict certificate gaps;
-5. candidate-relative fractional-objective checks;
-6. delayed constraint-generation certificate search on synthetic bi-objective knapsack and assignment instances;
-7. reproducibility checks for JSON result files and Figure 1 generation.
-
-## Citation
-
-Please cite the exact versioned Zenodo record associated with this release:
-
-Clim, A. (2026). *Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models: companion Python verification kit* (Version 1.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21037654.
-
-The source repository for the release is https://github.com/antonioclim/pareto-certificates-ececsr; the versioned GitHub release is https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0.
-
-## Contact
-
-Antonio Clim - `antonio.clim@csie.ase.ro` - ORCID `0000-0003-4745-0431`.
+The [Zenodo deposit for version 1.1.0](https://doi.org/10.5281/zenodo.21039178) and the [GitHub release for version 1.1.0](https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0) are earlier distributions. Their downloadable archives differ in checksums and citation metadata. The [provenance record](metadata/provenance.json) distinguishes the two archives and records their corresponding commits. The historical records here serve only as comparators. The terms of the earlier distributions remain unchanged. The [earlier preprint](https://doi.org/10.21203/rs.3.rs-10071871/v1) has a separate identifier.

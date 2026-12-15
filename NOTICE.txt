@@ -1,7 +1,7 @@
-This archive is the computational reproducibility kit accompanying the manuscript "Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models".
+Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models
+Companion Python verification kit, version 1.2.0
+Copyright (c) 2026 Antonio Clim
 
-The archive contains synthetic instances only. It contains no personal data, no survey data, no institutional data and no third-party proprietary research data.
+The experimental inputs are synthetic. The archive contains no records about human participants. The author supplies institutional contact details for scholarly correspondence.
 
-The archive does not redistribute NumPy, SciPy, pytest, Matplotlib or any other third-party dependency. These packages are listed as dependencies and must be installed separately under their own licences.
-
-The code is not released as open-source software. It is made available for scholarly inspection and reproduction of the associated manuscript's reported results under the Proprietary Research-Reproducibility Licence v1.0.
+The original software is available under the MIT licence in LICENSE.txt. The accompanying original research materials are available under CC BY 4.0 as set out in RIGHTS.md. The licences apply to different parts of the distribution. Users install external dependencies separately under their own terms.

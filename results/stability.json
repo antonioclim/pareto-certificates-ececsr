@@ -1,6 +1,39 @@
 {
-  "gamma": 6.199999999999989,
-  "stability_radius": 3.0999999999999943,
+  "kit_version": "1.2.0",
+  "domain": {
+    "model": "knapsack",
+    "size": 12,
+    "generator_seed": 2,
+    "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+    "capacity": 212,
+    "sha256": "d63b96ffc85e051686f21370d3a0c7f50b86db44e05204a7a4895fa71fb0bc3e"
+  },
+  "tolerance": 1e-10,
+  "x0": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+  ],
+  "f0": [
+    -427.0,
+    -312.0
+  ],
+  "seed": 2,
+  "feasible_decisions": 2078,
+  "perturbation_seed": 7,
+  "gamma": 6.200000000000001,
+  "gamma_binary_exact": "3490289711212135/562949953421312",
+  "stability_radius": 3.1000000000000005,
+  "epsilon": 3.0690000000000004,
   "trials": 1000,
   "survived": 1000,
   "failed": 0,

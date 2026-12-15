@@ -1,0 +1,564 @@
+{
+  "grid": {
+    "counts": {
+      "attained": 51999,
+      "cases": 52080,
+      "different_witnesses": 3100,
+      "profiles": 6720,
+      "records_verified": 104160,
+      "rivals_0": 33532,
+      "rivals_1": 17963,
+      "rivals_2": 585,
+      "unattained": 81
+    },
+    "ordered_case_sha256": "192ec213f97e65722ecf4ed20d9676c8263516e65416813682259d93d381206d",
+    "tick": "1/12"
+  },
+  "rejected": {
+    "F_legitimate_new_context_old_maths": "global-rate",
+    "cap": "external-context",
+    "capacity": "external-context",
+    "capacity_fraction": "integer",
+    "catalogue": "external-context",
+    "change_unneeded_rival": "external-context",
+    "demand_bool": "integer",
+    "drop_excluded": "external-context",
+    "drop_rival": "external-context",
+    "duplicate_key": "duplicate-key",
+    "empty": "absent-witness",
+    "empty_id": "id",
+    "extra": "keys",
+    "extra_rival": "witness-shape",
+    "fixed_list": "rule",
+    "flag_int": "boundary",
+    "hash": "internal-digest",
+    "inactive": "witness-id",
+    "irreducible_required": "noncanonical-rational",
+    "lattice": "lattice",
+    "machine_int64": "global-rate",
+    "machine_int8": "global-rate",
+    "missing_rate": "keys",
+    "negative": "rational-type",
+    "nested_duplicate": "duplicate-key",
+    "noncanonical_rate": "noncanonical-rational",
+    "nonfinite": "constant",
+    "off_catalogue": "target-ineligible",
+    "off_grid": "off-grid",
+    "order": "external-context",
+    "order_witness": "order",
+    "overclaim": "witness-ineligible",
+    "quantum": "external-context",
+    "radius_float": "rational-type",
+    "rate": "global-rate",
+    "rate_bool": "rational-type",
+    "repeat": "witness-id",
+    "rows_missing": "rows",
+    "same_id": "duplicate-id",
+    "scale": "external-context",
+    "self": "witness-id",
+    "single_fast": "lower-bound",
+    "single_slow": "too-slow",
+    "status": "global-rate",
+    "tick_zero": "domain",
+    "trailing_nul": "id",
+    "underclaim": "open-witness",
+    "unrehashed": "internal-digest",
+    "unsupported_currency": "units",
+    "wrong_target": "external-context",
+    "wrong_version": "scheme"
+  },
+  "scenarios": [
+    {
+      "attained": true,
+      "cap": 14000,
+      "catalogue": "ABCDE",
+      "infimum": "0",
+      "lower": [],
+      "minimum_on_grid": "0",
+      "rate": "4000"
+    },
+    {
+      "attained": true,
+      "cap": 15999,
+      "catalogue": "ABCDE",
+      "infimum": "0",
+      "lower": [],
+      "minimum_on_grid": "0",
+      "rate": "4000"
+    },
+    {
+      "attained": false,
+      "cap": 16000,
+      "catalogue": "ABCDE",
+      "infimum": "0",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1/100",
+      "rate": "4000"
+    },
+    {
+      "attained": false,
+      "cap": 16500,
+      "catalogue": "ABCDE",
+      "infimum": "500",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "50001/100",
+      "rate": "3000"
+    },
+    {
+      "attained": false,
+      "cap": 16750,
+      "catalogue": "ABCDE",
+      "infimum": "750",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "75001/100",
+      "rate": "2500"
+    },
+    {
+      "attained": true,
+      "cap": 17250,
+      "catalogue": "ABCDE",
+      "infimum": "1250",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1250",
+      "rate": "1500"
+    },
+    {
+      "attained": true,
+      "cap": 17625,
+      "catalogue": "ABCDE",
+      "infimum": "1250",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1250",
+      "rate": "1500"
+    },
+    {
+      "attained": true,
+      "cap": 20000,
+      "catalogue": "ABCDE",
+      "infimum": "1250",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1250",
+      "rate": "1500"
+    },
+    {
+      "attained": true,
+      "cap": 14000,
+      "catalogue": "plusF",
+      "infimum": "0",
+      "lower": [],
+      "minimum_on_grid": "0",
+      "rate": "5000"
+    },
+    {
+      "attained": true,
+      "cap": 15999,
+      "catalogue": "plusF",
+      "infimum": "0",
+      "lower": [],
+      "minimum_on_grid": "0",
+      "rate": "5000"
+    },
+    {
+      "attained": false,
+      "cap": 16000,
+      "catalogue": "plusF",
+      "infimum": "0",
+      "lower": [
+        "B",
+        "F"
+      ],
+      "minimum_on_grid": "1/100",
+      "rate": "5000"
+    },
+    {
+      "attained": false,
+      "cap": 16500,
+      "catalogue": "plusF",
+      "infimum": "500",
+      "lower": [
+        "B",
+        "F"
+      ],
+      "minimum_on_grid": "50001/100",
+      "rate": "4000"
+    },
+    {
+      "attained": false,
+      "cap": 16750,
+      "catalogue": "plusF",
+      "infimum": "750",
+      "lower": [
+        "B",
+        "F"
+      ],
+      "minimum_on_grid": "75001/100",
+      "rate": "3500"
+    },
+    {
+      "attained": false,
+      "cap": 17250,
+      "catalogue": "plusF",
+      "infimum": "1250",
+      "lower": [
+        "B",
+        "F"
+      ],
+      "minimum_on_grid": "125001/100",
+      "rate": "2500"
+    },
+    {
+      "attained": true,
+      "cap": 17625,
+      "catalogue": "plusF",
+      "infimum": "1625",
+      "lower": [
+        "B",
+        "F"
+      ],
+      "minimum_on_grid": "1625",
+      "rate": "1750"
+    },
+    {
+      "attained": true,
+      "cap": 20000,
+      "catalogue": "plusF",
+      "infimum": "1625",
+      "lower": [
+        "B",
+        "F"
+      ],
+      "minimum_on_grid": "1625",
+      "rate": "1750"
+    },
+    {
+      "attained": true,
+      "cap": 14000,
+      "catalogue": "plusG",
+      "infimum": "0",
+      "lower": [],
+      "minimum_on_grid": "0",
+      "rate": "4000"
+    },
+    {
+      "attained": true,
+      "cap": 15999,
+      "catalogue": "plusG",
+      "infimum": "750",
+      "lower": [
+        "G",
+        "A"
+      ],
+      "minimum_on_grid": "750",
+      "rate": "2500"
+    },
+    {
+      "attained": true,
+      "cap": 16000,
+      "catalogue": "plusG",
+      "infimum": "750",
+      "lower": [
+        "G",
+        "A"
+      ],
+      "minimum_on_grid": "750",
+      "rate": "2500"
+    },
+    {
+      "attained": true,
+      "cap": 16500,
+      "catalogue": "plusG",
+      "infimum": "750",
+      "lower": [
+        "G",
+        "A"
+      ],
+      "minimum_on_grid": "750",
+      "rate": "2500"
+    },
+    {
+      "attained": false,
+      "cap": 16750,
+      "catalogue": "plusG",
+      "infimum": "750",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "75001/100",
+      "rate": "2500"
+    },
+    {
+      "attained": true,
+      "cap": 17250,
+      "catalogue": "plusG",
+      "infimum": "1250",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1250",
+      "rate": "1500"
+    },
+    {
+      "attained": true,
+      "cap": 17625,
+      "catalogue": "plusG",
+      "infimum": "1250",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1250",
+      "rate": "1500"
+    },
+    {
+      "attained": true,
+      "cap": 20000,
+      "catalogue": "plusG",
+      "infimum": "1250",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1250",
+      "rate": "1500"
+    },
+    {
+      "attained": true,
+      "cap": 14000,
+      "catalogue": "plusH15",
+      "infimum": "0",
+      "lower": [],
+      "minimum_on_grid": "0",
+      "rate": "4000"
+    },
+    {
+      "attained": true,
+      "cap": 15999,
+      "catalogue": "plusH15",
+      "infimum": "0",
+      "lower": [],
+      "minimum_on_grid": "0",
+      "rate": "4000"
+    },
+    {
+      "attained": false,
+      "cap": 16000,
+      "catalogue": "plusH15",
+      "infimum": "0",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1/100",
+      "rate": "4000"
+    },
+    {
+      "attained": false,
+      "cap": 16500,
+      "catalogue": "plusH15",
+      "infimum": "500",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "50001/100",
+      "rate": "3000"
+    },
+    {
+      "attained": false,
+      "cap": 16750,
+      "catalogue": "plusH15",
+      "infimum": "750",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "75001/100",
+      "rate": "2500"
+    },
+    {
+      "attained": true,
+      "cap": 17250,
+      "catalogue": "plusH15",
+      "infimum": "1250",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1250",
+      "rate": "1500"
+    },
+    {
+      "attained": true,
+      "cap": 17625,
+      "catalogue": "plusH15",
+      "infimum": "1250",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1250",
+      "rate": "1500"
+    },
+    {
+      "attained": true,
+      "cap": 20000,
+      "catalogue": "plusH15",
+      "infimum": "1250",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1250",
+      "rate": "1500"
+    },
+    {
+      "attained": true,
+      "cap": 14000,
+      "catalogue": "plusH20",
+      "infimum": "0",
+      "lower": [],
+      "minimum_on_grid": "0",
+      "rate": "4000"
+    },
+    {
+      "attained": true,
+      "cap": 15999,
+      "catalogue": "plusH20",
+      "infimum": "0",
+      "lower": [],
+      "minimum_on_grid": "0",
+      "rate": "4000"
+    },
+    {
+      "attained": false,
+      "cap": 16000,
+      "catalogue": "plusH20",
+      "infimum": "0",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1/100",
+      "rate": "4000"
+    },
+    {
+      "attained": false,
+      "cap": 16500,
+      "catalogue": "plusH20",
+      "infimum": "500",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "50001/100",
+      "rate": "3000"
+    },
+    {
+      "attained": false,
+      "cap": 16750,
+      "catalogue": "plusH20",
+      "infimum": "750",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "75001/100",
+      "rate": "2500"
+    },
+    {
+      "attained": true,
+      "cap": 17250,
+      "catalogue": "plusH20",
+      "infimum": "1250",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1250",
+      "rate": "1500"
+    },
+    {
+      "attained": true,
+      "cap": 17625,
+      "catalogue": "plusH20",
+      "infimum": "1250",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1250",
+      "rate": "1500"
+    },
+    {
+      "attained": true,
+      "cap": 20000,
+      "catalogue": "plusH20",
+      "infimum": "1250",
+      "lower": [
+        "B",
+        "A"
+      ],
+      "minimum_on_grid": "1250",
+      "rate": "1500"
+    }
+  ],
+  "sharpness": [
+    {
+      "faster": 1,
+      "pieces": 3,
+      "probes": 3
+    },
+    {
+      "faster": 2,
+      "pieces": 5,
+      "probes": 6
+    },
+    {
+      "faster": 7,
+      "pieces": 15,
+      "probes": 21
+    },
+    {
+      "faster": 31,
+      "pieces": 63,
+      "probes": 93
+    },
+    {
+      "faster": 100,
+      "pieces": 201,
+      "probes": 300
+    },
+    {
+      "faster": 257,
+      "pieces": 515,
+      "probes": 771
+    }
+  ],
+  "stress": {
+    "catalogues": 400,
+    "joint_comparisons": 1269,
+    "rescalings": 1269,
+    "subset_checks": 956,
+    "unattained": 49
+  }
+}

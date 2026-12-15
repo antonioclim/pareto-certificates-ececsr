@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="129.37067mm" height="72.81333mm" viewBox="0 0 366.72 206.4" role="img" aria-labelledby="title desc">
+  <title id="title">Adjustment threshold for bid D with bid G</title>
+  <desc id="desc">The infimum is unattained for price caps from EUR 15,000 to below EUR 15,750 and from EUR 16,750 to below EUR 17,250. The minimum on the cent grid is EUR 750 at a cap of EUR 16,500 and EUR 750.01 at a cap of EUR 16,750.</desc>
+  <rect id="paper" x="0" y="0" width="366.72" height="206.4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+  <g id="axes">
+    <text id="ordinate" x="1.3" y="9.3" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="9.24" font-weight="bold">Adjustment per bid (€)</text>
+    <text id="catalogue" x="365.42" y="9.3" fill="#484848" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="8.88" font-weight="normal">Bids A, B, D, E and G</text>
+    <text id="abscissa" x="190.36" y="179.6" fill="#191919" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="9" font-weight="bold">Price cap reapplied after adjustment (€)</text>
+    <line id="level-0" x1="32" y1="148" x2="348.72" y2="148" stroke="#bcbcbc" stroke-width="0.6" />
+    <text id="amount-0" x="26" y="151" fill="#191919" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">0</text>
+    <line id="level-750" x1="32" y1="86.2" x2="348.72" y2="86.2" stroke="#bcbcbc" stroke-width="0.6" />
+    <text id="amount-750" x="26" y="89.2" fill="#191919" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">750</text>
+    <line id="level-1250" x1="32" y1="45" x2="348.72" y2="45" stroke="#bcbcbc" stroke-width="0.6" />
+    <text id="amount-1250" x="26" y="48" fill="#191919" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">1,250</text>
+    <line id="grid-14000" x1="32" y1="41" x2="32" y2="153" stroke="#bcbcbc" stroke-width="0.48" />
+    <text id="cap-14000" x="32" y="164" fill="#191919" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">14,000</text>
+    <line id="grid-15000" x1="111.18" y1="41" x2="111.18" y2="153" stroke="#bcbcbc" stroke-width="0.48" />
+    <text id="cap-15000" x="111.18" y="164" fill="#191919" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">15,000</text>
+    <line id="grid-15750" x1="170.565" y1="41" x2="170.565" y2="153" stroke="#bcbcbc" stroke-width="0.48" />
+    <text id="cap-15750" x="170.565" y="164" fill="#191919" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">15,750</text>
+    <line id="grid-16750" x1="249.745" y1="41" x2="249.745" y2="153" stroke="#bcbcbc" stroke-width="0.48" />
+    <text id="cap-16750" x="249.745" y="164" fill="#191919" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">16,750</text>
+    <line id="grid-17250" x1="289.335" y1="41" x2="289.335" y2="153" stroke="#bcbcbc" stroke-width="0.48" />
+    <text id="cap-17250" x="289.335" y="164" fill="#191919" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">17,250</text>
+    <line id="grid-18000" x1="348.72" y1="41" x2="348.72" y2="153" stroke="#bcbcbc" stroke-width="0.48" />
+    <text id="cap-18000" x="348.72" y="164" fill="#191919" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">18,000</text>
+  </g>
+  <g id="legend">
+    <line id="key-flat" x1="2" y1="25" x2="29" y2="25" stroke="#191919" stroke-width="1.95" />
+    <circle id="key-closed" cx="15.5" cy="25" r="2.95" stroke="#191919" stroke-width="1.24" fill="#191919" />
+    <text id="attained" x="36" y="28.1" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.76" font-weight="normal">Minimum attained</text>
+    <line id="key-rising" x1="171" y1="25" x2="198" y2="25" stroke="#484848" stroke-width="1.95" stroke-dasharray="4 2.3" />
+    <circle id="key-open" cx="184.5" cy="25" r="2.95" stroke="#191919" stroke-width="1.24" fill="#ffffff" />
+    <text id="unattained" x="205" y="28.1" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.76" font-weight="normal">Infimum unattained</text>
+  </g>
+  <g id="threshold">
+    <line id="profile-14000-15000" x1="32" y1="148" x2="111.18" y2="148" stroke="#191919" stroke-width="2.15" />
+    <line id="profile-15000-15750" x1="111.18" y1="148" x2="170.565" y2="86.2" stroke="#484848" stroke-width="2.15" stroke-dasharray="5 2.8" />
+    <line id="profile-15750-16750" x1="170.565" y1="86.2" x2="249.745" y2="86.2" stroke="#191919" stroke-width="2.15" />
+    <line id="profile-16750-17250" x1="249.745" y1="86.2" x2="289.335" y2="45" stroke="#484848" stroke-width="2.15" stroke-dasharray="5 2.8" />
+    <line id="profile-17250-18000" x1="289.335" y1="45" x2="348.72" y2="45" stroke="#191919" stroke-width="2.15" />
+  </g>
+  <g id="minimum-in-cents">
+    <rect id="backdrop-16500" x="113.95" y="48.5" width="99" height="23" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+    <rect id="backdrop-16750" x="264.745" y="99" width="96" height="27" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+    <line id="leader-16500" x1="229.95" y1="86.2" x2="214.95" y2="68.8" stroke="#484848" stroke-width="0.95" />
+    <line id="leader-16750" x1="249.745" y1="86.2" x2="263.745" y2="106" stroke="#484848" stroke-width="0.95" />
+    <text id="case-A-cap" x="209.95" y="56.7" fill="#191919" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">Cap €16,500</text>
+    <text id="case-A-minimum" x="209.95" y="68.6" fill="#191919" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="8.88" font-weight="bold">Minimum €750.00</text>
+    <text id="case-B-cap" x="266.745" y="110" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">Cap €16,750</text>
+    <text id="case-B-minimum" x="266.745" y="121.9" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.88" font-weight="bold">Minimum €750.01</text>
+    <text id="cent-grid" x="183.36" y="200.8" fill="#484848" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">Callouts give the minimum on a one-cent price grid.</text>
+  </g>
+  <g id="boundaries">
+    <circle id="cap-marker-15000" cx="111.18" cy="148" r="3.25" stroke="#191919" stroke-width="1.24" fill="#ffffff" />
+    <circle id="cap-marker-15750" cx="170.565" cy="86.2" r="3.25" stroke="#191919" stroke-width="1.24" fill="#191919" />
+    <circle id="cap-marker-16500" cx="229.95" cy="86.2" r="3.25" stroke="#191919" stroke-width="1.24" fill="#191919" />
+    <circle id="cap-marker-16750" cx="249.745" cy="86.2" r="3.25" stroke="#191919" stroke-width="1.24" fill="#ffffff" />
+    <circle id="cap-marker-17250" cx="289.335" cy="45" r="3.25" stroke="#191919" stroke-width="1.24" fill="#191919" />
+  </g>
+</svg>

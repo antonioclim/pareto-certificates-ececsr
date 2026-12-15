@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="129.37067mm" height="72.81333mm" viewBox="0 0 366.72 206.4" role="img" aria-labelledby="title desc">
+  <title id="title">Linear support with two criteria</title>
+  <desc id="desc">A feasible candidate is tested over a specified domain. An exact global comparison may confirm support. Incompatible restrictions can exclude support. A search without either proof is inconclusive.</desc>
+  <rect id="paper" x="0" y="0" width="366.72" height="206.4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+  <g id="question">
+    <rect id="question-frame" x="0.6" y="0.6" width="365.52" height="28.7" fill="#191919" stroke="#191919" stroke-width="0.72" />
+    <text id="candidate" x="183.36" y="11.9" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="8.88" font-weight="bold">Fix the feasible candidate, two criteria and the verification domain.</text>
+    <text id="weights" x="183.36" y="23.2" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="8.88" font-weight="normal">Set all multipliers to zero. Use non-negative weights summing to one.</text>
+  </g>
+  <g id="column-headings">
+    <text id="evidence" x="17.2" y="42.4" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="9.48" font-weight="bold">Evidence</text>
+    <text id="conclusion" x="180.2" y="42.4" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="9.48" font-weight="bold">Conclusion</text>
+  </g>
+  <g id="branches">
+    <line id="common-stem" x1="4.2" y1="29.3" x2="4.2" y2="182.275" stroke="#191919" stroke-width="0.96" />
+  </g>
+  <g id="confirmed">
+    <line id="confirmed-branch-stem" x1="4.2" y1="72.7" x2="12.15" y2="72.7" stroke="#191919" stroke-width="0.96" />
+    <polygon id="confirmed-branch-head" fill="#191919" points="11.35,70.15 16.35,72.7 11.35,75.25" />
+    <line id="confirmed-implication-stem" x1="161.2" y1="72.7" x2="175.15" y2="72.7" stroke="#191919" stroke-width="0.96" />
+    <polygon id="confirmed-implication-head" fill="#191919" points="174.35,70.15 179.35,72.7 174.35,75.25" />
+    <rect id="confirmed-observation" x="17" y="47.6" width="144" height="50.2" fill="#eeeeee" stroke="#484848" stroke-width="0.72" />
+    <rect id="confirmed-verdict" x="180" y="47.6" width="186.07" height="50.2" fill="#ffffff" stroke="#484848" stroke-width="0.72" />
+    <text id="confirmed-test-1" x="25" y="64.5" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">At the proposed weights,</text>
+    <text id="confirmed-test-2" x="25" y="75.7" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">no rival has a lower score</text>
+    <text id="confirmed-test-3" x="25" y="86.9" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">in the entire domain.</text>
+    <text id="confirmed-result-1" x="188" y="60.025" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.88" font-weight="bold">Linear support confirmed</text>
+    <text id="confirmed-result-2" x="188" y="70.475" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">Positive weights imply efficiency.</text>
+    <text id="confirmed-result-3" x="188" y="80.925" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">If a weight is zero, check feasible</text>
+    <text id="confirmed-result-4" x="188" y="91.375" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">ties for dominance.</text>
+  </g>
+  <g id="excluded">
+    <line id="excluded-branch-stem" x1="4.2" y1="128.3" x2="12.15" y2="128.3" stroke="#191919" stroke-width="0.96" />
+    <polygon id="excluded-branch-head" fill="#191919" points="11.35,125.75 16.35,128.3 11.35,130.85" />
+    <line id="excluded-implication-stem" x1="161.2" y1="128.3" x2="175.15" y2="128.3" stroke="#191919" stroke-width="0.96" />
+    <polygon id="excluded-implication-head" fill="#191919" points="174.35,125.75 179.35,128.3 174.35,130.85" />
+    <rect id="excluded-observation" x="17" y="103.2" width="144" height="50.2" fill="#eeeeee" stroke="#484848" stroke-width="0.72" />
+    <rect id="excluded-verdict" x="180" y="103.2" width="186.07" height="50.2" fill="#ffffff" stroke="#484848" stroke-width="0.72" />
+    <text id="excluded-test-1" x="25" y="120.1" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">One or two rivals rule out</text>
+    <text id="excluded-test-2" x="25" y="131.3" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">every admissible pair</text>
+    <text id="excluded-test-3" x="25" y="142.5" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">of weights.</text>
+    <text id="excluded-result-1" x="188" y="115.625" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.88" font-weight="bold">Linear support excluded</text>
+    <text id="excluded-result-2" x="188" y="126.075" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">This holds on the stated domain</text>
+    <text id="excluded-result-3" x="188" y="136.525" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">with zero multipliers. Test Pareto</text>
+    <text id="excluded-result-4" x="188" y="146.975" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">efficiency separately.</text>
+  </g>
+  <g id="unresolved">
+    <line id="unresolved-branch-stem" x1="4.2" y1="182.275" x2="12.15" y2="182.275" stroke="#191919" stroke-width="0.96" />
+    <polygon id="unresolved-branch-head" fill="#191919" points="11.35,179.725 16.35,182.275 11.35,184.825" />
+    <line id="unresolved-implication-stem" x1="161.2" y1="182.275" x2="175.15" y2="182.275" stroke="#191919" stroke-width="0.96" />
+    <polygon id="unresolved-implication-head" fill="#191919" points="174.35,179.725 179.35,182.275 174.35,184.825" />
+    <rect id="unresolved-observation" x="17" y="158.8" width="144" height="46.95" fill="#eeeeee" stroke="#484848" stroke-width="0.72" />
+    <rect id="unresolved-verdict" x="180" y="158.8" width="186.07" height="46.95" fill="#ffffff" stroke="#484848" stroke-width="0.72" />
+    <text id="unresolved-test-1" x="25" y="179.675" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">The search stops without</text>
+    <text id="unresolved-test-2" x="25" y="190.875" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">proof of either outcome.</text>
+    <text id="unresolved-result-1" x="188" y="174.825" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.88" font-weight="bold">Inconclusive</text>
+    <text id="unresolved-result-2" x="188" y="185.275" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">Keep the search trace. Check the</text>
+    <text id="unresolved-result-3" x="188" y="195.725" fill="#191919" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="8.64" font-weight="normal">scores and weight bounds exactly.</text>
+  </g>
+</svg>

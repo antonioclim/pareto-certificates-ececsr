@@ -1,29 +1,140 @@
 [
   {
+    "kit_version": "1.2.0",
     "seed": 3,
+    "domain": {
+      "model": "knapsack",
+      "size": 14,
+      "generator_seed": 3,
+      "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+      "capacity": 215,
+      "sha256": "3a348e071071ce81903664056fa0c967d102be07de7a5b28f36b1d30f5611acb"
+    },
+    "feasible_decisions": 8192,
     "full_image_size": 7375,
     "nondominated": 7,
     "supported": 4,
     "unsupported": 3,
+    "support_bounds": [
+      {
+        "point": [
+          -520.0,
+          -374.0
+        ],
+        "lower": "29/37",
+        "upper": "1",
+        "supported": true
+      },
+      {
+        "point": [
+          -512.0,
+          -403.0
+        ],
+        "lower": "24/37",
+        "upper": "29/37",
+        "supported": true
+      },
+      {
+        "point": [
+          -494.0,
+          -416.0
+        ],
+        "lower": "59/80",
+        "upper": "13/31",
+        "supported": false
+      },
+      {
+        "point": [
+          -476.0,
+          -430.0
+        ],
+        "lower": "15/16",
+        "upper": "3/7",
+        "supported": false
+      },
+      {
+        "point": [
+          -473.0,
+          -475.0
+        ],
+        "lower": "11/124",
+        "upper": "24/37",
+        "supported": true
+      },
+      {
+        "point": [
+          -394.0,
+          -479.0
+        ],
+        "lower": "7/41",
+        "upper": "4/83",
+        "supported": false
+      },
+      {
+        "point": [
+          -360.0,
+          -486.0
+        ],
+        "lower": "0",
+        "upper": "11/124",
+        "supported": true
+      }
+    ],
+    "selection": "first two unsupported points in lexicographic order, first binary preimage of each point",
     "linear_runs": [
       {
         "point": [
           -494.0,
           -416.0
         ],
-        "certified": false,
-        "reason": "finite_witness_refusal",
         "cuts": 2,
-        "median_ms": 3.568,
-        "repeats_ms": [
-          11.667,
-          3.568,
-          3.691,
-          3.459,
-          4.132,
-          3.085,
-          3.327
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 3,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 215,
+          "sha256": "3a348e071071ce81903664056fa0c967d102be07de7a5b28f36b1d30f5611acb"
+        },
+        "tolerance": 1e-09,
+        "x0": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
         ],
+        "f0": [
+          -494.0,
+          -416.0
+        ],
+        "certified": false,
+        "proposed": false,
+        "claim": null,
+        "conditional_claim": null,
+        "reason": "finite_witness_refusal",
+        "scope": "linear_family",
+        "iters": 2,
+        "separation_calls": 2,
+        "cuts_added": 2,
+        "lam": [
+          1.0,
+          0.0
+        ],
+        "separator_value": -26.0,
+        "strict_gap": null,
+        "stability_radius": null,
+        "master_margin": -4.4054054054054035,
         "witness": [
           [
             21.0,
@@ -33,6 +144,88 @@
             -26.0,
             42.0
           ]
+        ],
+        "witness_exact": [
+          [
+            "21",
+            "-59"
+          ],
+          [
+            "-26",
+            "42"
+          ]
+        ],
+        "trace": [
+          {
+            "lam": [
+              0.5,
+              0.5
+            ],
+            "x": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "f": [
+              -473.0,
+              -475.0
+            ],
+            "difference": [
+              21.0,
+              -59.0
+            ]
+          },
+          {
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "x": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "f": [
+              -520.0,
+              -374.0
+            ],
+            "difference": [
+              -26.0,
+              42.0
+            ]
+          }
+        ],
+        "median_ms": 2.491,
+        "repeats_ms": [
+          4.809,
+          2.473,
+          2.33,
+          2.263,
+          2.94,
+          2.491,
+          2.552
         ]
       },
       {
@@ -40,19 +233,54 @@
           -476.0,
           -430.0
         ],
-        "certified": false,
-        "reason": "finite_witness_refusal",
         "cuts": 2,
-        "median_ms": 2.953,
-        "repeats_ms": [
-          2.91,
-          3.206,
-          3.383,
-          2.957,
-          2.953,
-          2.94,
-          2.95
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 3,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 215,
+          "sha256": "3a348e071071ce81903664056fa0c967d102be07de7a5b28f36b1d30f5611acb"
+        },
+        "tolerance": 1e-09,
+        "x0": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
         ],
+        "f0": [
+          -476.0,
+          -430.0
+        ],
+        "certified": false,
+        "proposed": false,
+        "claim": null,
+        "conditional_claim": null,
+        "reason": "finite_witness_refusal",
+        "scope": "linear_family",
+        "iters": 2,
+        "separation_calls": 2,
+        "cuts_added": 2,
+        "lam": [
+          1.0,
+          0.0
+        ],
+        "separator_value": -44.0,
+        "strict_gap": null,
+        "stability_radius": null,
+        "master_margin": -12.243243243243242,
         "witness": [
           [
             3.0,
@@ -62,6 +290,88 @@
             -44.0,
             56.0
           ]
+        ],
+        "witness_exact": [
+          [
+            "3",
+            "-45"
+          ],
+          [
+            "-44",
+            "56"
+          ]
+        ],
+        "trace": [
+          {
+            "lam": [
+              0.5,
+              0.5
+            ],
+            "x": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "f": [
+              -473.0,
+              -475.0
+            ],
+            "difference": [
+              3.0,
+              -45.0
+            ]
+          },
+          {
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "x": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "f": [
+              -520.0,
+              -374.0
+            ],
+            "difference": [
+              -44.0,
+              56.0
+            ]
+          }
+        ],
+        "median_ms": 2.615,
+        "repeats_ms": [
+          2.659,
+          2.451,
+          2.576,
+          2.934,
+          2.702,
+          2.615,
+          2.556
         ]
       }
     ],
@@ -69,68 +379,323 @@
     "chebyshev_total": 3,
     "chebyshev_details": [
       {
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 3,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 215,
+          "sha256": "3a348e071071ce81903664056fa0c967d102be07de7a5b28f36b1d30f5611acb"
+        },
+        "tolerance": 1e-12,
+        "x0": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "f0": [
+          -494.0,
+          -416.0
+        ],
         "point": [
           -494.0,
           -416.0
         ],
-        "rho": 0.0019679300291545205,
-        "delta": 3.5816326530612272,
+        "r": [
+          -521.0,
+          -487.0
+        ],
+        "w": [
+          0.7244897959183673,
+          0.2755102040816327
+        ],
+        "rho": 0.001967930029154519,
+        "delta": 3.581632653061225,
         "Delta0": 910.0,
-        "rho_bound": 0.003935860058309041,
-        "cheb_gap": 3.571793002915456,
+        "rho_bound": 0.003935860058309038,
+        "cheb_gap": 3.5717930029154523,
+        "cheb_gap_binary_exact": "8235993926130982779/2305843009213693952",
         "verdict": "certifiedParetoEfficient"
       },
       {
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 3,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 215,
+          "sha256": "3a348e071071ce81903664056fa0c967d102be07de7a5b28f36b1d30f5611acb"
+        },
+        "tolerance": 1e-12,
+        "x0": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "f0": [
+          -476.0,
+          -430.0
+        ],
         "point": [
           -476.0,
           -430.0
         ],
-        "rho": 0.0009252045188936498,
-        "delta": 1.6764705882352935,
+        "r": [
+          -521.0,
+          -487.0
+        ],
+        "w": [
+          0.5588235294117647,
+          0.4411764705882352
+        ],
+        "rho": 0.0009252045188936502,
+        "delta": 1.6764705882352942,
         "Delta0": 906.0,
-        "rho_bound": 0.0018504090377872997,
-        "cheb_gap": 1.6376119984417592,
+        "rho_bound": 0.0018504090377873003,
+        "cheb_gap": 1.6376119984417608,
+        "cheb_gap_binary_exact": "7552152356822801859/4611686018427387904",
         "verdict": "certifiedParetoEfficient"
       },
       {
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 3,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 215,
+          "sha256": "3a348e071071ce81903664056fa0c967d102be07de7a5b28f36b1d30f5611acb"
+        },
+        "tolerance": 1e-12,
+        "x0": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "f0": [
+          -394.0,
+          -479.0
+        ],
         "point": [
           -394.0,
           -479.0
+        ],
+        "r": [
+          -521.0,
+          -487.0
+        ],
+        "w": [
+          0.05925925925925926,
+          0.9407407407407409
         ],
         "rho": 0.0011539603750371215,
         "delta": 2.014814814814814,
         "Delta0": 873.0,
         "rho_bound": 0.002307920750074243,
-        "cheb_gap": 2.0459717449408155,
+        "cheb_gap": 2.0459717449408164,
+        "cheb_gap_binary_exact": "4717689645120524325/2305843009213693952",
         "verdict": "certifiedParetoEfficient"
       }
     ]
   },
   {
+    "kit_version": "1.2.0",
     "seed": 4,
+    "domain": {
+      "model": "knapsack",
+      "size": 14,
+      "generator_seed": 4,
+      "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+      "capacity": 239,
+      "sha256": "007eccd426cbc0fb70ff64bb66791f966f59a99fb952e060b8220aebf13bf09e"
+    },
+    "feasible_decisions": 8192,
     "full_image_size": 7793,
     "nondominated": 10,
     "supported": 5,
     "unsupported": 5,
+    "support_bounds": [
+      {
+        "point": [
+          -606.0,
+          -385.0
+        ],
+        "lower": "8/9",
+        "upper": "1",
+        "supported": true
+      },
+      {
+        "point": [
+          -599.0,
+          -418.0
+        ],
+        "lower": "31/32",
+        "upper": "33/40",
+        "supported": false
+      },
+      {
+        "point": [
+          -598.0,
+          -449.0
+        ],
+        "lower": "13/16",
+        "upper": "8/9",
+        "supported": true
+      },
+      {
+        "point": [
+          -591.0,
+          -460.0
+        ],
+        "lower": "41/46",
+        "upper": "11/18",
+        "supported": false
+      },
+      {
+        "point": [
+          -586.0,
+          -501.0
+        ],
+        "lower": "33/113",
+        "upper": "13/16",
+        "supported": true
+      },
+      {
+        "point": [
+          -564.0,
+          -505.0
+        ],
+        "lower": "1/3",
+        "upper": "2/13",
+        "supported": false
+      },
+      {
+        "point": [
+          -532.0,
+          -509.0
+        ],
+        "lower": "25/51",
+        "upper": "1/9",
+        "supported": false
+      },
+      {
+        "point": [
+          -514.0,
+          -522.0
+        ],
+        "lower": "3/5",
+        "upper": "7/31",
+        "supported": false
+      },
+      {
+        "point": [
+          -506.0,
+          -534.0
+        ],
+        "lower": "4/31",
+        "upper": "33/113",
+        "supported": true
+      },
+      {
+        "point": [
+          -452.0,
+          -542.0
+        ],
+        "lower": "0",
+        "upper": "4/31",
+        "supported": true
+      }
+    ],
+    "selection": "first two unsupported points in lexicographic order, first binary preimage of each point",
     "linear_runs": [
       {
         "point": [
           -599.0,
           -418.0
         ],
-        "certified": false,
-        "reason": "finite_witness_refusal",
         "cuts": 2,
-        "median_ms": 3.152,
-        "repeats_ms": [
-          3.876,
-          3.411,
-          3.152,
-          3.049,
-          2.976,
-          3.183,
-          2.951
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 4,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 239,
+          "sha256": "007eccd426cbc0fb70ff64bb66791f966f59a99fb952e060b8220aebf13bf09e"
+        },
+        "tolerance": 1e-09,
+        "x0": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
         ],
+        "f0": [
+          -599.0,
+          -418.0
+        ],
+        "certified": false,
+        "proposed": false,
+        "claim": null,
+        "conditional_claim": null,
+        "reason": "finite_witness_refusal",
+        "scope": "linear_family",
+        "iters": 2,
+        "separation_calls": 2,
+        "cuts_added": 2,
+        "lam": [
+          1.0,
+          0.0
+        ],
+        "separator_value": -7.0,
+        "strict_gap": null,
+        "stability_radius": null,
+        "master_margin": -1.1176470588235325,
         "witness": [
           [
             13.0,
@@ -140,6 +705,88 @@
             -7.0,
             33.0
           ]
+        ],
+        "witness_exact": [
+          [
+            "13",
+            "-83"
+          ],
+          [
+            "-7",
+            "33"
+          ]
+        ],
+        "trace": [
+          {
+            "lam": [
+              0.5,
+              0.5
+            ],
+            "x": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "f": [
+              -586.0,
+              -501.0
+            ],
+            "difference": [
+              13.0,
+              -83.0
+            ]
+          },
+          {
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "x": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "f": [
+              -606.0,
+              -385.0
+            ],
+            "difference": [
+              -7.0,
+              33.0
+            ]
+          }
+        ],
+        "median_ms": 2.284,
+        "repeats_ms": [
+          2.91,
+          2.261,
+          2.441,
+          2.253,
+          2.267,
+          2.284,
+          2.294
         ]
       },
       {
@@ -147,19 +794,54 @@
           -591.0,
           -460.0
         ],
-        "certified": false,
-        "reason": "finite_witness_refusal",
         "cuts": 2,
-        "median_ms": 3.011,
-        "repeats_ms": [
-          2.972,
-          2.868,
-          3.181,
-          2.898,
-          3.244,
-          3.219,
-          3.011
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 4,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 239,
+          "sha256": "007eccd426cbc0fb70ff64bb66791f966f59a99fb952e060b8220aebf13bf09e"
+        },
+        "tolerance": 1e-09,
+        "x0": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
         ],
+        "f0": [
+          -591.0,
+          -460.0
+        ],
+        "certified": false,
+        "proposed": false,
+        "claim": null,
+        "conditional_claim": null,
+        "reason": "finite_witness_refusal",
+        "scope": "linear_family",
+        "iters": 2,
+        "separation_calls": 2,
+        "cuts_added": 2,
+        "lam": [
+          1.0,
+          0.0
+        ],
+        "separator_value": -15.0,
+        "strict_gap": null,
+        "stability_radius": null,
+        "master_margin": -1.764705882352943,
         "witness": [
           [
             5.0,
@@ -169,6 +851,88 @@
             -15.0,
             75.0
           ]
+        ],
+        "witness_exact": [
+          [
+            "5",
+            "-41"
+          ],
+          [
+            "-15",
+            "75"
+          ]
+        ],
+        "trace": [
+          {
+            "lam": [
+              0.5,
+              0.5
+            ],
+            "x": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "f": [
+              -586.0,
+              -501.0
+            ],
+            "difference": [
+              5.0,
+              -41.0
+            ]
+          },
+          {
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "x": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "f": [
+              -606.0,
+              -385.0
+            ],
+            "difference": [
+              -15.0,
+              75.0
+            ]
+          }
+        ],
+        "median_ms": 2.307,
+        "repeats_ms": [
+          2.252,
+          2.307,
+          2.242,
+          2.257,
+          2.421,
+          2.567,
+          2.47
         ]
       }
     ],
@@ -176,92 +940,380 @@
     "chebyshev_total": 5,
     "chebyshev_details": [
       {
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 4,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 239,
+          "sha256": "007eccd426cbc0fb70ff64bb66791f966f59a99fb952e060b8220aebf13bf09e"
+        },
+        "tolerance": 1e-12,
+        "x0": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "f0": [
+          -599.0,
+          -418.0
+        ],
         "point": [
           -599.0,
           -418.0
         ],
-        "rho": 0.0004620696283481563,
-        "delta": 0.9398496240601499,
+        "r": [
+          -607.0,
+          -543.0
+        ],
+        "w": [
+          0.9398496240601504,
+          0.06015037593984962
+        ],
+        "rho": 0.0004620696283481565,
+        "delta": 0.9398496240601504,
         "Delta0": 1017.0,
-        "rho_bound": 0.0009241392566963126,
-        "cheb_gap": 0.925987535209706,
+        "rho_bound": 0.000924139256696313,
+        "cheb_gap": 0.9259875352097057,
+        "cheb_gap_binary_exact": "8540727538729276547/9223372036854775808",
         "verdict": "certifiedParetoEfficient"
       },
       {
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 4,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 239,
+          "sha256": "007eccd426cbc0fb70ff64bb66791f966f59a99fb952e060b8220aebf13bf09e"
+        },
+        "tolerance": 1e-12,
+        "x0": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "f0": [
+          -591.0,
+          -460.0
+        ],
         "point": [
           -591.0,
           -460.0
         ],
-        "rho": 0.0003075474055493088,
-        "delta": 0.6464646464646471,
+        "r": [
+          -607.0,
+          -543.0
+        ],
+        "w": [
+          0.8383838383838385,
+          0.16161616161616163
+        ],
+        "rho": 0.0003075474055493085,
+        "delta": 0.6464646464646465,
         "Delta0": 1051.0,
-        "rho_bound": 0.0006150948110986176,
+        "rho_bound": 0.000615094811098617,
         "cheb_gap": 0.6476948360868438,
+        "cheb_gap_binary_exact": "2986965219789316111/4611686018427387904",
         "verdict": "certifiedParetoEfficient"
       },
       {
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 4,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 239,
+          "sha256": "007eccd426cbc0fb70ff64bb66791f966f59a99fb952e060b8220aebf13bf09e"
+        },
+        "tolerance": 1e-12,
+        "x0": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "f0": [
+          -564.0,
+          -505.0
+        ],
         "point": [
           -564.0,
           -505.0
         ],
-        "rho": 0.000993197750291607,
-        "delta": 2.1234567901234556,
+        "r": [
+          -607.0,
+          -543.0
+        ],
+        "w": [
+          0.46913580246913583,
+          0.5308641975308642
+        ],
+        "rho": 0.0009931977502916074,
+        "delta": 2.1234567901234565,
         "Delta0": 1069.0,
-        "rho_bound": 0.001986395500583214,
+        "rho_bound": 0.001986395500583215,
         "cheb_gap": 2.1055792306182077,
+        "cheb_gap_binary_exact": "2427567574633271241/1152921504606846976",
         "verdict": "certifiedParetoEfficient"
       },
       {
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 4,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 239,
+          "sha256": "007eccd426cbc0fb70ff64bb66791f966f59a99fb952e060b8220aebf13bf09e"
+        },
+        "tolerance": 1e-12,
+        "x0": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "f0": [
+          -532.0,
+          -509.0
+        ],
         "point": [
           -532.0,
           -509.0
         ],
-        "rho": 0.001321946963487824,
-        "delta": 2.75229357798165,
+        "r": [
+          -607.0,
+          -543.0
+        ],
+        "w": [
+          0.3119266055045872,
+          0.6880733944954128
+        ],
+        "rho": 0.0013219469634878239,
+        "delta": 2.7522935779816495,
         "Delta0": 1041.0,
-        "rho_bound": 0.002643893926975648,
+        "rho_bound": 0.0026438939269756477,
         "cheb_gap": 2.7152790630039902,
+        "cheb_gap_binary_exact": "1565251811373015101/576460752303423488",
         "verdict": "certifiedParetoEfficient"
       },
       {
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 4,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 239,
+          "sha256": "007eccd426cbc0fb70ff64bb66791f966f59a99fb952e060b8220aebf13bf09e"
+        },
+        "tolerance": 1e-12,
+        "x0": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "f0": [
+          -514.0,
+          -522.0
+        ],
         "point": [
           -514.0,
           -522.0
         ],
-        "rho": 0.0007112375533428178,
-        "delta": 1.4736842105263186,
+        "r": [
+          -607.0,
+          -543.0
+        ],
+        "w": [
+          0.1842105263157895,
+          0.8157894736842105
+        ],
+        "rho": 0.0007112375533428165,
+        "delta": 1.473684210526316,
         "Delta0": 1036.0,
-        "rho_bound": 0.0014224751066856357,
-        "cheb_gap": 1.470839260312946,
+        "rho_bound": 0.001422475106685633,
+        "cheb_gap": 1.4708392603129448,
+        "cheb_gap_binary_exact": "3391524426069644059/2305843009213693952",
         "verdict": "certifiedParetoEfficient"
       }
     ]
   },
   {
+    "kit_version": "1.2.0",
     "seed": 5,
+    "domain": {
+      "model": "knapsack",
+      "size": 14,
+      "generator_seed": 5,
+      "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+      "capacity": 209,
+      "sha256": "696f46d9a540ebcce79634f9edb21072dd1809b30b4cd2c8c43ae7e20e404284"
+    },
+    "feasible_decisions": 8192,
     "full_image_size": 5772,
     "nondominated": 5,
     "supported": 2,
     "unsupported": 3,
+    "support_bounds": [
+      {
+        "point": [
+          -550.0,
+          -324.0
+        ],
+        "lower": "43/55",
+        "upper": "1",
+        "supported": true
+      },
+      {
+        "point": [
+          -530.0,
+          -394.0
+        ],
+        "lower": "51/65",
+        "upper": "7/9",
+        "supported": false
+      },
+      {
+        "point": [
+          -514.0,
+          -407.0
+        ],
+        "lower": "89/101",
+        "upper": "13/29",
+        "supported": false
+      },
+      {
+        "point": [
+          -509.0,
+          -413.0
+        ],
+        "lower": "83/90",
+        "upper": "19/40",
+        "supported": false
+      },
+      {
+        "point": [
+          -502.0,
+          -496.0
+        ],
+        "lower": "0",
+        "upper": "43/55",
+        "supported": true
+      }
+    ],
+    "selection": "first two unsupported points in lexicographic order, first binary preimage of each point",
     "linear_runs": [
       {
         "point": [
           -530.0,
           -394.0
         ],
-        "certified": false,
-        "reason": "finite_witness_refusal",
         "cuts": 2,
-        "median_ms": 2.995,
-        "repeats_ms": [
-          4.408,
-          3.186,
-          2.995,
-          3.154,
-          2.879,
-          2.846,
-          2.911
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 5,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 209,
+          "sha256": "696f46d9a540ebcce79634f9edb21072dd1809b30b4cd2c8c43ae7e20e404284"
+        },
+        "tolerance": 1e-09,
+        "x0": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
         ],
+        "f0": [
+          -530.0,
+          -394.0
+        ],
+        "certified": false,
+        "proposed": false,
+        "claim": null,
+        "conditional_claim": null,
+        "reason": "finite_witness_refusal",
+        "scope": "linear_family",
+        "iters": 2,
+        "separation_calls": 2,
+        "cuts_added": 2,
+        "lam": [
+          1.0,
+          0.0
+        ],
+        "separator_value": -20.0,
+        "strict_gap": null,
+        "stability_radius": null,
+        "master_margin": -0.36363636363635976,
         "witness": [
           [
             28.0,
@@ -271,6 +1323,88 @@
             -20.0,
             70.0
           ]
+        ],
+        "witness_exact": [
+          [
+            "28",
+            "-102"
+          ],
+          [
+            "-20",
+            "70"
+          ]
+        ],
+        "trace": [
+          {
+            "lam": [
+              0.5,
+              0.5
+            ],
+            "x": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "f": [
+              -502.0,
+              -496.0
+            ],
+            "difference": [
+              28.0,
+              -102.0
+            ]
+          },
+          {
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "x": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "f": [
+              -550.0,
+              -324.0
+            ],
+            "difference": [
+              -20.0,
+              70.0
+            ]
+          }
+        ],
+        "median_ms": 2.329,
+        "repeats_ms": [
+          2.901,
+          2.325,
+          2.329,
+          2.312,
+          2.33,
+          2.266,
+          2.333
         ]
       },
       {
@@ -278,19 +1412,54 @@
           -514.0,
           -407.0
         ],
-        "certified": false,
-        "reason": "finite_witness_refusal",
         "cuts": 2,
-        "median_ms": 3.031,
-        "repeats_ms": [
-          3.239,
-          3.031,
-          3.271,
-          3.013,
-          2.854,
-          2.864,
-          3.113
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 5,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 209,
+          "sha256": "696f46d9a540ebcce79634f9edb21072dd1809b30b4cd2c8c43ae7e20e404284"
+        },
+        "tolerance": 1e-09,
+        "x0": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
         ],
+        "f0": [
+          -514.0,
+          -407.0
+        ],
+        "certified": false,
+        "proposed": false,
+        "claim": null,
+        "conditional_claim": null,
+        "reason": "finite_witness_refusal",
+        "scope": "linear_family",
+        "iters": 2,
+        "separation_calls": 2,
+        "cuts_added": 2,
+        "lam": [
+          1.0,
+          0.0
+        ],
+        "separator_value": -36.0,
+        "strict_gap": null,
+        "stability_radius": null,
+        "master_margin": -10.036363636363632,
         "witness": [
           [
             12.0,
@@ -300,6 +1469,88 @@
             -36.0,
             83.0
           ]
+        ],
+        "witness_exact": [
+          [
+            "12",
+            "-89"
+          ],
+          [
+            "-36",
+            "83"
+          ]
+        ],
+        "trace": [
+          {
+            "lam": [
+              0.5,
+              0.5
+            ],
+            "x": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "f": [
+              -502.0,
+              -496.0
+            ],
+            "difference": [
+              12.0,
+              -89.0
+            ]
+          },
+          {
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "x": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "f": [
+              -550.0,
+              -324.0
+            ],
+            "difference": [
+              -36.0,
+              83.0
+            ]
+          }
+        ],
+        "median_ms": 2.29,
+        "repeats_ms": [
+          2.34,
+          2.29,
+          2.251,
+          2.288,
+          2.318,
+          2.286,
+          2.373
         ]
       }
     ],
@@ -307,39 +1558,156 @@
     "chebyshev_total": 3,
     "chebyshev_details": [
       {
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 5,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 209,
+          "sha256": "696f46d9a540ebcce79634f9edb21072dd1809b30b4cd2c8c43ae7e20e404284"
+        },
+        "tolerance": 1e-12,
+        "x0": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "f0": [
+          -530.0,
+          -394.0
+        ],
         "point": [
           -530.0,
           -394.0
         ],
+        "r": [
+          -551.0,
+          -497.0
+        ],
+        "w": [
+          0.8306451612903226,
+          0.16935483870967744
+        ],
         "rho": 0.00467375366568915,
-        "delta": 8.637096774193548,
+        "delta": 8.63709677419355,
         "Delta0": 924.0,
         "rho_bound": 0.0093475073313783,
-        "cheb_gap": 8.880131964809387,
+        "cheb_gap": 8.880131964809385,
+        "cheb_gap_binary_exact": "2559523776493848113/288230376151711744",
         "verdict": "certifiedParetoEfficient"
       },
       {
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 5,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 209,
+          "sha256": "696f46d9a540ebcce79634f9edb21072dd1809b30b4cd2c8c43ae7e20e404284"
+        },
+        "tolerance": 1e-12,
+        "x0": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "f0": [
+          -514.0,
+          -407.0
+        ],
         "point": [
           -514.0,
           -407.0
         ],
-        "rho": 0.0019236194824181164,
-        "delta": 3.5433070866141705,
+        "r": [
+          -551.0,
+          -497.0
+        ],
+        "w": [
+          0.7086614173228346,
+          0.29133858267716534
+        ],
+        "rho": 0.001923619482418118,
+        "delta": 3.543307086614173,
         "Delta0": 921.0,
-        "rho_bound": 0.003847238964836233,
-        "cheb_gap": 3.5413834671317517,
+        "rho_bound": 0.003847238964836236,
+        "cheb_gap": 3.541383467131755,
+        "cheb_gap_binary_exact": "16331748621261421197/4611686018427387904",
         "verdict": "certifiedParetoEfficient"
       },
       {
+        "kit_version": "1.2.0",
+        "domain": {
+          "model": "knapsack",
+          "size": 14,
+          "generator_seed": 5,
+          "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+          "capacity": 209,
+          "sha256": "696f46d9a540ebcce79634f9edb21072dd1809b30b4cd2c8c43ae7e20e404284"
+        },
+        "tolerance": 1e-12,
+        "x0": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "f0": [
+          -509.0,
+          -413.0
+        ],
         "point": [
           -509.0,
           -413.0
+        ],
+        "r": [
+          -551.0,
+          -497.0
+        ],
+        "w": [
+          0.6666666666666666,
+          0.3333333333333333
         ],
         "rho": 0.0010845986984815619,
         "delta": 2.0,
         "Delta0": 922.0,
         "rho_bound": 0.0021691973969631237,
-        "cheb_gap": 2.0010845986984798,
+        "cheb_gap": 2.0010845986984815,
+        "cheb_gap_binary_exact": "9228373865508167257/4611686018427387904",
         "verdict": "certifiedParetoEfficient"
       }
     ]

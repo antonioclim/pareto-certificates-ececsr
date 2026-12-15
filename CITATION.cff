@@ -1,36 +1,21 @@
 cff-version: 1.2.0
-message: "If you inspect or execute this software for scholarly purposes, please cite the final archived Zenodo release and the associated manuscript."
-title: "Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models: companion Python verification kit"
+message: Please cite the software version used in your analysis. See CITATION.md for the distinction between the software and the associated research.
+title: 'Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models: companion Python verification kit'
 type: software
 authors:
-  - family-names: Clim
-    given-names: Antonio
-    orcid: "https://orcid.org/0000-0003-4745-0431"
-    affiliation: "Department of Economic Informatics and Cybernetics, Bucharest University of Economic Studies"
-version: "1.1.0"
-date-released: "2026-06-29"
-doi: "10.5281/zenodo.21037654"
-url: "https://doi.org/10.5281/zenodo.21037654"
-license: "LicenseRef-Proprietary-Research-Reproducibility-1.0"
-repository-code: "https://github.com/antonioclim/pareto-certificates-ececsr"
+- family-names: Clim
+  given-names: Antonio
+  orcid: https://orcid.org/0000-0003-4745-0431
+  affiliation: Department of Economic Informatics and Cybernetics, Bucharest University of Economic Studies
+  email: antonio.clim@csie.ase.ro
+version: 1.2.0
+repository-code: https://github.com/antonioclim/pareto-certificates-ececsr
 keywords:
-  - multi-objective optimisation
-  - multi-criteria decision models
-  - Pareto efficiency
-  - optimality certificates
-  - a posteriori certification
-  - scalarisation
-  - augmented Chebyshev scalarisation
-  - Lagrangian certificate
-  - delayed constraint generation
-  - linear programming
-  - discrete optimisation
-  - reproducibility
-preferred-citation:
-  type: article
-  title: "Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models"
-  authors:
-    - family-names: Clim
-      given-names: Antonio
-      orcid: "https://orcid.org/0000-0003-4745-0431"
-  year: 2026
+- multi-objective optimisation
+- Pareto efficiency
+- scalarisation certificates
+- economic decision models
+- reproducibility
+license:
+- MIT
+- CC-BY-4.0

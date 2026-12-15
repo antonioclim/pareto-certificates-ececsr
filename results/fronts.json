@@ -1,0 +1,3277 @@
+{
+  "kit_version": "1.2.0",
+  "summary": {
+    "nondominated": 22,
+    "supported": 11,
+    "refusals": 11,
+    "primary_refusals": 6,
+    "extra_refusals": 5,
+    "exact_calls": 44,
+    "overlapping_calls": 12,
+    "base_strict": 22,
+    "augmented_strict": 22,
+    "weak_proposals": 5,
+    "strong_proposals": 6
+  },
+  "instances": [
+    {
+      "seed": 3,
+      "domain": {
+        "model": "knapsack",
+        "size": 14,
+        "generator_seed": 3,
+        "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+        "capacity": 215,
+        "sha256": "3a348e071071ce81903664056fa0c967d102be07de7a5b28f36b1d30f5611acb"
+      },
+      "feasible": 8192,
+      "distinct_images": 7375,
+      "nondominated": 7,
+      "supported": 4,
+      "refusals": 3,
+      "exact_calls": 14,
+      "reference": [
+        -521,
+        -487
+      ],
+      "rows": [
+        {
+          "point": [
+            -520,
+            -374
+          ],
+          "x0": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "29/37",
+          "upper": "1",
+          "supported": true,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7375,
+            "candidate_index": 0,
+            "bounds_exact": [
+              "29/37",
+              "1"
+            ],
+            "witness_indices": [],
+            "certified": true,
+            "reason": "exact_support",
+            "claim": "pareto_efficient",
+            "interval_exact": [
+              "29/37",
+              "1"
+            ],
+            "lam_exact": [
+              "33/37",
+              "4/37"
+            ],
+            "gap_exact": "4"
+          },
+          "search": {
+            "certified": false,
+            "proposed": true,
+            "claim": null,
+            "conditional_claim": "weak_pareto",
+            "reason": "candidate_by_separation",
+            "scope": "conditional_on_global_oracle",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 1,
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "separator_value": 0.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": 47.0,
+            "witness": null,
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -473,
+                  -475
+                ],
+                "minimum_exact": "-474"
+              },
+              {
+                "lam": [
+                  1.0,
+                  0.0
+                ],
+                "t_exact": "1",
+                "x": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "image": [
+                  -520,
+                  -374
+                ],
+                "minimum_exact": "-520"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "113/114",
+              "1/114"
+            ],
+            "base_gap": "452/57",
+            "Delta0": 894,
+            "rho": "113/25479",
+            "augmented_gap": "3503/447"
+          }
+        },
+        {
+          "point": [
+            -512,
+            -403
+          ],
+          "x0": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "24/37",
+          "upper": "29/37",
+          "supported": true,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7375,
+            "candidate_index": 1,
+            "bounds_exact": [
+              "24/37",
+              "29/37"
+            ],
+            "witness_indices": [],
+            "certified": true,
+            "reason": "exact_support",
+            "claim": "pareto_efficient",
+            "interval_exact": [
+              "24/37",
+              "29/37"
+            ],
+            "lam_exact": [
+              "53/74",
+              "21/74"
+            ],
+            "gap_exact": "5/2"
+          },
+          "search": {
+            "certified": false,
+            "proposed": true,
+            "claim": null,
+            "conditional_claim": "pareto_efficient",
+            "reason": "candidate_by_separation",
+            "scope": "conditional_on_global_oracle",
+            "iters": 3,
+            "separation_calls": 3,
+            "cuts_added": 2,
+            "lam": [
+              0.6824324324324325,
+              0.31756756756756754
+            ],
+            "separator_value": 0.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": 3.7500000000000036,
+            "witness": null,
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -473,
+                  -475
+                ],
+                "minimum_exact": "-474"
+              },
+              {
+                "lam": [
+                  1.0,
+                  0.0
+                ],
+                "t_exact": "1",
+                "x": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "image": [
+                  -520,
+                  -374
+                ],
+                "minimum_exact": "-520"
+              },
+              {
+                "lam": [
+                  0.6824324324324325,
+                  0.31756756756756754
+                ],
+                "t_exact": "768350612102061/1125899906842624",
+                "x": [
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "image": [
+                  -512,
+                  -403
+                ],
+                "minimum_exact": "-537487879176702121/1125899906842624"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "28/31",
+              "3/31"
+            ],
+            "base_gap": "87/31",
+            "Delta0": 915,
+            "rho": "29/18910",
+            "augmented_gap": "53679/18910"
+          }
+        },
+        {
+          "point": [
+            -494,
+            -416
+          ],
+          "x0": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "59/80",
+          "upper": "13/31",
+          "supported": false,
+          "in_primary_linear_sample": true,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7375,
+            "candidate_index": 6,
+            "bounds_exact": [
+              "59/80",
+              "13/31"
+            ],
+            "witness_indices": [
+              25,
+              1
+            ],
+            "certified": false,
+            "reason": "finite_witness_refusal",
+            "claim": null,
+            "interval_exact": null,
+            "lam_exact": null,
+            "gap_exact": null
+          },
+          "search": {
+            "certified": false,
+            "proposed": false,
+            "claim": null,
+            "conditional_claim": null,
+            "reason": "finite_witness_refusal",
+            "scope": "linear_family",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 2,
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "separator_value": -26.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": -4.4054054054054035,
+            "witness": [
+              [
+                21.0,
+                -59.0
+              ],
+              [
+                -26.0,
+                42.0
+              ]
+            ],
+            "witness_exact": [
+              [
+                "21",
+                "-59"
+              ],
+              [
+                "-26",
+                "42"
+              ]
+            ],
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -473,
+                  -475
+                ],
+                "minimum_exact": "-474"
+              },
+              {
+                "lam": [
+                  1.0,
+                  0.0
+                ],
+                "t_exact": "1",
+                "x": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "image": [
+                  -520,
+                  -374
+                ],
+                "minimum_exact": "-520"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "71/98",
+              "27/98"
+            ],
+            "base_gap": "351/98",
+            "Delta0": 910,
+            "rho": "27/13720",
+            "augmented_gap": "9801/2744"
+          }
+        },
+        {
+          "point": [
+            -476,
+            -430
+          ],
+          "x0": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "15/16",
+          "upper": "3/7",
+          "supported": false,
+          "in_primary_linear_sample": true,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7375,
+            "candidate_index": 19,
+            "bounds_exact": [
+              "15/16",
+              "3/7"
+            ],
+            "witness_indices": [
+              25,
+              1
+            ],
+            "certified": false,
+            "reason": "finite_witness_refusal",
+            "claim": null,
+            "interval_exact": null,
+            "lam_exact": null,
+            "gap_exact": null
+          },
+          "search": {
+            "certified": false,
+            "proposed": false,
+            "claim": null,
+            "conditional_claim": null,
+            "reason": "finite_witness_refusal",
+            "scope": "linear_family",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 2,
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "separator_value": -44.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": -12.243243243243242,
+            "witness": [
+              [
+                3.0,
+                -45.0
+              ],
+              [
+                -44.0,
+                56.0
+              ]
+            ],
+            "witness_exact": [
+              [
+                "3",
+                "-45"
+              ],
+              [
+                "-44",
+                "56"
+              ]
+            ],
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -473,
+                  -475
+                ],
+                "minimum_exact": "-474"
+              },
+              {
+                "lam": [
+                  1.0,
+                  0.0
+                ],
+                "t_exact": "1",
+                "x": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "image": [
+                  -520,
+                  -374
+                ],
+                "minimum_exact": "-520"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "19/34",
+              "15/34"
+            ],
+            "base_gap": "57/34",
+            "Delta0": 906,
+            "rho": "19/20536",
+            "augmented_gap": "16815/10268"
+          }
+        },
+        {
+          "point": [
+            -473,
+            -475
+          ],
+          "x0": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "11/124",
+          "upper": "24/37",
+          "supported": true,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7375,
+            "candidate_index": 25,
+            "bounds_exact": [
+              "11/124",
+              "24/37"
+            ],
+            "witness_indices": [],
+            "certified": true,
+            "reason": "exact_support",
+            "claim": "pareto_efficient",
+            "interval_exact": [
+              "11/124",
+              "24/37"
+            ],
+            "lam_exact": [
+              "3383/9176",
+              "5793/9176"
+            ],
+            "gap_exact": "39739/2294"
+          },
+          "search": {
+            "certified": false,
+            "proposed": true,
+            "claim": null,
+            "conditional_claim": "pareto_efficient",
+            "reason": "candidate_by_separation",
+            "scope": "conditional_on_global_oracle",
+            "iters": 1,
+            "separation_calls": 1,
+            "cuts_added": 0,
+            "lam": [
+              0.5,
+              0.5
+            ],
+            "separator_value": 0.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": null,
+            "witness": null,
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -473,
+                  -475
+                ],
+                "minimum_exact": "-474"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "1/5",
+              "4/5"
+            ],
+            "base_gap": "7",
+            "Delta0": 948,
+            "rho": "7/1896",
+            "augmented_gap": "2261/316"
+          }
+        },
+        {
+          "point": [
+            -394,
+            -479
+          ],
+          "x0": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "7/41",
+          "upper": "4/83",
+          "supported": false,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7375,
+            "candidate_index": 517,
+            "bounds_exact": [
+              "7/41",
+              "4/83"
+            ],
+            "witness_indices": [
+              1097,
+              25
+            ],
+            "certified": false,
+            "reason": "finite_witness_refusal",
+            "claim": null,
+            "interval_exact": null,
+            "lam_exact": null,
+            "gap_exact": null
+          },
+          "search": {
+            "certified": false,
+            "proposed": false,
+            "claim": null,
+            "conditional_claim": null,
+            "reason": "finite_witness_refusal",
+            "scope": "linear_family",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 2,
+            "lam": [
+              0.0,
+              1.0
+            ],
+            "separator_value": -7.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": -3.3629032258064524,
+            "witness": [
+              [
+                -79.0,
+                4.0
+              ],
+              [
+                34.0,
+                -7.0
+              ]
+            ],
+            "witness_exact": [
+              [
+                "-79",
+                "4"
+              ],
+              [
+                "34",
+                "-7"
+              ]
+            ],
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -473,
+                  -475
+                ],
+                "minimum_exact": "-474"
+              },
+              {
+                "lam": [
+                  0.0,
+                  1.0
+                ],
+                "t_exact": "0",
+                "x": [
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -360,
+                  -486
+                ],
+                "minimum_exact": "-486"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "8/135",
+              "127/135"
+            ],
+            "base_gap": "272/135",
+            "Delta0": 873,
+            "rho": "136/117855",
+            "augmented_gap": "26792/13095"
+          }
+        },
+        {
+          "point": [
+            -360,
+            -486
+          ],
+          "x0": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "0",
+          "upper": "11/124",
+          "supported": true,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7375,
+            "candidate_index": 1097,
+            "bounds_exact": [
+              "0",
+              "11/124"
+            ],
+            "witness_indices": [],
+            "certified": true,
+            "reason": "exact_support",
+            "claim": "pareto_efficient",
+            "interval_exact": [
+              "0",
+              "11/124"
+            ],
+            "lam_exact": [
+              "11/248",
+              "237/248"
+            ],
+            "gap_exact": "1285/248"
+          },
+          "search": {
+            "certified": false,
+            "proposed": true,
+            "claim": null,
+            "conditional_claim": "weak_pareto",
+            "reason": "candidate_by_separation",
+            "scope": "conditional_on_global_oracle",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 1,
+            "lam": [
+              0.0,
+              1.0
+            ],
+            "separator_value": 0.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": 11.0,
+            "witness": null,
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -473,
+                  -475
+                ],
+                "minimum_exact": "-474"
+              },
+              {
+                "lam": [
+                  0.0,
+                  1.0
+                ],
+                "t_exact": "0",
+                "x": [
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -360,
+                  -486
+                ],
+                "minimum_exact": "-486"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "1/162",
+              "161/162"
+            ],
+            "base_gap": "1127/162",
+            "Delta0": 846,
+            "rho": "1127/274104",
+            "augmented_gap": "208495/30456"
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "domain": {
+        "model": "knapsack",
+        "size": 14,
+        "generator_seed": 4,
+        "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+        "capacity": 239,
+        "sha256": "007eccd426cbc0fb70ff64bb66791f966f59a99fb952e060b8220aebf13bf09e"
+      },
+      "feasible": 8192,
+      "distinct_images": 7793,
+      "nondominated": 10,
+      "supported": 5,
+      "refusals": 5,
+      "exact_calls": 21,
+      "reference": [
+        -607,
+        -543
+      ],
+      "rows": [
+        {
+          "point": [
+            -606,
+            -385
+          ],
+          "x0": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "8/9",
+          "upper": "1",
+          "supported": true,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7793,
+            "candidate_index": 0,
+            "bounds_exact": [
+              "8/9",
+              "1"
+            ],
+            "witness_indices": [],
+            "certified": true,
+            "reason": "exact_support",
+            "claim": "pareto_efficient",
+            "interval_exact": [
+              "8/9",
+              "1"
+            ],
+            "lam_exact": [
+              "17/18",
+              "1/18"
+            ],
+            "gap_exact": "4"
+          },
+          "search": {
+            "certified": false,
+            "proposed": true,
+            "claim": null,
+            "conditional_claim": "weak_pareto",
+            "reason": "candidate_by_separation",
+            "scope": "conditional_on_global_oracle",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 1,
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "separator_value": 0.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": 20.0,
+            "witness": null,
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -586,
+                  -501
+                ],
+                "minimum_exact": "-1087/2"
+              },
+              {
+                "lam": [
+                  1.0,
+                  0.0
+                ],
+                "t_exact": "1",
+                "x": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -606,
+                  -385
+                ],
+                "minimum_exact": "-606"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "158/159",
+              "1/159"
+            ],
+            "base_gap": "158/53",
+            "Delta0": 991,
+            "rho": "79/52523",
+            "augmented_gap": "159422/52523"
+          }
+        },
+        {
+          "point": [
+            -599,
+            -418
+          ],
+          "x0": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "31/32",
+          "upper": "33/40",
+          "supported": false,
+          "in_primary_linear_sample": true,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7793,
+            "candidate_index": 2,
+            "bounds_exact": [
+              "31/32",
+              "33/40"
+            ],
+            "witness_indices": [
+              3,
+              0
+            ],
+            "certified": false,
+            "reason": "finite_witness_refusal",
+            "claim": null,
+            "interval_exact": null,
+            "lam_exact": null,
+            "gap_exact": null
+          },
+          "search": {
+            "certified": false,
+            "proposed": false,
+            "claim": null,
+            "conditional_claim": null,
+            "reason": "finite_witness_refusal",
+            "scope": "linear_family",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 2,
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "separator_value": -7.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": -1.1176470588235325,
+            "witness": [
+              [
+                13.0,
+                -83.0
+              ],
+              [
+                -7.0,
+                33.0
+              ]
+            ],
+            "witness_exact": [
+              [
+                "13",
+                "-83"
+              ],
+              [
+                "-7",
+                "33"
+              ]
+            ],
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -586,
+                  -501
+                ],
+                "minimum_exact": "-1087/2"
+              },
+              {
+                "lam": [
+                  1.0,
+                  0.0
+                ],
+                "t_exact": "1",
+                "x": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -606,
+                  -385
+                ],
+                "minimum_exact": "-606"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "125/133",
+              "8/133"
+            ],
+            "base_gap": "125/133",
+            "Delta0": 1017,
+            "rho": "125/270522",
+            "augmented_gap": "41750/45087"
+          }
+        },
+        {
+          "point": [
+            -598,
+            -449
+          ],
+          "x0": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "direct_dominators": 0,
+          "lower": "13/16",
+          "upper": "8/9",
+          "supported": true,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7793,
+            "candidate_index": 3,
+            "bounds_exact": [
+              "13/16",
+              "8/9"
+            ],
+            "witness_indices": [],
+            "certified": true,
+            "reason": "exact_support",
+            "claim": "pareto_efficient",
+            "interval_exact": [
+              "13/16",
+              "8/9"
+            ],
+            "lam_exact": [
+              "245/288",
+              "43/288"
+            ],
+            "gap_exact": "22/9"
+          },
+          "search": {
+            "certified": false,
+            "proposed": true,
+            "claim": null,
+            "conditional_claim": "pareto_efficient",
+            "reason": "candidate_by_separation",
+            "scope": "conditional_on_global_oracle",
+            "iters": 3,
+            "separation_calls": 3,
+            "cuts_added": 2,
+            "lam": [
+              0.8529411764705882,
+              0.1470588235294118
+            ],
+            "separator_value": 0.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": 2.588235294117645,
+            "witness": null,
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -586,
+                  -501
+                ],
+                "minimum_exact": "-1087/2"
+              },
+              {
+                "lam": [
+                  1.0,
+                  0.0
+                ],
+                "t_exact": "1",
+                "x": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -606,
+                  -385
+                ],
+                "minimum_exact": "-606"
+              },
+              {
+                "lam": [
+                  0.8529411764705882,
+                  0.1470588235294118
+                ],
+                "t_exact": "7682611129043787/9007199254740992",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "image": [
+                  -598,
+                  -449
+                ],
+                "minimum_exact": "-5188941523606229671/9007199254740992"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "94/103",
+              "9/103"
+            ],
+            "base_gap": "279/103",
+            "Delta0": 1047,
+            "rho": "93/71894",
+            "augmented_gap": "98766/35947"
+          }
+        },
+        {
+          "point": [
+            -591,
+            -460
+          ],
+          "x0": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "41/46",
+          "upper": "11/18",
+          "supported": false,
+          "in_primary_linear_sample": true,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7793,
+            "candidate_index": 8,
+            "bounds_exact": [
+              "41/46",
+              "11/18"
+            ],
+            "witness_indices": [
+              14,
+              3
+            ],
+            "certified": false,
+            "reason": "finite_witness_refusal",
+            "claim": null,
+            "interval_exact": null,
+            "lam_exact": null,
+            "gap_exact": null
+          },
+          "search": {
+            "certified": false,
+            "proposed": false,
+            "claim": null,
+            "conditional_claim": null,
+            "reason": "finite_witness_refusal",
+            "scope": "linear_family",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 2,
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "separator_value": -15.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": -1.764705882352943,
+            "witness": [
+              [
+                5.0,
+                -41.0
+              ],
+              [
+                -15.0,
+                75.0
+              ]
+            ],
+            "witness_exact": [
+              [
+                "5",
+                "-41"
+              ],
+              [
+                "-15",
+                "75"
+              ]
+            ],
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -586,
+                  -501
+                ],
+                "minimum_exact": "-1087/2"
+              },
+              {
+                "lam": [
+                  1.0,
+                  0.0
+                ],
+                "t_exact": "1",
+                "x": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -606,
+                  -385
+                ],
+                "minimum_exact": "-606"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "83/99",
+              "16/99"
+            ],
+            "base_gap": "64/99",
+            "Delta0": 1051,
+            "rho": "32/104049",
+            "augmented_gap": "7488/11561"
+          }
+        },
+        {
+          "point": [
+            -586,
+            -501
+          ],
+          "x0": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "33/113",
+          "upper": "13/16",
+          "supported": true,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7793,
+            "candidate_index": 14,
+            "bounds_exact": [
+              "33/113",
+              "13/16"
+            ],
+            "witness_indices": [],
+            "certified": true,
+            "reason": "exact_support",
+            "claim": "pareto_efficient",
+            "interval_exact": [
+              "33/113",
+              "13/16"
+            ],
+            "lam_exact": [
+              "1997/3616",
+              "1619/3616"
+            ],
+            "gap_exact": "18729/1808"
+          },
+          "search": {
+            "certified": false,
+            "proposed": true,
+            "claim": null,
+            "conditional_claim": "pareto_efficient",
+            "reason": "candidate_by_separation",
+            "scope": "conditional_on_global_oracle",
+            "iters": 1,
+            "separation_calls": 1,
+            "cuts_added": 0,
+            "lam": [
+              0.5,
+              0.5
+            ],
+            "separator_value": 0.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": null,
+            "witness": null,
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -586,
+                  -501
+                ],
+                "minimum_exact": "-1087/2"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "2/3",
+              "1/3"
+            ],
+            "base_gap": "28/3",
+            "Delta0": 1087,
+            "rho": "14/3261",
+            "augmented_gap": "10248/1087"
+          }
+        },
+        {
+          "point": [
+            -564,
+            -505
+          ],
+          "x0": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "1/3",
+          "upper": "2/13",
+          "supported": false,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7793,
+            "candidate_index": 47,
+            "bounds_exact": [
+              "1/3",
+              "2/13"
+            ],
+            "witness_indices": [
+              542,
+              14
+            ],
+            "certified": false,
+            "reason": "finite_witness_refusal",
+            "claim": null,
+            "interval_exact": null,
+            "lam_exact": null,
+            "gap_exact": null
+          },
+          "search": {
+            "certified": false,
+            "proposed": false,
+            "claim": null,
+            "conditional_claim": null,
+            "reason": "finite_witness_refusal",
+            "scope": "linear_family",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 2,
+            "lam": [
+              0.0,
+              1.0
+            ],
+            "separator_value": -37.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": -2.091428571428572,
+            "witness": [
+              [
+                -22.0,
+                4.0
+              ],
+              [
+                112.0,
+                -37.0
+              ]
+            ],
+            "witness_exact": [
+              [
+                "-22",
+                "4"
+              ],
+              [
+                "112",
+                "-37"
+              ]
+            ],
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -586,
+                  -501
+                ],
+                "minimum_exact": "-1087/2"
+              },
+              {
+                "lam": [
+                  0.0,
+                  1.0
+                ],
+                "t_exact": "0",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "image": [
+                  -452,
+                  -542
+                ],
+                "minimum_exact": "-542"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "38/81",
+              "43/81"
+            ],
+            "base_gap": "172/81",
+            "Delta0": 1069,
+            "rho": "86/86589",
+            "augmented_gap": "182320/86589"
+          }
+        },
+        {
+          "point": [
+            -532,
+            -509
+          ],
+          "x0": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "25/51",
+          "upper": "1/9",
+          "supported": false,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7793,
+            "candidate_index": 224,
+            "bounds_exact": [
+              "25/51",
+              "1/9"
+            ],
+            "witness_indices": [
+              542,
+              47
+            ],
+            "certified": false,
+            "reason": "finite_witness_refusal",
+            "claim": null,
+            "interval_exact": null,
+            "lam_exact": null,
+            "gap_exact": null
+          },
+          "search": {
+            "certified": false,
+            "proposed": false,
+            "claim": null,
+            "conditional_claim": null,
+            "reason": "finite_witness_refusal",
+            "scope": "linear_family",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 2,
+            "lam": [
+              0.0,
+              1.0
+            ],
+            "separator_value": -33.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": -6.525714285714286,
+            "witness": [
+              [
+                -54.0,
+                8.0
+              ],
+              [
+                80.0,
+                -33.0
+              ]
+            ],
+            "witness_exact": [
+              [
+                "-54",
+                "8"
+              ],
+              [
+                "80",
+                "-33"
+              ]
+            ],
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -586,
+                  -501
+                ],
+                "minimum_exact": "-1087/2"
+              },
+              {
+                "lam": [
+                  0.0,
+                  1.0
+                ],
+                "t_exact": "0",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "image": [
+                  -452,
+                  -542
+                ],
+                "minimum_exact": "-542"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "34/109",
+              "75/109"
+            ],
+            "base_gap": "300/109",
+            "Delta0": 1041,
+            "rho": "50/37823",
+            "augmented_gap": "102700/37823"
+          }
+        },
+        {
+          "point": [
+            -514,
+            -522
+          ],
+          "x0": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "3/5",
+          "upper": "7/31",
+          "supported": false,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7793,
+            "candidate_index": 438,
+            "bounds_exact": [
+              "3/5",
+              "7/31"
+            ],
+            "witness_indices": [
+              542,
+              14
+            ],
+            "certified": false,
+            "reason": "finite_witness_refusal",
+            "claim": null,
+            "interval_exact": null,
+            "lam_exact": null,
+            "gap_exact": null
+          },
+          "search": {
+            "certified": false,
+            "proposed": false,
+            "claim": null,
+            "conditional_claim": null,
+            "reason": "finite_witness_refusal",
+            "scope": "linear_family",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 2,
+            "lam": [
+              0.0,
+              1.0
+            ],
+            "separator_value": -20.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": -0.78857142857143,
+            "witness": [
+              [
+                -72.0,
+                21.0
+              ],
+              [
+                62.0,
+                -20.0
+              ]
+            ],
+            "witness_exact": [
+              [
+                "-72",
+                "21"
+              ],
+              [
+                "62",
+                "-20"
+              ]
+            ],
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -586,
+                  -501
+                ],
+                "minimum_exact": "-1087/2"
+              },
+              {
+                "lam": [
+                  0.0,
+                  1.0
+                ],
+                "t_exact": "0",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "image": [
+                  -452,
+                  -542
+                ],
+                "minimum_exact": "-542"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "7/38",
+              "31/38"
+            ],
+            "base_gap": "28/19",
+            "Delta0": 1036,
+            "rho": "1/1406",
+            "augmented_gap": "1034/703"
+          }
+        },
+        {
+          "point": [
+            -506,
+            -534
+          ],
+          "x0": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "4/31",
+          "upper": "33/113",
+          "supported": true,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7793,
+            "candidate_index": 542,
+            "bounds_exact": [
+              "4/31",
+              "33/113"
+            ],
+            "witness_indices": [],
+            "certified": true,
+            "reason": "exact_support",
+            "claim": "pareto_efficient",
+            "interval_exact": [
+              "4/31",
+              "33/113"
+            ],
+            "lam_exact": [
+              "1475/7006",
+              "5531/7006"
+            ],
+            "gap_exact": "571/113"
+          },
+          "search": {
+            "certified": false,
+            "proposed": true,
+            "claim": null,
+            "conditional_claim": "pareto_efficient",
+            "reason": "candidate_by_separation",
+            "scope": "conditional_on_global_oracle",
+            "iters": 3,
+            "separation_calls": 3,
+            "cuts_added": 2,
+            "lam": [
+              0.2342857142857143,
+              0.7657142857142857
+            ],
+            "separator_value": 0.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": 6.525714285714283,
+            "witness": null,
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -586,
+                  -501
+                ],
+                "minimum_exact": "-1087/2"
+              },
+              {
+                "lam": [
+                  0.0,
+                  1.0
+                ],
+                "t_exact": "0",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "image": [
+                  -452,
+                  -542
+                ],
+                "minimum_exact": "-542"
+              },
+              {
+                "lam": [
+                  0.2342857142857143,
+                  0.7657142857142857
+                ],
+                "t_exact": "8441032444442987/36028797018963967",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -506,
+                  -534
+                ],
+                "minimum_exact": "-19003028699682354742/36028797018963967"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "9/110",
+              "101/110"
+            ],
+            "base_gap": "207/55",
+            "Delta0": 1040,
+            "rho": "207/114400",
+            "augmented_gap": "44091/11440"
+          }
+        },
+        {
+          "point": [
+            -452,
+            -542
+          ],
+          "x0": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "0",
+          "upper": "4/31",
+          "supported": true,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 7793,
+            "candidate_index": 1744,
+            "bounds_exact": [
+              "0",
+              "4/31"
+            ],
+            "witness_indices": [],
+            "certified": true,
+            "reason": "exact_support",
+            "claim": "pareto_efficient",
+            "interval_exact": [
+              "0",
+              "4/31"
+            ],
+            "lam_exact": [
+              "2/31",
+              "29/31"
+            ],
+            "gap_exact": "4"
+          },
+          "search": {
+            "certified": false,
+            "proposed": true,
+            "claim": null,
+            "conditional_claim": "weak_pareto",
+            "reason": "candidate_by_separation",
+            "scope": "conditional_on_global_oracle",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 1,
+            "lam": [
+              0.0,
+              1.0
+            ],
+            "separator_value": 0.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": 41.0,
+            "witness": null,
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "image": [
+                  -586,
+                  -501
+                ],
+                "minimum_exact": "-1087/2"
+              },
+              {
+                "lam": [
+                  0.0,
+                  1.0
+                ],
+                "t_exact": "0",
+                "x": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "image": [
+                  -452,
+                  -542
+                ],
+                "minimum_exact": "-542"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "1/156",
+              "155/156"
+            ],
+            "base_gap": "310/39",
+            "Delta0": 994,
+            "rho": "155/38766",
+            "augmented_gap": "150505/19383"
+          }
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "domain": {
+        "model": "knapsack",
+        "size": 14,
+        "generator_seed": 5,
+        "V": "binary x, w @ x <= capacity, minimise (-v1 @ x, -v2 @ x)",
+        "capacity": 209,
+        "sha256": "696f46d9a540ebcce79634f9edb21072dd1809b30b4cd2c8c43ae7e20e404284"
+      },
+      "feasible": 8192,
+      "distinct_images": 5772,
+      "nondominated": 5,
+      "supported": 2,
+      "refusals": 3,
+      "exact_calls": 9,
+      "reference": [
+        -551,
+        -497
+      ],
+      "rows": [
+        {
+          "point": [
+            -550,
+            -324
+          ],
+          "x0": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "direct_dominators": 0,
+          "lower": "43/55",
+          "upper": "1",
+          "supported": true,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 5772,
+            "candidate_index": 0,
+            "bounds_exact": [
+              "43/55",
+              "1"
+            ],
+            "witness_indices": [],
+            "certified": true,
+            "reason": "exact_support",
+            "claim": "pareto_efficient",
+            "interval_exact": [
+              "43/55",
+              "1"
+            ],
+            "lam_exact": [
+              "49/55",
+              "6/55"
+            ],
+            "gap_exact": "112/11"
+          },
+          "search": {
+            "certified": false,
+            "proposed": true,
+            "claim": null,
+            "conditional_claim": "weak_pareto",
+            "reason": "candidate_by_separation",
+            "scope": "conditional_on_global_oracle",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 1,
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "separator_value": 0.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": 48.0,
+            "witness": null,
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -502,
+                  -496
+                ],
+                "minimum_exact": "-499"
+              },
+              {
+                "lam": [
+                  1.0,
+                  0.0
+                ],
+                "t_exact": "1",
+                "x": [
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "image": [
+                  -550,
+                  -324
+                ],
+                "minimum_exact": "-550"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "173/174",
+              "1/174"
+            ],
+            "base_gap": "1730/87",
+            "Delta0": 874,
+            "rho": "865/76038",
+            "augmented_gap": "244795/12673"
+          }
+        },
+        {
+          "point": [
+            -530,
+            -394
+          ],
+          "x0": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "51/65",
+          "upper": "7/9",
+          "supported": false,
+          "in_primary_linear_sample": true,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 5772,
+            "candidate_index": 1,
+            "bounds_exact": [
+              "51/65",
+              "7/9"
+            ],
+            "witness_indices": [
+              11,
+              0
+            ],
+            "certified": false,
+            "reason": "finite_witness_refusal",
+            "claim": null,
+            "interval_exact": null,
+            "lam_exact": null,
+            "gap_exact": null
+          },
+          "search": {
+            "certified": false,
+            "proposed": false,
+            "claim": null,
+            "conditional_claim": null,
+            "reason": "finite_witness_refusal",
+            "scope": "linear_family",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 2,
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "separator_value": -20.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": -0.36363636363635976,
+            "witness": [
+              [
+                28.0,
+                -102.0
+              ],
+              [
+                -20.0,
+                70.0
+              ]
+            ],
+            "witness_exact": [
+              [
+                "28",
+                "-102"
+              ],
+              [
+                "-20",
+                "70"
+              ]
+            ],
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -502,
+                  -496
+                ],
+                "minimum_exact": "-499"
+              },
+              {
+                "lam": [
+                  1.0,
+                  0.0
+                ],
+                "t_exact": "1",
+                "x": [
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "image": [
+                  -550,
+                  -324
+                ],
+                "minimum_exact": "-550"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "103/124",
+              "21/124"
+            ],
+            "base_gap": "1071/124",
+            "Delta0": 924,
+            "rho": "51/10912",
+            "augmented_gap": "24225/2728"
+          }
+        },
+        {
+          "point": [
+            -514,
+            -407
+          ],
+          "x0": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "89/101",
+          "upper": "13/29",
+          "supported": false,
+          "in_primary_linear_sample": true,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 5772,
+            "candidate_index": 5,
+            "bounds_exact": [
+              "89/101",
+              "13/29"
+            ],
+            "witness_indices": [
+              11,
+              1
+            ],
+            "certified": false,
+            "reason": "finite_witness_refusal",
+            "claim": null,
+            "interval_exact": null,
+            "lam_exact": null,
+            "gap_exact": null
+          },
+          "search": {
+            "certified": false,
+            "proposed": false,
+            "claim": null,
+            "conditional_claim": null,
+            "reason": "finite_witness_refusal",
+            "scope": "linear_family",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 2,
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "separator_value": -36.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": -10.036363636363632,
+            "witness": [
+              [
+                12.0,
+                -89.0
+              ],
+              [
+                -36.0,
+                83.0
+              ]
+            ],
+            "witness_exact": [
+              [
+                "12",
+                "-89"
+              ],
+              [
+                "-36",
+                "83"
+              ]
+            ],
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -502,
+                  -496
+                ],
+                "minimum_exact": "-499"
+              },
+              {
+                "lam": [
+                  1.0,
+                  0.0
+                ],
+                "t_exact": "1",
+                "x": [
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "image": [
+                  -550,
+                  -324
+                ],
+                "minimum_exact": "-550"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "90/127",
+              "37/127"
+            ],
+            "base_gap": "450/127",
+            "Delta0": 921,
+            "rho": "75/38989",
+            "augmented_gap": "138075/38989"
+          }
+        },
+        {
+          "point": [
+            -509,
+            -413
+          ],
+          "x0": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "83/90",
+          "upper": "19/40",
+          "supported": false,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 5772,
+            "candidate_index": 6,
+            "bounds_exact": [
+              "83/90",
+              "19/40"
+            ],
+            "witness_indices": [
+              11,
+              1
+            ],
+            "certified": false,
+            "reason": "finite_witness_refusal",
+            "claim": null,
+            "interval_exact": null,
+            "lam_exact": null,
+            "gap_exact": null
+          },
+          "search": {
+            "certified": false,
+            "proposed": false,
+            "claim": null,
+            "conditional_claim": null,
+            "reason": "finite_witness_refusal",
+            "scope": "linear_family",
+            "iters": 2,
+            "separation_calls": 2,
+            "cuts_added": 2,
+            "lam": [
+              1.0,
+              0.0
+            ],
+            "separator_value": -41.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": -12.636363636363633,
+            "witness": [
+              [
+                7.0,
+                -83.0
+              ],
+              [
+                -41.0,
+                89.0
+              ]
+            ],
+            "witness_exact": [
+              [
+                "7",
+                "-83"
+              ],
+              [
+                "-41",
+                "89"
+              ]
+            ],
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -502,
+                  -496
+                ],
+                "minimum_exact": "-499"
+              },
+              {
+                "lam": [
+                  1.0,
+                  0.0
+                ],
+                "t_exact": "1",
+                "x": [
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "image": [
+                  -550,
+                  -324
+                ],
+                "minimum_exact": "-550"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "2/3",
+              "1/3"
+            ],
+            "base_gap": "2",
+            "Delta0": 922,
+            "rho": "1/922",
+            "augmented_gap": "1845/922"
+          }
+        },
+        {
+          "point": [
+            -502,
+            -496
+          ],
+          "x0": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "direct_dominators": 0,
+          "lower": "0",
+          "upper": "43/55",
+          "supported": true,
+          "in_primary_linear_sample": false,
+          "explicit": {
+            "scope": "supplied_feasible_image",
+            "rows": 5772,
+            "candidate_index": 11,
+            "bounds_exact": [
+              "0",
+              "43/55"
+            ],
+            "witness_indices": [],
+            "certified": true,
+            "reason": "exact_support",
+            "claim": "pareto_efficient",
+            "interval_exact": [
+              "0",
+              "43/55"
+            ],
+            "lam_exact": [
+              "43/110",
+              "67/110"
+            ],
+            "gap_exact": "3163/110"
+          },
+          "search": {
+            "certified": false,
+            "proposed": true,
+            "claim": null,
+            "conditional_claim": "pareto_efficient",
+            "reason": "candidate_by_separation",
+            "scope": "conditional_on_global_oracle",
+            "iters": 1,
+            "separation_calls": 1,
+            "cuts_added": 0,
+            "lam": [
+              0.5,
+              0.5
+            ],
+            "separator_value": 0.0,
+            "strict_gap": null,
+            "stability_radius": null,
+            "master_margin": null,
+            "witness": null,
+            "trace": [
+              {
+                "lam": [
+                  0.5,
+                  0.5
+                ],
+                "t_exact": "1/2",
+                "x": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1
+                ],
+                "image": [
+                  -502,
+                  -496
+                ],
+                "minimum_exact": "-499"
+              }
+            ]
+          },
+          "chebyshev": {
+            "weights": [
+              "1/50",
+              "49/50"
+            ],
+            "base_gap": "833/50",
+            "Delta0": 998,
+            "rho": "833/99800",
+            "augmented_gap": "355691/19960"
+          }
+        }
+      ]
+    }
+  ]
+}

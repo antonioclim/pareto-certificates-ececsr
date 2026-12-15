@@ -1,5 +1,37 @@
 {
+  "kit_version": "1.2.0",
+  "domain": {
+    "model": "fractional",
+    "size": 10,
+    "generator_seed": 1,
+    "V": "binary x, w @ x <= capacity, v2 @ x > 0, minimise (-v1 @ x)/(v2 @ x)",
+    "capacity": 152,
+    "sha256": "464d6d314dc045618f872b1bf8af64d049f98c3947045322d4600bd3750d8596"
+  },
+  "tolerance": 0.0,
+  "x0": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "f0": [
+    -3.1666666666666665
+  ],
+  "seed": 1,
+  "feasible_decisions": 511,
+  "numerator": -38,
+  "denominator": 12,
+  "exact_ratio": "-19/6",
   "r0": -3.1666666666666665,
   "certified": true,
-  "min_parametric_value": 0.0
+  "min_parametric_value": 0.0,
+  "r0_exact": "-19/6",
+  "min_parametric_value_exact": "0"
 }

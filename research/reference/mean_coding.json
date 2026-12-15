@@ -1,0 +1,299 @@
+{
+  "bid_table": [
+    [
+      "A",
+      "10,000",
+      "5",
+      "17,500",
+      "Low, High",
+      "Yes / Yes"
+    ],
+    [
+      "B",
+      "16,000",
+      "1",
+      "17,500",
+      "High, Low",
+      "Yes / Yes"
+    ],
+    [
+      "D",
+      "14,000",
+      "4",
+      "20,000",
+      "High, High",
+      "Yes / No"
+    ],
+    [
+      "E",
+      "11,000",
+      "6",
+      "20,000",
+      "Low, High",
+      "No / Yes"
+    ]
+  ],
+  "continuous_and_grid": {
+    "fixed_D": {
+      "attained": false,
+      "checks": 5,
+      "first_cent_count": 125001,
+      "infimum": "1250"
+    },
+    "fixed_all": {
+      "attained": false,
+      "checks": 5,
+      "first_cent_count": 125001,
+      "infimum": "1250"
+    },
+    "update_D": {
+      "attained": false,
+      "checks": 5,
+      "first_cent_count": 166667,
+      "infimum": "5000/3"
+    },
+    "update_all": {
+      "attained": false,
+      "checks": 5,
+      "first_cent_count": 83334,
+      "infimum": "2500/3"
+    }
+  },
+  "finite_screen": {
+    "catalogues": 108,
+    "integer_feasibility_tests": 864,
+    "strictly_positive_gap": 72
+  },
+  "scenarios": {
+    "H_15000_fixed_thresholds": {
+      "coded": {
+        "A": [0,1],
+        "B": [1,0],
+        "D": [1,1],
+        "E": [0,1],
+        "H": [1,1]
+      },
+      "coded_front": [
+        "A",
+        "B",
+        "E"
+      ],
+      "distinct_coded_front_images": 2,
+      "first_minimum_gap_rate": "1500",
+      "means": [
+        "13200",
+        "22/5"
+      ],
+      "raw_front": [
+        "A",
+        "B",
+        "D"
+      ],
+      "raw_gap_D": "2500"
+    },
+    "H_EUR_15000": {
+      "coded": {
+        "A": [0,1],
+        "B": [1,0],
+        "D": [1,0],
+        "E": [0,1],
+        "H": [1,1]
+      },
+      "coded_front": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "distinct_coded_front_images": 2,
+      "first_minimum_gap_rate": "1500",
+      "means": [
+        "13200",
+        "22/5"
+      ],
+      "raw_front": [
+        "A",
+        "B",
+        "D"
+      ],
+      "raw_gap_D": "2500"
+    },
+    "H_EUR_19000": {
+      "coded": {
+        "A": [0,1],
+        "B": [1,0],
+        "D": [1,0],
+        "E": [0,1],
+        "H": [1,1]
+      },
+      "coded_front": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "distinct_coded_front_images": 2,
+      "first_minimum_gap_rate": "1500",
+      "means": [
+        "14000",
+        "22/5"
+      ],
+      "raw_front": [
+        "A",
+        "B",
+        "D"
+      ],
+      "raw_gap_D": "2500"
+    },
+    "H_EUR_1900001/100": {
+      "coded": {
+        "A": [0,1],
+        "B": [1,0],
+        "D": [0,0],
+        "E": [0,1],
+        "H": [1,1]
+      },
+      "coded_front": [
+        "D"
+      ],
+      "distinct_coded_front_images": 1,
+      "first_minimum_gap_rate": "1500",
+      "means": [
+        "7000001/500",
+        "22/5"
+      ],
+      "raw_front": [
+        "A",
+        "B",
+        "D"
+      ],
+      "raw_gap_D": "2500"
+    },
+    "H_EUR_20000": {
+      "coded": {
+        "A": [0,1],
+        "B": [1,0],
+        "D": [0,0],
+        "E": [0,1],
+        "H": [1,1]
+      },
+      "coded_front": [
+        "D"
+      ],
+      "distinct_coded_front_images": 1,
+      "first_minimum_gap_rate": "1500",
+      "means": [
+        "14200",
+        "22/5"
+      ],
+      "raw_front": [
+        "A",
+        "B",
+        "D"
+      ],
+      "raw_gap_D": "2500"
+    },
+    "H_EUR_29000": {
+      "coded": {
+        "A": [0,1],
+        "B": [1,0],
+        "D": [0,0],
+        "E": [0,1],
+        "H": [1,1]
+      },
+      "coded_front": [
+        "D"
+      ],
+      "distinct_coded_front_images": 1,
+      "first_minimum_gap_rate": "1500",
+      "means": [
+        "16000",
+        "22/5"
+      ],
+      "raw_front": [
+        "A",
+        "B",
+        "D"
+      ],
+      "raw_gap_D": "2500"
+    },
+    "H_EUR_2900001/100": {
+      "coded": {
+        "A": [0,1],
+        "B": [0,0],
+        "D": [0,0],
+        "E": [0,1],
+        "H": [1,1]
+      },
+      "coded_front": [
+        "B",
+        "D"
+      ],
+      "distinct_coded_front_images": 1,
+      "first_minimum_gap_rate": "1500",
+      "means": [
+        "8000001/500",
+        "22/5"
+      ],
+      "raw_front": [
+        "A",
+        "B",
+        "D"
+      ],
+      "raw_gap_D": "2500"
+    },
+    "baseline": {
+      "coded": {
+        "A": [0,1],
+        "B": [1,0],
+        "D": [1,1],
+        "E": [0,1]
+      },
+      "coded_front": [
+        "A",
+        "B",
+        "E"
+      ],
+      "distinct_coded_front_images": 2,
+      "first_minimum_gap_rate": "1500",
+      "means": [
+        "12750",
+        "4"
+      ],
+      "raw_front": [
+        "A",
+        "B",
+        "D"
+      ],
+      "raw_gap_D": "2500"
+    },
+    "sensitivity_tie_class_low": {
+      "coded": {
+        "A": [0,1],
+        "B": [1,0],
+        "D": [1,0],
+        "E": [0,1]
+      },
+      "coded_front": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "distinct_coded_front_images": 2,
+      "first_minimum_gap_rate": "1500",
+      "means": [
+        "12750",
+        "4"
+      ],
+      "raw_front": [
+        "A",
+        "B",
+        "D"
+      ],
+      "raw_gap_D": "2500"
+    }
+  },
+  "source": "results/procurement.json",
+  "status": "PASS"
+}

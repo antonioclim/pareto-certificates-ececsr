@@ -1,0 +1,64 @@
+{
+  "input": {
+    "cap": "16750",
+    "capacity_unit": "lot",
+    "catalogue": "plusG",
+    "currency": "EUR",
+    "demand": 10,
+    "duration": "day",
+    "rows": [
+      {
+        "capacity": 10,
+        "days": "5",
+        "id": "A",
+        "price": "10000"
+      },
+      {
+        "capacity": 11,
+        "days": "1",
+        "id": "B",
+        "price": "16000"
+      },
+      {
+        "capacity": 8,
+        "days": "4",
+        "id": "C",
+        "price": "8000"
+      },
+      {
+        "capacity": 11,
+        "days": "4",
+        "id": "D",
+        "price": "14000"
+      },
+      {
+        "capacity": 11,
+        "days": "6",
+        "id": "E",
+        "price": "11000"
+      },
+      {
+        "capacity": 10,
+        "days": "3",
+        "id": "G",
+        "price": "15000"
+      }
+    ],
+    "rule": "capacity-then-inclusive-recap.independent-symmetric-prices.nonnegative.continuous-rate.ties",
+    "schema": "bid-catalogue-1",
+    "target": "D",
+    "tick": "1/100"
+  },
+  "proof": {
+    "attained": false,
+    "infimum": "750",
+    "lower": [
+      "B",
+      "A"
+    ],
+    "minimum_on_grid": "75001/100",
+    "rate": "2500"
+  },
+  "schema": "price-certificate-1",
+  "sha256": "c83f21a831aeae08d801449bf5b0fddcd8d9eae7cbeac035f33b9365bef78581"
+}

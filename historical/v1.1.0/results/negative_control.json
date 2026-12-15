@@ -1,0 +1,347 @@
+[
+  {
+    "seed": 3,
+    "full_image_size": 7375,
+    "nondominated": 7,
+    "supported": 4,
+    "unsupported": 3,
+    "linear_runs": [
+      {
+        "point": [
+          -494.0,
+          -416.0
+        ],
+        "certified": false,
+        "reason": "finite_witness_refusal",
+        "cuts": 2,
+        "median_ms": 3.568,
+        "repeats_ms": [
+          11.667,
+          3.568,
+          3.691,
+          3.459,
+          4.132,
+          3.085,
+          3.327
+        ],
+        "witness": [
+          [
+            21.0,
+            -59.0
+          ],
+          [
+            -26.0,
+            42.0
+          ]
+        ]
+      },
+      {
+        "point": [
+          -476.0,
+          -430.0
+        ],
+        "certified": false,
+        "reason": "finite_witness_refusal",
+        "cuts": 2,
+        "median_ms": 2.953,
+        "repeats_ms": [
+          2.91,
+          3.206,
+          3.383,
+          2.957,
+          2.953,
+          2.94,
+          2.95
+        ],
+        "witness": [
+          [
+            3.0,
+            -45.0
+          ],
+          [
+            -44.0,
+            56.0
+          ]
+        ]
+      }
+    ],
+    "chebyshev_certified_full_image": 3,
+    "chebyshev_total": 3,
+    "chebyshev_details": [
+      {
+        "point": [
+          -494.0,
+          -416.0
+        ],
+        "rho": 0.0019679300291545205,
+        "delta": 3.5816326530612272,
+        "Delta0": 910.0,
+        "rho_bound": 0.003935860058309041,
+        "cheb_gap": 3.571793002915456,
+        "verdict": "certifiedParetoEfficient"
+      },
+      {
+        "point": [
+          -476.0,
+          -430.0
+        ],
+        "rho": 0.0009252045188936498,
+        "delta": 1.6764705882352935,
+        "Delta0": 906.0,
+        "rho_bound": 0.0018504090377872997,
+        "cheb_gap": 1.6376119984417592,
+        "verdict": "certifiedParetoEfficient"
+      },
+      {
+        "point": [
+          -394.0,
+          -479.0
+        ],
+        "rho": 0.0011539603750371215,
+        "delta": 2.014814814814814,
+        "Delta0": 873.0,
+        "rho_bound": 0.002307920750074243,
+        "cheb_gap": 2.0459717449408155,
+        "verdict": "certifiedParetoEfficient"
+      }
+    ]
+  },
+  {
+    "seed": 4,
+    "full_image_size": 7793,
+    "nondominated": 10,
+    "supported": 5,
+    "unsupported": 5,
+    "linear_runs": [
+      {
+        "point": [
+          -599.0,
+          -418.0
+        ],
+        "certified": false,
+        "reason": "finite_witness_refusal",
+        "cuts": 2,
+        "median_ms": 3.152,
+        "repeats_ms": [
+          3.876,
+          3.411,
+          3.152,
+          3.049,
+          2.976,
+          3.183,
+          2.951
+        ],
+        "witness": [
+          [
+            13.0,
+            -83.0
+          ],
+          [
+            -7.0,
+            33.0
+          ]
+        ]
+      },
+      {
+        "point": [
+          -591.0,
+          -460.0
+        ],
+        "certified": false,
+        "reason": "finite_witness_refusal",
+        "cuts": 2,
+        "median_ms": 3.011,
+        "repeats_ms": [
+          2.972,
+          2.868,
+          3.181,
+          2.898,
+          3.244,
+          3.219,
+          3.011
+        ],
+        "witness": [
+          [
+            5.0,
+            -41.0
+          ],
+          [
+            -15.0,
+            75.0
+          ]
+        ]
+      }
+    ],
+    "chebyshev_certified_full_image": 5,
+    "chebyshev_total": 5,
+    "chebyshev_details": [
+      {
+        "point": [
+          -599.0,
+          -418.0
+        ],
+        "rho": 0.0004620696283481563,
+        "delta": 0.9398496240601499,
+        "Delta0": 1017.0,
+        "rho_bound": 0.0009241392566963126,
+        "cheb_gap": 0.925987535209706,
+        "verdict": "certifiedParetoEfficient"
+      },
+      {
+        "point": [
+          -591.0,
+          -460.0
+        ],
+        "rho": 0.0003075474055493088,
+        "delta": 0.6464646464646471,
+        "Delta0": 1051.0,
+        "rho_bound": 0.0006150948110986176,
+        "cheb_gap": 0.6476948360868438,
+        "verdict": "certifiedParetoEfficient"
+      },
+      {
+        "point": [
+          -564.0,
+          -505.0
+        ],
+        "rho": 0.000993197750291607,
+        "delta": 2.1234567901234556,
+        "Delta0": 1069.0,
+        "rho_bound": 0.001986395500583214,
+        "cheb_gap": 2.1055792306182077,
+        "verdict": "certifiedParetoEfficient"
+      },
+      {
+        "point": [
+          -532.0,
+          -509.0
+        ],
+        "rho": 0.001321946963487824,
+        "delta": 2.75229357798165,
+        "Delta0": 1041.0,
+        "rho_bound": 0.002643893926975648,
+        "cheb_gap": 2.7152790630039902,
+        "verdict": "certifiedParetoEfficient"
+      },
+      {
+        "point": [
+          -514.0,
+          -522.0
+        ],
+        "rho": 0.0007112375533428178,
+        "delta": 1.4736842105263186,
+        "Delta0": 1036.0,
+        "rho_bound": 0.0014224751066856357,
+        "cheb_gap": 1.470839260312946,
+        "verdict": "certifiedParetoEfficient"
+      }
+    ]
+  },
+  {
+    "seed": 5,
+    "full_image_size": 5772,
+    "nondominated": 5,
+    "supported": 2,
+    "unsupported": 3,
+    "linear_runs": [
+      {
+        "point": [
+          -530.0,
+          -394.0
+        ],
+        "certified": false,
+        "reason": "finite_witness_refusal",
+        "cuts": 2,
+        "median_ms": 2.995,
+        "repeats_ms": [
+          4.408,
+          3.186,
+          2.995,
+          3.154,
+          2.879,
+          2.846,
+          2.911
+        ],
+        "witness": [
+          [
+            28.0,
+            -102.0
+          ],
+          [
+            -20.0,
+            70.0
+          ]
+        ]
+      },
+      {
+        "point": [
+          -514.0,
+          -407.0
+        ],
+        "certified": false,
+        "reason": "finite_witness_refusal",
+        "cuts": 2,
+        "median_ms": 3.031,
+        "repeats_ms": [
+          3.239,
+          3.031,
+          3.271,
+          3.013,
+          2.854,
+          2.864,
+          3.113
+        ],
+        "witness": [
+          [
+            12.0,
+            -89.0
+          ],
+          [
+            -36.0,
+            83.0
+          ]
+        ]
+      }
+    ],
+    "chebyshev_certified_full_image": 3,
+    "chebyshev_total": 3,
+    "chebyshev_details": [
+      {
+        "point": [
+          -530.0,
+          -394.0
+        ],
+        "rho": 0.00467375366568915,
+        "delta": 8.637096774193548,
+        "Delta0": 924.0,
+        "rho_bound": 0.0093475073313783,
+        "cheb_gap": 8.880131964809387,
+        "verdict": "certifiedParetoEfficient"
+      },
+      {
+        "point": [
+          -514.0,
+          -407.0
+        ],
+        "rho": 0.0019236194824181164,
+        "delta": 3.5433070866141705,
+        "Delta0": 921.0,
+        "rho_bound": 0.003847238964836233,
+        "cheb_gap": 3.5413834671317517,
+        "verdict": "certifiedParetoEfficient"
+      },
+      {
+        "point": [
+          -509.0,
+          -413.0
+        ],
+        "rho": 0.0010845986984815619,
+        "delta": 2.0,
+        "Delta0": 922.0,
+        "rho_bound": 0.0021691973969631237,
+        "cheb_gap": 2.0010845986984798,
+        "verdict": "certifiedParetoEfficient"
+      }
+    ]
+  }
+]

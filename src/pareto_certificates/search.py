@@ -1,17 +1,19 @@
-# SPDX-License-Identifier: LicenseRef-Proprietary-Research-Reproducibility-1.0
-# Copyright (c) 2026 Antonio Clim. All rights reserved.
-# See LICENSE.txt for permitted scholarly reproducibility use.
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Antonio Clim
 
-"""Linear-certificate search by delayed constraint generation.
+"""Numerical search for candidate weights by delayed constraint generation.
 
-The search routine has two deliberately separate notions: weak certification and
-strict-margin certification. A zero master margin is admissible for weak
-certification. It is not a refusal. This distinction is essential for candidates
-that are weakly Pareto optimal but have a zero supporting gap.
+A zero master margin is admissible for non-strict support. A negative margin
+requires exact corroboration. A positive result is always a proposal pending
+verification on the declared domain.
 """
 from __future__ import annotations
 
 from typing import Callable
+from fractions import Fraction
+
+from .core import _display, _integer, _radius, _tolerance, _vector
+from .support import _rational, support_interval
 
 import numpy as np
 from scipy.optimize import linprog
@@ -36,7 +38,7 @@ def _solve_master(cuts: list[np.ndarray], p: int, tol: float):
         return np.full(p, 1.0 / p), float("nan"), False, res.message
     lam = np.asarray(res.x[:p], dtype=float)
     t_star = float(res.x[p])
-    # Clean numerical dust without changing the mathematical boundary case.
+    # This rounding can miss singleton support. Recheck every proposal.
     lam[np.abs(lam) < tol] = 0.0
     if lam.sum() > 0:
         lam = lam / lam.sum()
@@ -53,120 +55,132 @@ def certificate_search(
     mode: str = "weak",
     gap_oracle: Callable | None = None,
 ) -> dict:
-    """Search for a linear certificate for f0 over an implicit domain V.
+    """Search the linear family without multipliers, under oracle assumptions.
 
-    Parameters
-    ----------
-    F_of:
-        Objective oracle F_of(x) -> objective vector.
-    separate:
-        Exact separation oracle: for a given lambda, returns a global minimiser
-        of lambda @ F(x) over V.
-    f0:
-        Objective vector of the candidate.
-    mode:
-        'weak' accepts zero-margin certificates. 'strict' requires a positive
-        strict gap, supplied by `gap_oracle` or inferred from the separator only
-        when the separator can exclude the candidate.
-    gap_oracle:
-        Optional callable gap_oracle(lambda) returning min_{x != x0}
-        lambda @ (F(x)-f0). This is separate from the separator value, which may
-        be zero simply because the separator returns the candidate.
+    This function always returns certified=False and claim=None. On a
+    proposal, conditional_claim states what would follow from independently
+    established feasibility, accurate objective values and global separation
+    over the declared domain including x0. Checking the arithmetic on one
+    returned solution alone cannot establish globality. For a supplied
+    complete feasible two-objective image, use certify_explicit_support.
 
-    Returns
-    -------
-    dict
-        Contains certified, reason, iters, lambda, separator_value,
-        strict_gap, stability_radius, master_margin and witness.
+    A finite_witness_refusal rules out support with zero multipliers using
+    the recorded differences. Check the rival decisions and their objective
+    values before applying this conclusion to a model.
+
+    The gap oracle excludes exactly one decision. Return the gap at the
+    supplied weights as a Fraction or integer for exact arithmetic, or
+    None when there is no rival. A floating-point estimate can suggest
+    a candidate but carries no radius guarantee. For exact inputs, the
+    conditional radius uses weights normalised by their exact sum.
+    Failure at the first supporting weights
+    is local, even when a different weight could establish a positive gap.
+    A negative floating-point LP margin alone never proves infeasibility.
     """
     if mode not in {"weak", "strict"}:
         raise ValueError("mode must be 'weak' or 'strict'")
-    f0 = np.asarray(f0, dtype=float)
+    for n in (p, max_iter):
+        if not _integer(n) or n < 1:
+            raise ValueError("positive integer dimension and iteration limit required")
+    p, max_iter = int(p), int(max_iter)
+    tol = _tolerance(tol)
+    if tol >= 1. / p:
+        raise ValueError("tolerance too large for the simplex")
+    f0 = _vector(f0, p, "candidate").copy()
+    baseline = tuple(map(Fraction, f0.tolist()))
     lam = np.full(p, 1.0 / p)
     cuts: list[np.ndarray] = []
-    seen: set[tuple[float, ...]] = set()
-    last_master_margin = None
+    exact_cuts = []
+    last_margin = None
+
+    def outcome(reason, scope="inconclusive", **details):
+        proposed = reason == "candidate_by_separation"
+        observed = _display(sep, "separator_value", details)
+        if observed is None:
+            details["separator_value_exact"] = str(sep)
+        out = dict(certified=False, proposed=proposed, claim=None,
+                   conditional_claim=None, reason=reason, scope=scope, iters=it,
+                   separation_calls=it, cuts_added=len(cuts), lam=lam.tolist(),
+                   separator_value=observed, strict_gap=None, stability_radius=None,
+                   master_margin=last_margin,
+                   witness=None if proposed else [c.tolist() for c in cuts])
+        out.update(details)
+        return out
 
     for it in range(1, max_iter + 1):
-        xs = separate(lam)
-        cut = np.asarray(F_of(xs), dtype=float) - f0
-        sep_value = float(lam @ cut)
-        if sep_value >= -tol:
-            strict_gap = None
-            stability_radius = None
+        xs = separate(lam.copy())
+        fx = _vector(F_of(xs), p, "separator objectives")
+        delta = tuple(Fraction(v) - b for v, b in zip(fx.tolist(), baseline))
+        weights = tuple(map(Fraction, lam.tolist()))
+
+        def dot(row):
+            return sum(w * v for w, v in zip(weights, row))
+
+        sep = dot(delta)
+        # A known feasible point or a stored rival cannot beat the separator.
+        if sep > 0 or any(dot(c) < sep for c in exact_cuts):
+            return outcome("inconsistent_separator")
+        if sep == 0:
+            gap = None
+            exact = False
+            details = {}
             if gap_oracle is not None:
-                strict_gap = float(gap_oracle(lam))
-                stability_radius = strict_gap / 2.0 if strict_gap > tol else 0.0
-            if mode == "strict" and (strict_gap is None or strict_gap <= tol):
-                return dict(
-                    certified=False,
-                    reason="no_strict_gap_certificate",
-                    iters=it,
-                    lam=lam.tolist(),
-                    separator_value=sep_value,
-                    strict_gap=strict_gap,
-                    stability_radius=stability_radius,
-                    master_margin=last_master_margin,
-                    witness=[c.tolist() for c in cuts],
-                )
-            claim = "pareto_efficient" if float(np.min(lam)) > tol else "weak_pareto"
-            return dict(
-                certified=True,
-                reason="verified_by_separation",
-                claim=claim,
-                iters=it,
-                lam=lam.tolist(),
-                separator_value=sep_value,
-                strict_gap=strict_gap,
-                stability_radius=stability_radius,
-                master_margin=last_master_margin,
-                witness=None,
-            )
+                raw = gap_oracle(lam.copy())
+                if raw is None:
+                    if any(delta) or exact_cuts:
+                        return outcome("inconsistent_gap_oracle")
+                    details["gap_kind"] = "absent"
+                else:
+                    exact = isinstance(raw, Fraction) or _integer(raw)
+                    gap = _rational(raw)
+                    # A different image at equal score is already a rival.
+                    if (gap < 0 or (gap > 0 and any(delta))
+                            or any(dot(c) < gap for c in exact_cuts)):
+                        return outcome("inconsistent_gap_oracle")
+                    details["gap_kind"] = "exact" if exact else "estimate"
+                    details["strict_gap"] = _display(gap, "strict_gap", details)
+                    if exact:
+                        normalised = gap / sum(weights)
+                        details["strict_gap_exact"] = str(gap)
+                        details["stability_radius_exact"] = str(normalised / 2)
+                        details["stability_radius"] = _radius(normalised, details)
+            if mode == "strict" and (gap is None or gap <= tol):
+                return outcome("no_strict_gap_certificate", "current_weights_only",
+                               **details)
+            strong = min(weights) > 0 or (exact and gap > 0)
+            return outcome("candidate_by_separation", "conditional_on_global_oracle",
+                           conditional_claim="pareto_efficient" if strong else "weak_pareto",
+                           **details)
 
-        key = tuple(np.round(cut, 12))
-        if key not in seen:
-            cuts.append(cut)
-            seen.add(key)
-
-        lam_new, t_star, ok, msg = _solve_master(cuts, p, tol)
-        last_master_margin = t_star if ok else None
-        if not ok:
-            return dict(
-                certified=False,
-                reason="master_infeasible",
-                iters=it,
-                lam=lam.tolist(),
-                separator_value=sep_value,
-                strict_gap=None,
-                stability_radius=None,
-                master_margin=None,
-                witness=[c.tolist() for c in cuts],
-                solver_message=msg,
-            )
-        if t_star < -tol:
-            return dict(
-                certified=False,
-                reason="finite_witness_refusal",
-                iters=it,
-                lam=lam_new.tolist(),
-                separator_value=sep_value,
-                strict_gap=None,
-                stability_radius=None,
-                master_margin=t_star,
-                witness=[c.tolist() for c in cuts],
-            )
-        # Boundary t*=0 is not a refusal for weak certification; it may be the
-        # only possible support. Continue with the boundary maximiser.
-        lam = lam_new
-
-    return dict(
-        certified=False,
-        reason="iteration_limit",
-        iters=max_iter,
-        lam=lam.tolist(),
-        separator_value=None,
-        strict_gap=None,
-        stability_radius=None,
-        master_margin=last_master_margin,
-        witness=[c.tolist() for c in cuts],
-    )
+        if delta in exact_cuts:
+            return outcome("repeated_violated_cut")
+        try:
+            with np.errstate(over="raise", invalid="raise"):
+                cut = fx - f0
+        except FloatingPointError:
+            return outcome("cut_out_of_range", separator_value_exact=str(sep),
+                           cut_exact=[str(v) for v in delta])
+        exact_cuts.append(delta)
+        cuts.append(cut)
+        try:
+            proposal, t, ok, msg = _solve_master(cuts, p, tol)
+        except (RuntimeError, ValueError, ArithmeticError) as exc:
+            last_margin = None
+            return outcome("master_solver_failure", solver_message=str(exc))
+        if not ok or not np.isfinite(t):
+            last_margin = None
+            return outcome("master_solver_failure", solver_message=str(msg))
+        last_margin = float(t)
+        if t < -tol:
+            # At p=2 the witness is an exact empty intersection of intervals
+            # from the original objective differences, prior to LP rounding.
+            if p == 2 and support_interval([(0, 0), *exact_cuts], 0) is None:
+                return outcome("finite_witness_refusal", "linear_family",
+                               witness_exact=[[str(x) for x in c] for c in exact_cuts])
+            return outcome("unconfirmed_negative_master_margin")
+        if (np.shape(proposal) != (p,) or not np.isfinite(proposal).all()
+                or np.any(proposal < 0) or abs(sum(proposal) - 1.) > 1e-10):
+            return outcome("invalid_master_weights")
+        if it == max_iter:
+            return outcome("iteration_limit")
+        lam = proposal

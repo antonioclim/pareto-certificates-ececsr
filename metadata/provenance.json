@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "technical_basis": {
+    "asset": "pareto-certificates-ececsr-reproducibility-kit-v1.1.0.zip",
+    "asset_page": "https://github.com/antonioclim/pareto-certificates-ececsr/releases/tag/v1.1.0",
+    "sha256": "03ec9fc7fca9dafffb3545128bb7d256b5d71acf935b87fd369f8c613d96db14",
+    "matching_commit": "988d463f78480ea064a5e337e08d44204c26083c",
+    "tree": "558d5f5e9b88b77a0bbadc5e8dbd87f2910f91d5"
+  },
+  "historical_archive": {
+    "doi": "10.5281/zenodo.21039178",
+    "sha256": "7d883f9ddc48c47ab9974ddfdc08bca95cd69b57d00068241a30625e904c2806",
+    "matching_commit": "be96e299f9cccc6e76fb0d8a35cf6f29b40dc522",
+    "all_versions": "10.5281/zenodo.21037654",
+    "earlier_record": "10.5281/zenodo.21037655",
+    "tree": "a2dae46b2dfe9486c7f9f9529100e9b0d7ee9202"
+  },
+  "comparison": "Each matching commit has the same relative file names and bytes as the corresponding extracted archive. The GitHub release asset differs from the tagged source.",
+  "earlier_figure_files_in_original_archive": {
+    "Fig1.eps": "43bce4733f3895f8788cadc300a7fc7fa1117800b049861610910204cd372de1",
+    "Fig1.png": "6ad5263243afed3fa17900a47d04065a6484306c0cb54e6be47aea9fecc4d716",
+    "make_fig1.py": "6dd5804cad7366283dcecaf1b5eaef9f5ec55a68621728b86afb577c651fed83"
+  },
+  "terms": {
+    "code": "MIT",
+    "original_research_materials": "CC-BY-4.0",
+    "scope": "RIGHTS.md"
+  }
+}

@@ -1,8 +1,13 @@
 {
-  "python": "3.13.5",
+  "python": "3.12.16",
+  "platform": "Linux x86_64",
   "numpy": "2.3.5",
   "scipy": "1.17.0",
-  "pytest": "9.0.2",
   "matplotlib": "3.10.8",
-  "platform": "Linux container validation environment"
+  "runner": "unittest.FunctionTestCase",
+  "kit": "1.2.0",
+  "figure_dependencies": {
+    "pillow": "13.0.0"
+  },
+  "reference_lock": "requirements-lock.txt"
 }

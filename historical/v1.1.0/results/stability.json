@@ -1,0 +1,11 @@
+{
+  "gamma": 6.199999999999989,
+  "stability_radius": 3.0999999999999943,
+  "trials": 1000,
+  "survived": 1000,
+  "failed": 0,
+  "lambda_used": [
+    0.6,
+    0.4
+  ]
+}

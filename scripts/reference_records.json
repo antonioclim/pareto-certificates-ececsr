@@ -1,0 +1,13 @@
+{
+  "content_sha256": {
+    "assignment_supported.json": "ce8a3bbd8e436d36fff18dafd5790a723e84ad8353bd1cf7058d913eaa489ed0",
+    "diagnostics.json": "9265ebefa5de1a6743ec0b41c8066509bde830eeb7a82d3baa55e576e513cd56",
+    "fractional.json": "afe097a7a2be3f7f56d595ca66df788aa6abe23495f86564d9d808f4b34733ff",
+    "fronts.json": "da069f5707f8e5a2929525f89343555b41daeb60e81de8f18db31edfebb4ebc7",
+    "knapsack_supported.json": "fa13da5da74adb0378a2fd880d94a5e88ae8925aaa50c692f2a438f747f677ed",
+    "negative_control.json": "bb08fccf034d39ce6ce3b6838133266b0475e9db82af317985791b8f0a099a3d",
+    "procurement.json": "42c7ff61f36cc7e3e272a0a0c68a5c93d72eb4c77f5f66f64e81f027b653261a",
+    "stability.json": "ea2b4a39c6cbdae082f102a5bbd4758f35d552e7b4acf40c2e47ebbf472fad10"
+  },
+  "kit_version": "1.2.0"
+}

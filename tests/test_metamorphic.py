@@ -1,6 +1,5 @@
-# SPDX-License-Identifier: LicenseRef-Proprietary-Research-Reproducibility-1.0
-# Copyright (c) 2026 Antonio Clim. All rights reserved.
-# See LICENSE.txt for permitted scholarly reproducibility use.
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Antonio Clim
 
 """Metamorphic and property tests tying the code to the manuscript theorems."""
 import sys
@@ -82,7 +81,7 @@ def test_chebyshev_rejects_dominated_point_on_full_image():
     assert rho == 0.0 or delta <= 0.0
 
 
-def test_proposition1_stability_radius():
+def test_section_3_3_stability_radius():
     for _ in range(300):
         n, p = int(rng.integers(3, 10)), int(rng.integers(2, 4))
         F = rng.normal(size=(n, p))
@@ -102,8 +101,8 @@ def test_zero_margin_weak_certificate_not_refused():
     F_of = lambda i: Y[int(i)]
     separate = lambda lam: int(np.argmin(Y @ lam))
     out = certificate_search(F_of, separate, Y[1], mode="weak")
-    assert out["certified"] is True
-    assert out["claim"] == "weak_pareto"
+    assert out["proposed"] and not out["certified"]
+    assert out["claim"] is None and out["conditional_claim"] == "weak_pareto"
     out_strict = certificate_search(F_of, separate, Y[1], mode="strict", gap_oracle=lambda lam: 0.0)
     assert out_strict["certified"] is False
     assert out_strict["reason"] == "no_strict_gap_certificate"

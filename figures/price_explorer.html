@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When can bid D win? · Price caps and adjustment thresholds</title>
+<style>
+:root{color-scheme:light;--text:#142f40;--muted:#415c6b;--green:#006451;--rust:#9c381b;--line:#c8d6dd}
+*{box-sizing:border-box}
+body{margin:0;background:#f2f6f7;color:var(--text);font:16px/1.48 system-ui,sans-serif}
+main{max-width:980px;margin:1.5rem auto;background:white;padding:2rem clamp(1rem,4vw,2.4rem);border-top:5px solid var(--green)}
+h1{font:700 clamp(1.9rem,4vw,2.6rem)/1.08 Georgia,serif;margin:.45rem 0 1rem}
+h2{font-size:1.17rem;margin:1.4rem 0 .45rem}
+p{margin:.5rem 0 1rem}
+.tag{font-size:.77rem;font-weight:700;letter-spacing:.1em;color:var(--green);text-transform:uppercase}
+.muted,figcaption,footer{font-size:.91rem;color:var(--muted)}
+button,input,select{font:inherit;color:var(--text);border:1px solid #79919d;border-radius:4px;background:white;padding:.47rem .6rem;max-width:100%}
+button{cursor:pointer}button:hover,button[aria-pressed=true],button[type=submit]{background:var(--text);color:white}
+button[type=submit]:hover{background:var(--green)}
+:focus-visible{outline:3px solid #c64b10;outline-offset:3px}
+#controls{margin-top:1.5rem;display:grid;grid-template-columns:1fr minmax(13rem,35%);column-gap:1.2rem;row-gap:.65rem}
+label{display:block;font-weight:700;margin-bottom:.3rem}
+#dataset{width:100%}
+.entry{display:flex;gap:.45rem}#amount{min-width:0;width:100%;font-variant-numeric:tabular-nums}
+input[aria-invalid=true]{border:2px solid #a00000}
+#help{margin:.35rem 0 .25rem}
+#error{font-weight:600;color:#91210d;margin:.15rem 0}
+#error:empty{margin:0}
+#slider{width:100%;padding:0;accent-color:var(--green);margin:.6rem 0}
+.jump{display:flex;gap:.4rem;flex-wrap:wrap}
+.jump button{font-size:.88rem}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;font-variant-numeric:tabular-nums}
+.stats article{background:#edf3f7;padding:.85rem}
+.stats article:last-child{background:#e2f4ef}
+.stats h3,.stats span{font-size:.9rem;display:block;margin:0}
+.stats strong{display:block;font-size:clamp(1.25rem,2.5vw,1.55rem);margin:.2em 0;line-height:1.18}
+.result{padding:.75rem .95rem;border-left:4px solid var(--green);background:#eef7f5}
+.result.open{border-color:var(--rust);background:#fff3e9}
+.scroll{overflow-x:auto}
+figure{margin:1rem 0}
+svg{display:block;width:100%;min-width:620px;background:#fafcfd}
+.legend{display:flex;gap:.5rem 1.4rem;flex-wrap:wrap;font-size:.92rem;margin:.5rem 0}
+i{display:inline-block;width:25px;border-top:3px solid var(--green);vertical-align:middle}
+.rise{border-top:3px dashed var(--rust)}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;font-size:.94rem}
+caption{text-align:left;margin:.4rem 0;font-weight:650}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:.5rem .65rem}
+thead th{background:var(--text);color:white}
+th:first-child{text-align:left}td{white-space:nowrap}
+tr.selected{background:#dbf0eb;font-weight:700}
+tr.out{color:#7b3826}
+details{margin-top:.95rem;border-top:1px solid var(--line);padding:.8rem 0}
+summary{cursor:pointer;font-weight:700}
+footer{margin-top:1rem;border-top:1px solid var(--line);padding-top:.9rem}
+[hidden]{display:none!important}
+@media(max-width:680px){
+  main{margin:0;padding-top:1.3rem}
+  #controls,.stats{grid-template-columns:minmax(0,1fr)}
+  .stats article{padding:.65rem .85rem}
+  .stats strong{margin:.1em 0}
+  table{font-size:.86rem}th,td{padding:.4rem}
+}
+@media print{
+  body,main{background:white;margin:0;padding:0;border:0}
+  #controls,#help,#slider,.jump,#slidehelp{display:none}
+  svg{min-width:0}
+  table,figure,.stats,.result{break-inside:avoid}
+  th,td,thead th{background:white;color:black}
+  .scroll{overflow:visible}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="tag">Procurement · Synthetic example</div>
+<h1>When can bid D win?</h1>
+<p>A buyer awards ten lots to one supplier. The buyer first screens prices against an inclusive cap, then adds a common charge per day of delivery. Each price can change independently by up to the same amount. How much adjustment would let D attain the lowest cost, allowing ties?</p>
+</header>
+<noscript><p>This page needs JavaScript to calculate the thresholds. With bid G, a cap of €16,500 requires €750 per bid. Raising the cap to €16,750 increases the minimum to €750.01 on a cent grid.</p></noscript>
+<form id="controls" novalidate>
+<div>
+<label for="dataset">Bids that meet the capacity requirement</label>
+<select id="dataset">
+<option value="ABDE">A, B, D and E</option>
+<option value="ABDEF">Add F · €9,000 and five days</option>
+<option value="ABDEG" selected>Add G · €15,000 and three days</option>
+</select>
+</div>
+<div>
+<label for="amount">Price cap (€)</label>
+<div class="entry"><input type="text" inputmode="decimal" id="amount" value="16500.00" autocomplete="off" aria-invalid="false" aria-describedby="help error">
+<button type="submit">Apply</button></div>
+</div>
+</form>
+<p class="muted" id="help">Enter 14000 to 19000 with up to two decimal places. Use a point or comma for decimals and no thousands separator. Press Enter to apply or Escape to restore the previous cap.</p>
+<p id="error" role="alert"></p>
+<input id="slider" aria-label="Price cap in euros, in steps of one cent" aria-describedby="slidehelp" type="range" min="1400000" max="1900000" step="1" value="1650000" aria-valuetext="€16,500.00">
+<p id="slidehelp" class="muted">Use the slider or choose a cap below. Arrow keys move by one cent. Page Up and Page Down move by €100.</p>
+<div id="jump" role="group" aria-label="Preset caps in euros" class="jump"></div>
+<section id="results" aria-labelledby="heading" hidden>
+<div aria-live="polite" aria-atomic="true">
+<h2 id="heading"></h2>
+<div class="stats">
+<article><h3>List fixed at entry</h3><strong id="before"></strong><span>Minimum per bid</span></article>
+<article><h3>Cap reapplied</h3><strong id="after"></strong><span id="status"></span></article>
+<article><h3>Minimum on a cent grid</h3><strong id="tick"></strong><span>With the cap reapplied</span></article>
+</div>
+<p class="result" id="reason"></p>
+</div>
+<figure>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable threshold graph">
+<svg viewBox="0 0 780 250" id="chart" role="img" aria-label="Adjustment threshold by cap"></svg>
+</div>
+<figcaption>
+<div class="legend"><span><i></i> ● Minimum attained</span><span><i class="rise"></i> ○ Infimum unattained</span></div>
+<span id="intervals"></span>
+</figcaption>
+</figure>
+<h2>Check the minimum in cents</h2>
+<p id="witness"></p>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable cost comparison">
+<table>
+<caption id="caption"></caption>
+<thead><tr><th scope="col">Bid</th><th scope="col">Days</th><th scope="col">Initial price</th><th scope="col">Adjusted price</th><th scope="col">Total cost</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+</div>
+<p class="muted">Bid C can supply only eight lots. Its price of €8,000 and delivery time of four days therefore play no part in the comparison. A price exactly at the cap remains eligible. Total cost may exceed the cap.</p>
+<details>
+<summary>Why does the result depend on when the buyer checks the cap?</summary>
+<p>On the fixed list, only bids that initially meet the price cap enter the comparison. Those bids stay in the comparison after adjustment. When the buyer checks the cap again, raising a rival’s price can remove it. Prices remain non-negative and delivery times stay fixed.</p>
+<p>With the original four eligible bids, three parts of A and one of B give a benchmark of €11,500 at D’s four days. If B remains in the comparison, D needs a unilateral discount of €2,500. Allowing all bids to change independently closes the same gap with €1,250 per bid. The benchmark is a weighted average, although the buyer awards the whole contract to one supplier.</p>
+<p>Adding G introduces a second benchmark. Equal shares of A and G cost €12,500 at four days, which gives a threshold of €750 per bid. Select G and compare caps of €16,500 and €16,750. The threshold stays at €750 but the minimum on the cent grid changes. F and G are separate scenarios.</p>
+<p id="derivation"></p>
+</details>
+</section>
+<footer>The model allows a finite, non-negative daily rate and accepts a tie for first place. Prices change in a hypothetical sensitivity analysis. An individual supplier controls only its own bid. The example uses no observed market data.</footer>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const minCap=1400000, maxCap=1900000, initial=1650000;
+const bids={A:[1000000,5], B:[1600000,1], D:[1400000,4], E:[1100000,6], F:[900000,5], G:[1500000,3]};
+const catalogues=['ABDE','ABDEF','ABDEG'];
+const presets=[14000,15000,15750,16000,16500,16750,17250,17625,19000];
+const money=new Intl.NumberFormat('en-GB',{style:'currency',currency:'EUR'});
+const fmt=x=>money.format(x/100);
+const unit=x=>x.toLocaleString('en-GB');
+let current=initial;
+
+// All prices and caps are integer cents. These three catalogues have integral
+// obstruction heights and a daily rate in whole cents at every tested cap.
+function parseCap(raw){
+  if(typeof raw!=='string') return null;
+  const text=raw.trim();
+  const match=/^([0-9]{5})(?:[.,]([0-9]{1,2}))?$/.exec(text);
+  if(!match) return null;
+  const c=Number(match[1])*100+Number((match[2]||'').padEnd(2,'0'));
+  return c>=minCap && c<=maxCap ? c : null;
+}
+
+// A faster rival and a slower partner match D's delivery time. Compare
+// candidate benchmarks by cross multiplication before taking any quotient.
+function compile(set){
+  const [p,d]=bids.D;
+  const fast=Array.from(set).filter(j=>bids[j][1]<d);
+  const slow=Array.from(set).filter(j=>bids[j][1]>d);
+  const arms=fast.map(j=>{
+    const [s,t]=bids[j];
+    let num=s,den=1,other='';
+    for(const k of slow){
+      const [a,b]=bids[k], q=(b-d)*s+(d-t)*a, m=b-t;
+      if(q*den<num*m){num=q;den=m;other=k;}
+    }
+    const height=Math.max(0,(den*p-num)/(2*den));
+    if(!Number.isSafeInteger(height)) throw Error('A different monetary grid is required.');
+    return {s,height,j,other};
+  }).sort((a,b)=>a.s-b.s||b.height-a.height);
+  const intervals=[];
+  let previous=0;
+  for(const a of arms){
+    if(a.height<=previous) continue;
+    intervals.push([a.s+previous,a.s+a.height]);
+    previous=a.height;
+  }
+  return {arms,slow,intervals};
+}
+const profiles=Object.fromEntries(catalogues.map(set=>[set,compile(set)]));
+
+function calculate(set,c){
+  if(!catalogues.includes(set)||!Number.isSafeInteger(c)||c<minCap||c>2000000)
+    throw Error('Unsupported catalogue or cap.');
+  let r=0,blocking='',fixed=0;
+  for(const {s,height,j} of profiles[set].arms){
+    if(s<=c) fixed=Math.max(fixed,height);
+    const bound=Math.max(0,Math.min(c-s,height));
+    if(bound>r){r=bound;blocking='';}
+    if(bound===r && c-s===r && r<height) blocking=j;
+  }
+  const increment=r+(blocking?1:0);
+  const [price,time]=bids.D;
+  let rate=0;
+  for(const k of profiles[set].slow){
+    const [s,t]=bids[k];
+    rate=Math.max(rate,(price-s-2*r)/(t-time));
+  }
+  if(!Number.isSafeInteger(rate)) throw Error('The example rate must be exact in cents.');
+  const rows=Array.from(set,j=>{
+    const [p,d]=bids[j],adjusted=p+(j==='D'?-increment:increment);
+    return {j,d,p,adjusted,cost:adjusted>c?null:adjusted+d*rate};
+  });
+  const costD=rows.find(row=>row.j==='D').cost;
+  if(costD===null || rows.some(row=>row.cost!==null&&row.cost<costD))
+    throw Error('The proposed adjustment fails the full comparison.');
+  return {r,blocking,increment,fixed,rate,rows,costD};
+}
+
+function chart(set,c,z){
+  const profile=profiles[set];
+  const x=u=>75+(u-minCap)*660/(maxCap-minCap), y=v=>195-v*149/162500;
+  const vertices=[minCap,...profile.intervals.flat(),maxCap];
+  let s='<g fill="#203849" font-family="system-ui,sans-serif" font-size="15">';
+  s+='<text x="75" y="21" font-weight="600">Adjustment per bid (€)</text>';
+  for(const amount of [0,500,750,1000,1250,1625]){
+    const a=y(amount*100);
+    s+='<path d="M75 '+a+' H735" stroke="#cfdae0" fill="none"/>';
+    s+='<text x="64" y="'+(a+5)+'" text-anchor="end">'+unit(amount)+'</text>';
+  }
+  for(const amount of [14000,15000,16000,17000,18000,19000]){
+    const a=x(amount*100);
+    s+='<text x="'+a+'" y="217" text-anchor="middle">'+unit(amount)+'</text>';
+  }
+  s+='<text x="405" y="241" font-weight="600" text-anchor="middle">Reapplied price cap (€)</text>';
+  for(let i=1;i<vertices.length;i++){
+    const a=vertices[i-1],b=vertices[i],u=calculate(set,a),v=calculate(set,b);
+    s+='<path d="M'+x(a)+' '+y(u.r)+' L'+x(b)+' '+y(v.r)+'" fill="none" stroke-width="3.5" '+
+       (u.blocking?'stroke="#9c381b" stroke-dasharray="7 4"':'stroke="#006451"')+'/>';
+  }
+  for(const a of vertices.slice(1,-1)){
+    const u=calculate(set,a);
+    s+='<circle cx="'+x(a)+'" cy="'+y(u.r)+'" r="4.3" stroke="#142f40" stroke-width="2" fill="'+(u.blocking?'white':'#142f40')+'"/>';
+  }
+  const cx=x(c),cy=y(z.r),colour=z.blocking?'#9c381b':'#006451';
+  s+='<path d="M'+cx+' 31 V195" stroke="#142f40" stroke-dasharray="2 3" fill="none"/>';
+  s+='<circle cx="'+cx+'" cy="'+cy+'" r="9" stroke="'+colour+'" stroke-width="1.5" fill="white"/>';
+  s+='<circle id="selected-point" cx="'+cx+'" cy="'+cy+'" r="5" stroke="'+colour+'" stroke-width="2.5" fill="'+(z.blocking?'white':colour)+'"/>';
+  $('chart').innerHTML=s+'</g>';
+  $('chart').setAttribute('aria-label','Reapplied cap '+fmt(c)+', threshold '+fmt(z.r)+', '+(z.blocking?'unattained':'attained')+'.');
+  $('intervals').textContent='The infimum is unattained '+profile.intervals.map(([a,b])=>
+    'from '+fmt(a)+' up to but excluding '+fmt(b)).join(' and ')+'. The line extends to €19,000.';
+}
+
+function show(c){
+  if(!Number.isSafeInteger(c)||c<minCap||c>maxCap) throw Error('Cap out of range.');
+  const set=$('dataset').value,z=calculate(set,c);
+  current=c;
+  $('amount').value=(c/100).toFixed(2);
+  $('amount').setAttribute('aria-invalid','false');
+  $('error').textContent='';
+  $('slider').value=String(c);
+  $('slider').setAttribute('aria-valuetext',fmt(c));
+  $('heading').textContent='Bids '+Array.from(set).join(', ')+' · Cap '+fmt(c);
+  $('before').textContent=fmt(z.fixed);
+  $('after').textContent=fmt(z.r);
+  $('tick').textContent=fmt(z.increment);
+  $('status').textContent=z.blocking?'Infimum unattained':'Minimum attained';
+  $('reason').className=z.blocking?'result open':'result';
+  $('reason').textContent=z.blocking?
+    'With a limit of '+fmt(z.r)+', bid '+z.blocking+' can at most reach the cap. It remains eligible and, together with bid '+profiles[set].arms.find(a=>a.j===z.blocking).other+', rules out D at every daily rate. Any positive increase in the limit allows its exclusion. Here the next cent is enough.':
+    (z.r?'D can tie for the lowest cost with an adjustment of exactly '+fmt(z.r)+' per bid.':'D can already achieve the lowest cost with no price adjustment.');
+  $('witness').textContent='At '+fmt(z.rate)+' per day, reduce D’s price by '+fmt(z.increment)+' and raise each rival’s price by the same amount. D’s total cost is '+fmt(z.costD)+'.';
+  $('caption').textContent='Reapplied cap of '+fmt(c)+' before delivery charges';
+  $('rows').innerHTML=z.rows.map(({j,d,p,adjusted,cost})=>
+    '<tr class="'+(j==='D'?'selected':cost===null?'out':'')+'"><th scope="row">'+j+'</th><td>'+d+'</td><td>'+fmt(p)+'</td><td>'+fmt(adjusted)+'</td><td>'+(cost===null?'Above cap':fmt(cost))+'</td></tr>').join('');
+  $('derivation').textContent='For this catalogue, the active comparisons on a fixed list are '+
+    profiles[set].arms.map(a=>a.j+' with '+a.other+' (threshold '+fmt(a.height)+')').join(' and ')+
+    '. Only initially eligible pairs count on the fixed list. For a reapplied cap, each threshold is limited by the distance from the faster rival’s initial price to the cap, with negative distances replaced by zero. The largest of these bounds determines the infimum.';
+  chart(set,c,z);
+  for(const button of $('jump').children)
+    button.setAttribute('aria-pressed',String(Number(button.value)===c));
+  $('results').hidden=false;
+}
+
+function apply(){
+  const c=parseCap($('amount').value);
+  if(c===null){
+    $('results').hidden=true;
+    $('amount').setAttribute('aria-invalid','true');
+    $('error').textContent='Enter a price cap from 14000 to 19000 with at most two decimal places. No rounding has been applied.';
+    return false;
+  }
+  show(c);
+  return true;
+}
+$('amount').oninput=()=>{
+  $('results').hidden=true;
+  $('amount').setAttribute('aria-invalid','false');
+  $('error').textContent='';
+};
+$('amount').onchange=apply;
+$('amount').onkeydown=event=>{
+  if(event.key==='Escape'){event.preventDefault();show(current);}
+};
+$('controls').onsubmit=event=>{
+  event.preventDefault();
+  if(!apply()) $('amount').focus();
+};
+$('dataset').onchange=apply;
+$('slider').oninput=()=>show(Number($('slider').value));
+$('slider').onkeydown=event=>{
+  if(event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
+  const move={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1,PageUp:10000,PageDown:-10000};
+  const key=event.key;
+  if(key!=='Home'&&key!=='End'&&!Object.prototype.hasOwnProperty.call(move,key)) return;
+  event.preventDefault();
+  // Native range controls stop at their endpoints. Typed caps are checked separately.
+  show(key==='Home'?minCap:key==='End'?maxCap:Math.min(maxCap,Math.max(minCap,current+move[key])));
+};
+for(const euros of presets){
+  const button=document.createElement('button');
+  button.type='button';
+  button.value=String(euros*100);
+  button.textContent='€'+unit(euros);
+  button.setAttribute('aria-pressed','false');
+  button.onclick=()=>show(euros*100);
+  $('jump').appendChild(button);
+}
+show(initial);
+</script>
+</body>
+</html>

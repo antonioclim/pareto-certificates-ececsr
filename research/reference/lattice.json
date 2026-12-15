@@ -1,0 +1,6 @@
+{
+  "cases": 8505,
+  "ceil_alone_fails": 7,
+  "price_vectors_tested_until_first_winner": 37809,
+  "tick_changes_value": 1600
+}

@@ -1,0 +1,967 @@
+{
+  "examples": [
+    {
+      "attained": true,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ]
+      ],
+      "branches": 8,
+      "cap": "14000",
+      "closed_branches_at_best_infimum": 1,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "10000",
+          "16000",
+          "14000",
+          "11000"
+        ],
+        "daily_rate": "4000",
+        "eligible_indices": [
+          0,
+          2,
+          3
+        ],
+        "radius": "0"
+      },
+      "id": "ABDE-14",
+      "infimum": "0",
+      "open_branches_at_best_infimum": 0,
+      "selected_index": 2
+    },
+    {
+      "attained": false,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ]
+      ],
+      "branches": 8,
+      "cap": "16000",
+      "closed_branches_at_best_infimum": 0,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "100000001/10000",
+          "320000001/20000",
+          "139999999/10000",
+          "109999999/10000"
+        ],
+        "daily_rate": "19999999/5000",
+        "eligible_indices": [
+          0,
+          2,
+          3
+        ],
+        "radius": "1/10000"
+      },
+      "id": "ABDE-16",
+      "infimum": "0",
+      "open_branches_at_best_infimum": 1,
+      "selected_index": 2
+    },
+    {
+      "attained": false,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ]
+      ],
+      "branches": 8,
+      "cap": "16500",
+      "closed_branches_at_best_infimum": 0,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "105000001/10000",
+          "330000001/20000",
+          "134999999/10000",
+          "104999999/10000"
+        ],
+        "daily_rate": "14999999/5000",
+        "eligible_indices": [
+          0,
+          2,
+          3
+        ],
+        "radius": "5000001/10000"
+      },
+      "id": "ABDE-16.5",
+      "infimum": "500",
+      "open_branches_at_best_infimum": 1,
+      "selected_index": 2
+    },
+    {
+      "attained": false,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ]
+      ],
+      "branches": 8,
+      "cap": "17249999999999999999999/1000000000000000000",
+      "closed_branches_at_best_infimum": 0,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "11250000099999999999999/1000000000000000000",
+          "17250000049999999999999/1000000000000000000",
+          "12749999900000000000001/1000000000000000000",
+          "9750000299999999999997/1000000000000000000"
+        ],
+        "daily_rate": "749999900000000000001/500000000000000000",
+        "eligible_indices": [
+          0,
+          2,
+          3
+        ],
+        "radius": "1250000099999999999999/1000000000000000000"
+      },
+      "id": "ABDE-before-switch",
+      "infimum": "1249999999999999999999/1000000000000000000",
+      "open_branches_at_best_infimum": 1,
+      "selected_index": 2
+    },
+    {
+      "attained": true,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ]
+      ],
+      "branches": 8,
+      "cap": "17250",
+      "closed_branches_at_best_infimum": 1,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "11250",
+          "17250",
+          "12750",
+          "9750"
+        ],
+        "daily_rate": "1500",
+        "eligible_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "radius": "1250"
+      },
+      "id": "ABDE-17.25",
+      "infimum": "1250",
+      "open_branches_at_best_infimum": 1,
+      "selected_index": 2
+    },
+    {
+      "attained": true,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ]
+      ],
+      "branches": 8,
+      "cap": "30000",
+      "closed_branches_at_best_infimum": 1,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "11250",
+          "17250",
+          "12750",
+          "9750"
+        ],
+        "daily_rate": "1500",
+        "eligible_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "radius": "1250"
+      },
+      "id": "ABDE-30",
+      "infimum": "1250",
+      "open_branches_at_best_infimum": 0,
+      "selected_index": 2
+    },
+    {
+      "attained": false,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ],
+        [
+          "9000",
+          "5"
+        ]
+      ],
+      "branches": 16,
+      "cap": "16000",
+      "closed_branches_at_best_infimum": 0,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "99999999/10000",
+          "320000001/20000",
+          "139999999/10000",
+          "109999999/10000",
+          "90000001/10000"
+        ],
+        "daily_rate": "24999999/5000",
+        "eligible_indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "radius": "1/10000"
+      },
+      "id": "ABDEF-16",
+      "infimum": "0",
+      "open_branches_at_best_infimum": 1,
+      "selected_index": 2
+    },
+    {
+      "attained": false,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ],
+        [
+          "9000",
+          "5"
+        ]
+      ],
+      "branches": 16,
+      "cap": "17250",
+      "closed_branches_at_best_infimum": 0,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "102500001/10000",
+          "345000001/20000",
+          "127499999/10000",
+          "97499999/10000",
+          "102500001/10000"
+        ],
+        "daily_rate": "12499999/5000",
+        "eligible_indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "radius": "12500001/10000"
+      },
+      "id": "ABDEF-17.25",
+      "infimum": "1250",
+      "open_branches_at_best_infimum": 1,
+      "selected_index": 2
+    },
+    {
+      "attained": true,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ],
+        [
+          "9000",
+          "5"
+        ]
+      ],
+      "branches": 16,
+      "cap": "17625",
+      "closed_branches_at_best_infimum": 1,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "10625",
+          "17625",
+          "12375",
+          "9375",
+          "10625"
+        ],
+        "daily_rate": "1750",
+        "eligible_indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "radius": "1625"
+      },
+      "id": "ABDEF-17.625",
+      "infimum": "1625",
+      "open_branches_at_best_infimum": 1,
+      "selected_index": 2
+    },
+    {
+      "attained": true,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ],
+        [
+          "15000",
+          "3"
+        ]
+      ],
+      "branches": 16,
+      "cap": "16500",
+      "closed_branches_at_best_infimum": 1,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "10750",
+          "16625",
+          "13250",
+          "10250",
+          "15750"
+        ],
+        "daily_rate": "2500",
+        "eligible_indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "radius": "750"
+      },
+      "id": "ABDEG-16.5",
+      "infimum": "750",
+      "open_branches_at_best_infimum": 0,
+      "selected_index": 2
+    },
+    {
+      "attained": false,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ],
+        [
+          "15000",
+          "3"
+        ]
+      ],
+      "branches": 16,
+      "cap": "16750",
+      "closed_branches_at_best_infimum": 0,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "107500001/10000",
+          "335000001/20000",
+          "132499999/10000",
+          "102499999/10000",
+          "157499997/10000"
+        ],
+        "daily_rate": "12499999/5000",
+        "eligible_indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "radius": "7500001/10000"
+      },
+      "id": "ABDEG-16.75",
+      "infimum": "750",
+      "open_branches_at_best_infimum": 1,
+      "selected_index": 2
+    },
+    {
+      "attained": true,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ],
+        [
+          "15000",
+          "3"
+        ]
+      ],
+      "branches": 16,
+      "cap": "17250",
+      "closed_branches_at_best_infimum": 1,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "11250",
+          "17250",
+          "12750",
+          "9750",
+          "14250"
+        ],
+        "daily_rate": "1500",
+        "eligible_indices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "radius": "1250"
+      },
+      "id": "ABDEG-17.25",
+      "infimum": "1250",
+      "open_branches_at_best_infimum": 1,
+      "selected_index": 2
+    },
+    {
+      "attained": false,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "16000",
+          "2"
+        ]
+      ],
+      "branches": 32,
+      "cap": "16000",
+      "closed_branches_at_best_infimum": 0,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "100000001/10000",
+          "320000001/20000",
+          "139999999/10000",
+          "109999999/10000",
+          "320000001/20000",
+          "320000001/20000"
+        ],
+        "daily_rate": "19999999/5000",
+        "eligible_indices": [
+          0,
+          2,
+          3
+        ],
+        "radius": "1/10000"
+      },
+      "id": "repeated-16",
+      "infimum": "0",
+      "open_branches_at_best_infimum": 1,
+      "selected_index": 2
+    },
+    {
+      "attained": false,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "16000",
+          "2"
+        ]
+      ],
+      "branches": 32,
+      "cap": "16500",
+      "closed_branches_at_best_infimum": 0,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "105000001/10000",
+          "330000001/20000",
+          "134999999/10000",
+          "104999999/10000",
+          "330000001/20000",
+          "330000001/20000"
+        ],
+        "daily_rate": "14999999/5000",
+        "eligible_indices": [
+          0,
+          2,
+          3
+        ],
+        "radius": "5000001/10000"
+      },
+      "id": "repeated-16.5",
+      "infimum": "500",
+      "open_branches_at_best_infimum": 1,
+      "selected_index": 2
+    },
+    {
+      "attained": true,
+      "bids": [
+        [
+          "10000",
+          "5"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "14000",
+          "4"
+        ],
+        [
+          "11000",
+          "6"
+        ],
+        [
+          "16000",
+          "1"
+        ],
+        [
+          "16000",
+          "2"
+        ]
+      ],
+      "branches": 32,
+      "cap": "17250",
+      "closed_branches_at_best_infimum": 1,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "11250",
+          "17250",
+          "12750",
+          "9750",
+          "17250",
+          "15750"
+        ],
+        "daily_rate": "1500",
+        "eligible_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "radius": "1250"
+      },
+      "id": "repeated-17.25",
+      "infimum": "1250",
+      "open_branches_at_best_infimum": 7,
+      "selected_index": 2
+    },
+    {
+      "attained": true,
+      "bids": [
+        [
+          "0",
+          "5"
+        ]
+      ],
+      "branches": 1,
+      "cap": "0",
+      "closed_branches_at_best_infimum": 1,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "0"
+        ],
+        "daily_rate": "0",
+        "eligible_indices": [
+          0
+        ],
+        "radius": "0"
+      },
+      "id": "one",
+      "infimum": "0",
+      "open_branches_at_best_infimum": 0,
+      "selected_index": 0
+    },
+    {
+      "attained": true,
+      "bids": [
+        [
+          "0",
+          "9"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "branches": 4,
+      "cap": "0",
+      "closed_branches_at_best_infimum": 1,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "0",
+          "0",
+          "0"
+        ],
+        "daily_rate": "0",
+        "eligible_indices": [
+          0,
+          1,
+          2
+        ],
+        "radius": "0"
+      },
+      "id": "zero-rate-tie",
+      "infimum": "0",
+      "open_branches_at_best_infimum": 3,
+      "selected_index": 0
+    },
+    {
+      "attained": true,
+      "bids": [
+        [
+          "101/100",
+          "2"
+        ],
+        [
+          "1",
+          "2"
+        ]
+      ],
+      "branches": 2,
+      "cap": "5",
+      "closed_branches_at_best_infimum": 1,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "201/200",
+          "201/200"
+        ],
+        "daily_rate": "0",
+        "eligible_indices": [0,1],
+        "radius": "1/200"
+      },
+      "id": "half-cent",
+      "infimum": "1/200",
+      "open_branches_at_best_infimum": 0,
+      "selected_index": 0
+    },
+    {
+      "attained": true,
+      "bids": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "0",
+          "1/100000000000000000000000000000000000"
+        ]
+      ],
+      "branches": 2,
+      "cap": "2",
+      "closed_branches_at_best_infimum": 1,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "2",
+          "0"
+        ],
+        "daily_rate": "200000000000000000000000000000000000",
+        "eligible_indices": [0,1],
+        "radius": "0"
+      },
+      "id": "huge-time-price-ratio",
+      "infimum": "0",
+      "open_branches_at_best_infimum": 0,
+      "selected_index": 0
+    },
+    {
+      "attained": true,
+      "bids": [
+        [
+          "10000000000000000000000001",
+          "1"
+        ],
+        [
+          "10000000000000000000000000",
+          "1"
+        ]
+      ],
+      "branches": 2,
+      "cap": "10000000000000000000000001",
+      "closed_branches_at_best_infimum": 1,
+      "feasible_witness": {
+        "adjusted_prices": [
+          "20000000000000000000000001/2",
+          "20000000000000000000000001/2"
+        ],
+        "daily_rate": "0",
+        "eligible_indices": [0,1],
+        "radius": "1/2"
+      },
+      "id": "large-offset",
+      "infimum": "1/2",
+      "open_branches_at_best_infimum": 0,
+      "selected_index": 0
+    }
+  ],
+  "grid": {
+    "by_cap": {
+      "0": {
+        "zero_attained": 1680
+      },
+      "1/2": {
+        "positive_attained": 587,
+        "zero_attained": 2773
+      },
+      "1/3": {
+        "positive_attained": 575,
+        "zero_attained": 2773,
+        "zero_unattained": 12
+      },
+      "2": {
+        "positive_attained": 2821,
+        "zero_attained": 3878,
+        "zero_unattained": 21
+      },
+      "3": {
+        "positive_attained": 2842,
+        "zero_attained": 3878
+      },
+      "3/2": {
+        "positive_attained": 1582,
+        "zero_attained": 3458
+      },
+      "49/24": {
+        "positive_attained": 2821,
+        "positive_unattained": 21,
+        "zero_attained": 3878
+      },
+      "5/2": {
+        "positive_attained": 2842,
+        "zero_attained": 3878
+      },
+      "5/4": {
+        "positive_attained": 1563,
+        "zero_attained": 3458,
+        "zero_unattained": 19
+      },
+      "9/4": {
+        "positive_attained": 2834,
+        "positive_unattained": 8,
+        "zero_attained": 3878
+      }
+    },
+    "cap": [
+      "0",
+      "1/3",
+      "1/2",
+      "5/4",
+      "3/2",
+      "2",
+      "49/24",
+      "9/4",
+      "5/2",
+      "3"
+    ],
+    "counts": {
+      "adjacent_caps_checked": 45360,
+      "cases": 52080,
+      "cases_with_duplicates": 30504,
+      "cases_with_initially_excluded_bids": 11787,
+      "catalogues": 1819,
+      "masks": 374883,
+      "positive_attained": 18467,
+      "positive_unattained": 29,
+      "selected_positions": 6720,
+      "witnesses_checked": 52080,
+      "zero_attained": 33532,
+      "zero_unattained": 52
+    },
+    "days": [
+      "0",
+      "1/2",
+      "5/3"
+    ],
+    "ordered_case_sha256": "192ec213f97e65722ecf4ed20d9676c8263516e65416813682259d93d381206d",
+    "price": [
+      "0",
+      "1/3",
+      "5/4",
+      "2"
+    ],
+    "size": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "invalid_inputs_rejected": 9,
+  "mutant_inclusive_exclusion": "Replacing y > cap with y >= cap falsely turns the unattained zero at ABDE-16 into a minimum."
+}

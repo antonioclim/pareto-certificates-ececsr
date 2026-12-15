@@ -1,0 +1,121 @@
+[
+  {
+    "counts": {
+      "branches": 13767,
+      "catalogues": 102,
+      "certificates": 726,
+      "comparisons": 726,
+      "empty_dual": 32,
+      "full_support_vertices": 47,
+      "max_size_necessary": 7,
+      "open": 21,
+      "open_zero": 3,
+      "prefix_programmes": 320,
+      "vertices": 267
+    },
+    "ordered_sha256": "14bd09299ffab56ecc427821bbe7e041e75aa4260fb97fa5dc3da62452bf7c3e",
+    "probes": [
+      {
+        "attained": false,
+        "cap": "10",
+        "radius": "0",
+        "required_support": 2
+      },
+      {
+        "attained": false,
+        "cap": "43/4",
+        "radius": "3/4",
+        "required_support": 3
+      },
+      {
+        "attained": true,
+        "cap": "11",
+        "radius": "1",
+        "required_support": 3
+      }
+    ],
+    "q": 1,
+    "sharp_case": [
+      10,
+      [
+        [
+          7,
+          [1,0]
+        ],
+        [
+          7,
+          [0,1]
+        ],
+        [
+          10,
+          [
+            -1,
+            -1
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "counts": {
+      "branches": 11223,
+      "catalogues": 102,
+      "certificates": 600,
+      "comparisons": 600,
+      "empty_dual": 62,
+      "full_support_vertices": 12,
+      "max_size_necessary": 7,
+      "open": 19,
+      "open_zero": 3,
+      "prefix_programmes": 315,
+      "vertices": 169
+    },
+    "ordered_sha256": "80ec6d70fdcb5726bd618b870466539e4e9edf759cb70eb0798e4a1ed0c4b71f",
+    "probes": [
+      {
+        "attained": false,
+        "cap": "11",
+        "radius": "0",
+        "required_support": 2
+      },
+      {
+        "attained": false,
+        "cap": "71/6",
+        "radius": "5/6",
+        "required_support": 4
+      },
+      {
+        "attained": true,
+        "cap": "12",
+        "radius": "1",
+        "required_support": 4
+      }
+    ],
+    "q": 2,
+    "sharp_case": [
+      10,
+      [
+        [
+          7,
+          [1,0,0]
+        ],
+        [
+          7,
+          [0,1,0]
+        ],
+        [
+          7,
+          [0,0,1]
+        ],
+        [
+          11,
+          [
+            -1,
+            -1,
+            -1
+          ]
+        ]
+      ]
+    ]
+  }
+]

@@ -1,0 +1,181 @@
+{
+  "discounts_checked_at_1500_EUR_per_day": [
+    2499,
+    2500,
+    2501
+  ],
+  "exact_finite_grid": {
+    "candidate_checks": 24576,
+    "counts_by_efficiency_and_gap": {
+      "dominated_positive": 15866,
+      "dominated_zero": 2925,
+      "efficient_positive": 16,
+      "efficient_zero": 5769
+    },
+    "nonempty_subsets": 4095,
+    "price": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "time": [
+      0,
+      1,
+      2
+    ]
+  },
+  "independent_price_changes_EUR": {
+    "1249": {
+      "minimum_gap": "2",
+      "winners_at_rate_1500": [
+        "A",
+        "B"
+      ]
+    },
+    "1250": {
+      "minimum_gap": "0",
+      "winners_at_rate_1500": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "1251": {
+      "minimum_gap": "0",
+      "winners_at_rate_1500": [
+        "D"
+      ]
+    }
+  },
+  "no_price_cap": {
+    "A": {
+      "benchmark_price": "10000",
+      "comparison_shares": {
+        "A": "1"
+      },
+      "efficient": true,
+      "first_minimising_rate": "0",
+      "gap": "0",
+      "minimum_pure_price_by_deadline": "10000",
+      "winners_at_rate": [
+        "A"
+      ]
+    },
+    "B": {
+      "benchmark_price": "16000",
+      "comparison_shares": {
+        "B": "1"
+      },
+      "efficient": true,
+      "first_minimising_rate": "1500",
+      "gap": "0",
+      "minimum_pure_price_by_deadline": "16000",
+      "winners_at_rate": [
+        "A",
+        "B"
+      ]
+    },
+    "D": {
+      "benchmark_price": "11500",
+      "comparison_shares": {
+        "A": "3/4",
+        "B": "1/4"
+      },
+      "efficient": true,
+      "first_minimising_rate": "1500",
+      "gap": "2500",
+      "minimum_pure_price_by_deadline": "14000",
+      "winners_at_rate": [
+        "A",
+        "B"
+      ]
+    },
+    "E": {
+      "benchmark_price": "10000",
+      "comparison_shares": {
+        "A": "1"
+      },
+      "efficient": false,
+      "first_minimising_rate": "0",
+      "gap": "1000",
+      "minimum_pure_price_by_deadline": "10000",
+      "winners_at_rate": [
+        "A"
+      ]
+    }
+  },
+  "price_caps": [
+    {
+      "D": null,
+      "fastest": [],
+      "from_inclusive_EUR": 0,
+      "to_exclusive_EUR": 10000
+    },
+    {
+      "D": null,
+      "fastest": [
+        "A"
+      ],
+      "from_inclusive_EUR": 10000,
+      "to_exclusive_EUR": 11000
+    },
+    {
+      "D": null,
+      "fastest": [
+        "A"
+      ],
+      "from_inclusive_EUR": 11000,
+      "to_exclusive_EUR": 14000
+    },
+    {
+      "D": {
+        "benchmark_price": "14000",
+        "comparison_shares": {
+          "D": "1"
+        },
+        "efficient": true,
+        "first_minimising_rate": "4000",
+        "gap": "0",
+        "minimum_pure_price_by_deadline": "14000",
+        "winners_at_rate": [
+          "A",
+          "D"
+        ]
+      },
+      "fastest": [
+        "D"
+      ],
+      "from_inclusive_EUR": 14000,
+      "to_exclusive_EUR": 16000
+    },
+    {
+      "D": {
+        "benchmark_price": "11500",
+        "comparison_shares": {
+          "A": "3/4",
+          "B": "1/4"
+        },
+        "efficient": true,
+        "first_minimising_rate": "1500",
+        "gap": "2500",
+        "minimum_pure_price_by_deadline": "14000",
+        "winners_at_rate": [
+          "A",
+          "B"
+        ]
+      },
+      "fastest": [
+        "B"
+      ],
+      "from_inclusive_EUR": 16000,
+      "to_exclusive_EUR": null
+    }
+  ],
+  "source": "results/procurement.json",
+  "units": [
+    "euros",
+    "days",
+    "euros per day"
+  ]
+}

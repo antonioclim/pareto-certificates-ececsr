@@ -1,6 +1,7 @@
 # Generated reproduction outputs
 /reproduced_results/
 /reproduced_figures/
+/run_*/
 
 # Python and tool caches
 __pycache__/

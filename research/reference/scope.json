@@ -1,0 +1,340 @@
+{
+  "aggregated_rows": {
+    "actual_separator": [1,0],
+    "binary64": [
+      [
+        10.0,
+        10.0
+      ],
+      [
+        10.0,
+        10.0
+      ]
+    ],
+    "exact": [
+      [
+        "10",
+        "10"
+      ],
+      [
+        "11258999068426239/1125899906842624",
+        "11258999068426239/1125899906842624"
+      ]
+    ],
+    "exact_difference_per_coordinate": "-1/1125899906842624",
+    "exact_support": {
+      "bounds_exact": [
+        "1",
+        "0"
+      ],
+      "candidate_index": 0,
+      "certified": false,
+      "claim": null,
+      "gap_exact": null,
+      "interval_exact": null,
+      "lam_exact": null,
+      "reason": "finite_witness_refusal",
+      "rows": 2,
+      "scope": "supplied_feasible_image",
+      "witness_indices": [
+        1
+      ]
+    },
+    "permutations": [
+      [0,1],
+      [1,0]
+    ],
+    "rounded_support": {
+      "bounds_exact": [
+        "0",
+        "1"
+      ],
+      "candidate_index": 0,
+      "certified": true,
+      "claim": "pareto_efficient",
+      "gap_exact": "0",
+      "interval_exact": [
+        "0",
+        "1"
+      ],
+      "lam_exact": [
+        "1/2",
+        "1/2"
+      ],
+      "reason": "exact_support",
+      "rows": 2,
+      "scope": "supplied_feasible_image",
+      "witness_indices": []
+    },
+    "search": {
+      "certified": false,
+      "claim": null,
+      "conditional_claim": "pareto_efficient",
+      "cuts_added": 0,
+      "iters": 1,
+      "lam": [
+        0.5,
+        0.5
+      ],
+      "master_margin": null,
+      "proposed": true,
+      "reason": "candidate_by_separation",
+      "scope": "conditional_on_global_oracle",
+      "separation_calls": 1,
+      "separator_value": 0.0,
+      "stability_radius": null,
+      "strict_gap": null,
+      "witness": null
+    }
+  },
+  "criterion_order": {
+    "asymmetric": [
+      {
+        "m": 1,
+        "n": 4,
+        "original_lam": [
+          0.2,
+          0.8
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.8,
+          0.19999999999999996
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 8,
+        "original_lam": [
+          0.1111111111111111,
+          0.8888888888888888
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.8888888888888888,
+          0.11111111111111116
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 12,
+        "original_lam": [
+          0.07692307692307693,
+          0.9230769230769231
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.9230769230769231,
+          0.07692307692307687
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 16,
+        "original_lam": [
+          0.058823529411764705,
+          0.9411764705882353
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.9411764705882353,
+          0.05882352941176472
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 20,
+        "original_lam": [
+          0.047619047619047616,
+          0.9523809523809523
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.9523809523809523,
+          0.04761904761904767
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      },
+      {
+        "m": 3,
+        "n": 4,
+        "original_lam": [
+          0.42857142857142855,
+          0.5714285714285714
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.5714285714285714,
+          0.4285714285714286
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      },
+      {
+        "m": 3,
+        "n": 16,
+        "original_lam": [
+          0.15789473684210525,
+          0.8421052631578947
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.8421052631578947,
+          0.1578947368421053
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      },
+      {
+        "m": 3,
+        "n": 20,
+        "original_lam": [
+          0.13043478260869565,
+          0.8695652173913043
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.8695652173913043,
+          0.13043478260869568
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 8,
+        "original_lam": [
+          0.38461538461538464,
+          0.6153846153846154
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.6153846153846154,
+          0.3846153846153846
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 16,
+        "original_lam": [
+          0.23809523809523808,
+          0.7619047619047619
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.7619047619047619,
+          0.23809523809523814
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 12,
+        "original_lam": [
+          0.3684210526315789,
+          0.631578947368421
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.631578947368421,
+          0.368421052631579
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 20,
+        "original_lam": [
+          0.25925925925925924,
+          0.7407407407407407
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.7407407407407407,
+          0.2592592592592593
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 16,
+        "original_lam": [
+          0.4074074074074074,
+          0.5925925925925926
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.5925925925925926,
+          0.40740740740740744
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 20,
+        "original_lam": [
+          0.4594594594594595,
+          0.5405405405405406
+        ],
+        "original_reason": "candidate_by_separation",
+        "reversed_lam": [
+          0.5405405405405406,
+          0.45945945945945943
+        ],
+        "reversed_reason": "repeated_violated_cut"
+      }
+    ],
+    "both": 9,
+    "exactly_one": 14,
+    "neither": 104,
+    "pairs": 127,
+    "symmetric_case": {
+      "calls": 1,
+      "last_t": "1/2",
+      "m": 1,
+      "n": 1,
+      "raw_pair": [
+        0.5,
+        0.5
+      ],
+      "reason": "candidate_by_separation",
+      "t_exact": "1/2"
+    }
+  },
+  "extreme_display": {
+    "display": "overflow",
+    "gap": null,
+    "gap_exact": "339999999999999987766159157731996348666692148608151749005546238387075458356321131728660183575169415977144524935966377838339832211186714348536739924124947270592949273031320929871326081369915688607048735630057106545424597972772621657289026424707842246506623350999713751301024874830858435989246649589710679179264",
+    "verdict": "certifiedParetoEfficient"
+  },
+  "known_ratios": {
+    "constructed_verified": 255,
+    "max_raw_sum_error": "9/4503599627370496",
+    "one_third": {
+      "dyadic_pair": [
+        0.33333333333333337,
+        0.6666666666666667
+      ],
+      "exact_sum": "9007199254740993/9007199254740992",
+      "normalised": [
+        "1/3",
+        "2/3"
+      ],
+      "recorded": [
+        0.3333333333333333,
+        0.6666666666666667
+      ]
+    },
+    "raw_sum_exactly_one": 19,
+    "recorded_raw_pair_misses": 222
+  },
+  "strict_proposal_radius": {
+    "excess_if_rounded_early": "1/18014398509481984",
+    "mathematical_radius": "9007199254740995/18014398509481984",
+    "reported_proposal_radius": 0.5000000000000001,
+    "search_certified": false,
+    "verified_conservative_radius": 0.5000000000000001
+  }
+}

@@ -1,27 +1,27 @@
-# SPDX-License-Identifier: LicenseRef-Proprietary-Research-Reproducibility-1.0
-# Copyright (c) 2026 Antonio Clim. All rights reserved.
-# See LICENSE.txt for permitted scholarly reproducibility use.
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Antonio Clim
 
-"""Table 3: certificate search for supported candidates on bi-objective assignment."""
-import numpy as np
+"""Historical experiment. Supported candidates, two independent uniform [1,50) cost matrices."""
 from scipy.optimize import linear_sum_assignment
 
-from _common import save, median_ms
+from _common import domain, recorded_search, save
 from pareto_certificates.instances import bi_assignment, assignment_oracles
-from pareto_certificates.search import certificate_search
 
 
 def main():
     rows = []
     for size in [10, 20, 40]:
         for seed in [1, 2, 3]:
+            # Keep the original label in 'seed' and the actual seed in 'domain'.
             C1, C2 = bi_assignment(size, 100 + seed)
+            spec = domain("assignment", 100 + seed, C1, C2)
             F_of, sep = assignment_oracles(C1, C2)
             _, p0 = linear_sum_assignment(0.6 * C1 + 0.4 * C2)
-            out, ms, raw = median_ms(lambda: certificate_search(F_of, sep, F_of(p0), mode="weak"), repeats=7)
-            row = dict(size=size, seed=seed, median_ms=ms, repeats_ms=raw, **out)
-            rows.append(row)
-            print(f"size={size:3d} seed={seed} certified={out['certified']} claim={out.get('claim')} cuts={out['iters']} median={ms}ms")
+            out = recorded_search(spec, p0, F_of, sep)
+            rows.append(dict(size=size, seed=seed, generating_weights=[0.6, 0.4],
+                             selection="scipy.optimize.linear_sum_assignment, stored permutation", **out))
+            print(f"size={size:3d} generator_seed={seed+100} proposed={out['proposed']} "
+                  f"calls={out['separation_calls']} cuts={out['cuts_added']} median={out['median_ms']}ms")
     save("assignment_supported.json", rows)
 
 

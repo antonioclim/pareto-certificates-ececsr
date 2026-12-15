@@ -1,24 +1,37 @@
-# SPDX-License-Identifier: LicenseRef-Proprietary-Research-Reproducibility-1.0
-# Copyright (c) 2026 Antonio Clim. All rights reserved.
-# See LICENSE.txt for permitted scholarly reproducibility use.
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Antonio Clim
 
-"""Proposition 2: parametric certificate for a ratio objective on a knapsack instance."""
-import numpy as np
-from _common import save
-from pareto_certificates.instances import bi_knapsack, dp_knapsack
+"""Historical experiment. Single-ratio comparison on the positive-denominator domain."""
+from fractions import Fraction
+
+from _common import candidate, domain, save
+from pareto_certificates.instances import bi_knapsack, enumerate_knapsack
 from pareto_certificates.fractional import parametric_certificate
-from itertools import product as iproduct
+
 
 def main():
-    v1, v2, w, cap = bi_knapsack(10, 1)
-    X = np.array(list(iproduct([0, 1], repeat=10)))
-    feas = [x for x in X if (x @ w) <= cap and (x @ v2) > 0]
-    N = lambda x: -(x @ v1)            # minimise -value1 per unit of value2
-    D = lambda x: float(x @ v2)
-    best = min(feas, key=lambda x: N(x) / D(x))
-    out = parametric_certificate(N, D, feas, best)
+    data = bi_knapsack(10, 1)
+    v1, v2, _, _ = data
+    X, _ = enumerate_knapsack(*data)
+    feas = [x for x in X if (x @ v2) > 0]
+
+    def numerator(x):
+        return -int(x @ v1)
+
+    def denominator(x):
+        return int(x @ v2)
+
+    def ratio(x):
+        return Fraction(numerator(x), denominator(x))
+
+    best = min(feas, key=ratio)
+    out = parametric_certificate(numerator, denominator, feas, best)
     print(f"r0={out['r0']:.4f} certified={out['certified']} min_P={out['min_parametric_value']:.2e}")
-    save("fractional.json", out)
+    save("fractional.json", dict(
+        **candidate(domain("fractional", 1, *data), best, [out["r0"]], 0.0),
+        seed=1, feasible_decisions=len(feas), numerator=numerator(best),
+        denominator=denominator(best), exact_ratio=str(ratio(best)), **out))
+
 
 if __name__ == "__main__":
     main()

@@ -1,10 +1,12 @@
 [project]
 name = "pareto-certificates-ececsr-reproducibility-kit"
-version = "1.1.0"
+version = "1.2.0"
 description = "Companion Python verification kit for reproducible Pareto-efficiency certificates in finite multi-criteria economic decision models"
 readme = "README.md"
-requires-python = ">=3.10"
-license = {text = "Proprietary Research-Reproducibility Licence v1.0"}
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0,<3", "scipy>=1.13,<2"]
+license = "MIT"
+license-files = ["LICENSE.txt", "NOTICE.txt", "RIGHTS.md", "LICENSES/CC-BY-4.0.txt"]
 authors = [{name = "Antonio Clim", email = "antonio.clim@csie.ase.ro"}]
 keywords = ["multi-objective optimisation", "Pareto efficiency", "certificates", "delayed constraint generation"]
 
@@ -12,3 +14,14 @@ keywords = ["multi-objective optimisation", "Pareto efficiency", "certificates",
 pythonpath = ["src"]
 testpaths = ["tests"]
 addopts = "-q"
+
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.8,<4", "pillow>=10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pareto_certificates*"]

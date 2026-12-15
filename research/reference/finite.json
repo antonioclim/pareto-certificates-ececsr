@@ -1,0 +1,14 @@
+{
+  "dominated_excluded": 19446,
+  "empty_dominated": 11225,
+  "empty_efficient": 16,
+  "master_checked": 24576,
+  "max_separation_calls_seen": 2,
+  "non_empty_dominated": 7566,
+  "non_empty_efficient": 5769,
+  "positions_p2": 24576,
+  "positions_p3": 1024,
+  "singletons": 20,
+  "strict_Chebyshev_delta0positive": 6094,
+  "strict_Chebyshev_delta0zero": 40
+}

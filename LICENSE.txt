@@ -1,35 +1,21 @@
-Proprietary Research-Reproducibility Licence v1.0
+MIT License
 
-Copyright (c) 2026 Antonio Clim. All rights reserved.
+Copyright (c) 2026 Antonio Clim
 
-This archive and all original source code, documentation, scripts, figures and metadata authored by Antonio Clim are provided solely for scholarly inspection and reproducibility assessment of the associated manuscript:
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-Reproducible Pareto-Efficiency Certificates for Finite Multi-Criteria Economic Decision Models.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-Permitted uses without separate written permission:
-1. downloading the archive from the official Zenodo record;
-2. inspecting the source code for scholarly evaluation;
-3. running the code locally, without redistribution, solely to reproduce the experiments, figures and validation outputs reported in the associated manuscript;
-4. citing the Zenodo record and the associated manuscript in scholarly work.
-
-Prohibited uses without prior written permission from the copyright holder:
-1. redistribution of the archive or of any substantial part of it;
-2. republication, mirroring, hosting or uploading to another repository;
-3. modification, adaptation or creation of derivative works;
-4. incorporation into another software package, commercial product, service, benchmark suite, teaching platform or automated evaluation pipeline;
-5. sublicensing;
-6. commercial use;
-7. use for model training, code-generation benchmarking, dataset construction or automated software-mining studies;
-8. removal or alteration of copyright notices, citation metadata or licence terms.
-
-No patent licence, trademark licence or database right is granted.
-
-Third-party dependencies, including but not limited to NumPy, SciPy, pytest and Matplotlib, are not redistributed in this archive unless explicitly stated. They remain governed by their own licences. The present licence applies only to the original materials authored by Antonio Clim in this archive.
-
-The software is provided "as is", without warranty of any kind, express or implied, including but not limited to warranties of correctness, merchantability, fitness for a particular purpose, reproducibility on all systems or non-infringement. The author shall not be liable for any claim, damages or other liability arising from use, non-use, interpretation or attempted reuse of the archive.
-
-Permission for any use outside the narrow reproducibility purpose stated above must be requested in writing from:
-
-Antonio Clim
-antonio.clim@csie.ase.ro
-ORCID: 0000-0003-4745-0431
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

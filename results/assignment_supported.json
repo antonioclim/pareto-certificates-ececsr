@@ -2,20 +2,45 @@
   {
     "size": 10,
     "seed": 1,
-    "median_ms": 2.953,
-    "repeats_ms": [
-      11.327,
-      2.843,
-      2.798,
-      3.307,
-      2.953,
-      2.641,
-      3.012
+    "generating_weights": [
+      0.6,
+      0.4
     ],
-    "certified": true,
-    "reason": "verified_by_separation",
-    "claim": "pareto_efficient",
+    "selection": "scipy.optimize.linear_sum_assignment, stored permutation",
+    "kit_version": "1.2.0",
+    "domain": {
+      "model": "assignment",
+      "size": 10,
+      "generator_seed": 101,
+      "V": "zero-based column permutation x, minimise the two sums of C[i,x[i]]",
+      "sha256": "35bffd6d82f5c2c7b865a150e1440673cbbb345b96b4097b10fb542c2f704a30"
+    },
+    "tolerance": 1e-09,
+    "x0": [
+      9,
+      3,
+      2,
+      0,
+      5,
+      7,
+      1,
+      8,
+      6,
+      4
+    ],
+    "f0": [
+      79.51211697563124,
+      167.09366910147708
+    ],
+    "certified": false,
+    "proposed": true,
+    "claim": null,
+    "conditional_claim": "pareto_efficient",
+    "reason": "candidate_by_separation",
+    "scope": "conditional_on_global_oracle",
     "iters": 3,
+    "separation_calls": 3,
+    "cuts_added": 2,
     "lam": [
       0.7736797246280143,
       0.22632027537198574
@@ -24,25 +49,140 @@
     "strict_gap": null,
     "stability_radius": null,
     "master_margin": 9.474076922935494,
-    "witness": null
+    "witness": null,
+    "trace": [
+      {
+        "lam": [
+          0.5,
+          0.5
+        ],
+        "x": [
+          9,
+          3,
+          2,
+          4,
+          5,
+          7,
+          1,
+          8,
+          6,
+          0
+        ],
+        "f": [
+          100.43911690499027,
+          137.41573322648
+        ],
+        "difference": [
+          20.926999929359027,
+          -29.677935874997075
+        ]
+      },
+      {
+        "lam": [
+          1.0,
+          0.0
+        ],
+        "x": [
+          9,
+          3,
+          2,
+          0,
+          5,
+          4,
+          1,
+          8,
+          6,
+          7
+        ],
+        "f": [
+          69.94222037554444,
+          241.66989459195926
+        ],
+        "difference": [
+          -9.569896600086807,
+          74.57622549048219
+        ]
+      },
+      {
+        "lam": [
+          0.7736797246280143,
+          0.22632027537198574
+        ],
+        "x": [
+          9,
+          3,
+          2,
+          0,
+          5,
+          7,
+          1,
+          8,
+          6,
+          4
+        ],
+        "f": [
+          79.51211697563124,
+          167.09366910147708
+        ],
+        "difference": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "median_ms": 2.19,
+    "repeats_ms": [
+      4.012,
+      2.19,
+      2.11,
+      2.151,
+      2.262,
+      2.103,
+      2.42
+    ]
   },
   {
     "size": 10,
     "seed": 2,
-    "median_ms": 0.025,
-    "repeats_ms": [
-      0.044,
-      0.04,
-      0.036,
-      0.024,
-      0.025,
-      0.025,
-      0.024
+    "generating_weights": [
+      0.6,
+      0.4
     ],
-    "certified": true,
-    "reason": "verified_by_separation",
-    "claim": "pareto_efficient",
+    "selection": "scipy.optimize.linear_sum_assignment, stored permutation",
+    "kit_version": "1.2.0",
+    "domain": {
+      "model": "assignment",
+      "size": 10,
+      "generator_seed": 102,
+      "V": "zero-based column permutation x, minimise the two sums of C[i,x[i]]",
+      "sha256": "a3e9ba9a13318489311e870a71a27c697baec9125162211d662002407ab9e99e"
+    },
+    "tolerance": 1e-09,
+    "x0": [
+      9,
+      0,
+      3,
+      7,
+      2,
+      1,
+      5,
+      8,
+      6,
+      4
+    ],
+    "f0": [
+      97.74326664630648,
+      123.27174870726758
+    ],
+    "certified": false,
+    "proposed": true,
+    "claim": null,
+    "conditional_claim": "pareto_efficient",
+    "reason": "candidate_by_separation",
+    "scope": "conditional_on_global_oracle",
     "iters": 1,
+    "separation_calls": 1,
+    "cuts_added": 0,
     "lam": [
       0.5,
       0.5
@@ -51,25 +191,88 @@
     "strict_gap": null,
     "stability_radius": null,
     "master_margin": null,
-    "witness": null
+    "witness": null,
+    "trace": [
+      {
+        "lam": [
+          0.5,
+          0.5
+        ],
+        "x": [
+          9,
+          0,
+          3,
+          7,
+          2,
+          1,
+          5,
+          8,
+          6,
+          4
+        ],
+        "f": [
+          97.74326664630648,
+          123.27174870726758
+        ],
+        "difference": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "median_ms": 0.063,
+    "repeats_ms": [
+      0.09,
+      0.072,
+      0.065,
+      0.063,
+      0.059,
+      0.062,
+      0.058
+    ]
   },
   {
     "size": 10,
     "seed": 3,
-    "median_ms": 4.597,
-    "repeats_ms": [
-      4.5,
-      4.736,
-      4.639,
-      4.799,
-      4.158,
-      4.597,
-      4.458
+    "generating_weights": [
+      0.6,
+      0.4
     ],
-    "certified": true,
-    "reason": "verified_by_separation",
-    "claim": "pareto_efficient",
+    "selection": "scipy.optimize.linear_sum_assignment, stored permutation",
+    "kit_version": "1.2.0",
+    "domain": {
+      "model": "assignment",
+      "size": 10,
+      "generator_seed": 103,
+      "V": "zero-based column permutation x, minimise the two sums of C[i,x[i]]",
+      "sha256": "77604b64c7786c88537f543b254f14c2f12fa833ec274748648ad30e56ee56ae"
+    },
+    "tolerance": 1e-09,
+    "x0": [
+      2,
+      0,
+      1,
+      3,
+      9,
+      8,
+      5,
+      6,
+      4,
+      7
+    ],
+    "f0": [
+      120.93115368207023,
+      158.87487538228933
+    ],
+    "certified": false,
+    "proposed": true,
+    "claim": null,
+    "conditional_claim": "pareto_efficient",
+    "reason": "candidate_by_separation",
+    "scope": "conditional_on_global_oracle",
     "iters": 4,
+    "separation_calls": 4,
+    "cuts_added": 3,
     "lam": [
       0.6166674479034107,
       0.38333255209658934
@@ -78,25 +281,176 @@
     "strict_gap": null,
     "stability_radius": null,
     "master_margin": 1.8827646247142837,
-    "witness": null
+    "witness": null,
+    "trace": [
+      {
+        "lam": [
+          0.5,
+          0.5
+        ],
+        "x": [
+          0,
+          2,
+          1,
+          3,
+          8,
+          9,
+          5,
+          6,
+          4,
+          7
+        ],
+        "f": [
+          138.30482230109078,
+          135.83740774486438
+        ],
+        "difference": [
+          17.37366861902055,
+          -23.037467637424953
+        ]
+      },
+      {
+        "lam": [
+          1.0,
+          0.0
+        ],
+        "x": [
+          5,
+          7,
+          9,
+          6,
+          2,
+          0,
+          8,
+          4,
+          1,
+          3
+        ],
+        "f": [
+          53.824171550050984,
+          335.9490268655273
+        ],
+        "difference": [
+          -67.10698213201925,
+          177.07415148323796
+        ]
+      },
+      {
+        "lam": [
+          0.7031519837516157,
+          0.2968480162483843
+        ],
+        "x": [
+          2,
+          7,
+          1,
+          6,
+          9,
+          0,
+          5,
+          8,
+          4,
+          3
+        ],
+        "f": [
+          58.974405199300904,
+          263.4563265862447
+        ],
+        "difference": [
+          -61.95674848276933,
+          104.58145120395537
+        ]
+      },
+      {
+        "lam": [
+          0.6166674479034107,
+          0.38333255209658934
+        ],
+        "x": [
+          2,
+          0,
+          1,
+          3,
+          9,
+          8,
+          5,
+          6,
+          4,
+          7
+        ],
+        "f": [
+          120.93115368207023,
+          158.87487538228933
+        ],
+        "difference": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "median_ms": 3.204,
+    "repeats_ms": [
+      3.209,
+      3.204,
+      3.152,
+      3.182,
+      3.285,
+      3.106,
+      3.205
+    ]
   },
   {
     "size": 20,
     "seed": 1,
-    "median_ms": 0.028,
-    "repeats_ms": [
-      0.056,
-      0.035,
-      0.029,
-      0.027,
-      0.026,
-      0.028,
-      0.027
+    "generating_weights": [
+      0.6,
+      0.4
     ],
-    "certified": true,
-    "reason": "verified_by_separation",
-    "claim": "pareto_efficient",
+    "selection": "scipy.optimize.linear_sum_assignment, stored permutation",
+    "kit_version": "1.2.0",
+    "domain": {
+      "model": "assignment",
+      "size": 20,
+      "generator_seed": 101,
+      "V": "zero-based column permutation x, minimise the two sums of C[i,x[i]]",
+      "sha256": "c0b5a9a3e249dcbef9535903306e10d4a2c9e27b182234e1ef1e2f1cdcbecf7f"
+    },
+    "tolerance": 1e-09,
+    "x0": [
+      13,
+      10,
+      4,
+      1,
+      6,
+      16,
+      8,
+      12,
+      2,
+      5,
+      7,
+      17,
+      14,
+      9,
+      3,
+      15,
+      11,
+      18,
+      19,
+      0
+    ],
+    "f0": [
+      160.5231830261814,
+      186.83480714618625
+    ],
+    "certified": false,
+    "proposed": true,
+    "claim": null,
+    "conditional_claim": "pareto_efficient",
+    "reason": "candidate_by_separation",
+    "scope": "conditional_on_global_oracle",
     "iters": 1,
+    "separation_calls": 1,
+    "cuts_added": 0,
     "lam": [
       0.5,
       0.5
@@ -105,25 +459,108 @@
     "strict_gap": null,
     "stability_radius": null,
     "master_margin": null,
-    "witness": null
+    "witness": null,
+    "trace": [
+      {
+        "lam": [
+          0.5,
+          0.5
+        ],
+        "x": [
+          13,
+          10,
+          4,
+          1,
+          6,
+          16,
+          8,
+          12,
+          2,
+          5,
+          7,
+          17,
+          14,
+          9,
+          3,
+          15,
+          11,
+          18,
+          19,
+          0
+        ],
+        "f": [
+          160.5231830261814,
+          186.83480714618625
+        ],
+        "difference": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "median_ms": 0.067,
+    "repeats_ms": [
+      0.104,
+      0.076,
+      0.072,
+      0.067,
+      0.063,
+      0.061,
+      0.059
+    ]
   },
   {
     "size": 20,
     "seed": 2,
-    "median_ms": 4.707,
-    "repeats_ms": [
-      4.67,
-      4.707,
-      4.498,
-      4.603,
-      4.735,
-      4.989,
-      6.484
+    "generating_weights": [
+      0.6,
+      0.4
     ],
-    "certified": true,
-    "reason": "verified_by_separation",
-    "claim": "pareto_efficient",
+    "selection": "scipy.optimize.linear_sum_assignment, stored permutation",
+    "kit_version": "1.2.0",
+    "domain": {
+      "model": "assignment",
+      "size": 20,
+      "generator_seed": 102,
+      "V": "zero-based column permutation x, minimise the two sums of C[i,x[i]]",
+      "sha256": "9ad2e84acb020ec0b45d099f0c98dd4740f97d4f9d3928751d263f39ee6c8c67"
+    },
+    "tolerance": 1e-09,
+    "x0": [
+      17,
+      14,
+      2,
+      10,
+      8,
+      1,
+      19,
+      11,
+      9,
+      5,
+      13,
+      0,
+      15,
+      3,
+      7,
+      12,
+      18,
+      16,
+      6,
+      4
+    ],
+    "f0": [
+      180.0386962536304,
+      258.03557146349783
+    ],
+    "certified": false,
+    "proposed": true,
+    "claim": null,
+    "conditional_claim": "pareto_efficient",
+    "reason": "candidate_by_separation",
+    "scope": "conditional_on_global_oracle",
     "iters": 4,
+    "separation_calls": 4,
+    "cuts_added": 3,
     "lam": [
       0.5950033126983024,
       0.4049966873016976
@@ -132,25 +569,216 @@
     "strict_gap": null,
     "stability_radius": null,
     "master_margin": 3.4767375659603204,
-    "witness": null
+    "witness": null,
+    "trace": [
+      {
+        "lam": [
+          0.5,
+          0.5
+        ],
+        "x": [
+          17,
+          14,
+          2,
+          10,
+          8,
+          1,
+          13,
+          11,
+          9,
+          5,
+          6,
+          19,
+          15,
+          3,
+          7,
+          12,
+          18,
+          16,
+          0,
+          4
+        ],
+        "f": [
+          218.92797663286015,
+          209.4857593177824
+        ],
+        "difference": [
+          38.889280379229746,
+          -48.549812145715435
+        ]
+      },
+      {
+        "lam": [
+          1.0,
+          0.0
+        ],
+        "x": [
+          0,
+          6,
+          2,
+          1,
+          8,
+          10,
+          17,
+          11,
+          9,
+          5,
+          13,
+          15,
+          19,
+          14,
+          7,
+          18,
+          16,
+          3,
+          12,
+          4
+        ],
+        "f": [
+          103.06312563716614,
+          468.7638975461265
+        ],
+        "difference": [
+          -76.97557061646427,
+          210.72832608262866
+        ]
+      },
+      {
+        "lam": [
+          0.691144831907018,
+          0.30885516809298197
+        ],
+        "x": [
+          17,
+          6,
+          3,
+          2,
+          8,
+          10,
+          16,
+          11,
+          9,
+          5,
+          13,
+          0,
+          15,
+          14,
+          7,
+          1,
+          18,
+          19,
+          12,
+          4
+        ],
+        "f": [
+          148.61615494191363,
+          312.7847939511212
+        ],
+        "difference": [
+          -31.42254131171677,
+          54.74922248762334
+        ]
+      },
+      {
+        "lam": [
+          0.5950033126983024,
+          0.4049966873016976
+        ],
+        "x": [
+          17,
+          14,
+          2,
+          10,
+          8,
+          1,
+          19,
+          11,
+          9,
+          5,
+          13,
+          0,
+          15,
+          3,
+          7,
+          12,
+          18,
+          16,
+          6,
+          4
+        ],
+        "f": [
+          180.0386962536304,
+          258.03557146349783
+        ],
+        "difference": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "median_ms": 3.26,
+    "repeats_ms": [
+      3.371,
+      3.294,
+      3.357,
+      3.256,
+      3.189,
+      3.26,
+      3.213
+    ]
   },
   {
     "size": 20,
     "seed": 3,
-    "median_ms": 0.029,
-    "repeats_ms": [
-      0.054,
-      0.035,
-      0.031,
-      0.029,
-      0.029,
-      0.029,
-      0.028
+    "generating_weights": [
+      0.6,
+      0.4
     ],
-    "certified": true,
-    "reason": "verified_by_separation",
-    "claim": "pareto_efficient",
+    "selection": "scipy.optimize.linear_sum_assignment, stored permutation",
+    "kit_version": "1.2.0",
+    "domain": {
+      "model": "assignment",
+      "size": 20,
+      "generator_seed": 103,
+      "V": "zero-based column permutation x, minimise the two sums of C[i,x[i]]",
+      "sha256": "1a9d586f50277ad983f42cfe11b6ab194d9339e43350bfdf16aa8add6d7740c8"
+    },
+    "tolerance": 1e-09,
+    "x0": [
+      5,
+      7,
+      14,
+      2,
+      13,
+      9,
+      19,
+      16,
+      10,
+      0,
+      15,
+      1,
+      6,
+      8,
+      18,
+      11,
+      4,
+      3,
+      12,
+      17
+    ],
+    "f0": [
+      181.37221396074526,
+      165.2934392603708
+    ],
+    "certified": false,
+    "proposed": true,
+    "claim": null,
+    "conditional_claim": "pareto_efficient",
+    "reason": "candidate_by_separation",
+    "scope": "conditional_on_global_oracle",
     "iters": 1,
+    "separation_calls": 1,
+    "cuts_added": 0,
     "lam": [
       0.5,
       0.5
@@ -159,25 +787,128 @@
     "strict_gap": null,
     "stability_radius": null,
     "master_margin": null,
-    "witness": null
+    "witness": null,
+    "trace": [
+      {
+        "lam": [
+          0.5,
+          0.5
+        ],
+        "x": [
+          5,
+          7,
+          14,
+          2,
+          13,
+          9,
+          19,
+          16,
+          10,
+          0,
+          15,
+          1,
+          6,
+          8,
+          18,
+          11,
+          4,
+          3,
+          12,
+          17
+        ],
+        "f": [
+          181.37221396074526,
+          165.2934392603708
+        ],
+        "difference": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "median_ms": 0.068,
+    "repeats_ms": [
+      0.102,
+      0.076,
+      0.072,
+      0.068,
+      0.065,
+      0.064,
+      0.063
+    ]
   },
   {
     "size": 40,
     "seed": 1,
-    "median_ms": 4.55,
-    "repeats_ms": [
-      4.55,
-      4.136,
-      4.597,
-      4.289,
-      4.847,
-      4.529,
-      4.596
+    "generating_weights": [
+      0.6,
+      0.4
     ],
-    "certified": true,
-    "reason": "verified_by_separation",
-    "claim": "pareto_efficient",
+    "selection": "scipy.optimize.linear_sum_assignment, stored permutation",
+    "kit_version": "1.2.0",
+    "domain": {
+      "model": "assignment",
+      "size": 40,
+      "generator_seed": 101,
+      "V": "zero-based column permutation x, minimise the two sums of C[i,x[i]]",
+      "sha256": "90ef65ae90e80c6d630bd62c5706b33e2aa3cf05fb8a8238f0cd98669579a2ce"
+    },
+    "tolerance": 1e-09,
+    "x0": [
+      13,
+      21,
+      17,
+      8,
+      34,
+      37,
+      10,
+      11,
+      30,
+      33,
+      15,
+      23,
+      20,
+      2,
+      27,
+      9,
+      28,
+      35,
+      19,
+      3,
+      31,
+      36,
+      38,
+      4,
+      16,
+      25,
+      14,
+      6,
+      5,
+      24,
+      39,
+      12,
+      29,
+      0,
+      22,
+      32,
+      7,
+      18,
+      26,
+      1
+    ],
+    "f0": [
+      224.42936557103272,
+      367.09738535358207
+    ],
+    "certified": false,
+    "proposed": true,
+    "claim": null,
+    "conditional_claim": "pareto_efficient",
+    "reason": "candidate_by_separation",
+    "scope": "conditional_on_global_oracle",
     "iters": 4,
+    "separation_calls": 4,
+    "cuts_added": 3,
     "lam": [
       0.708072704993337,
       0.29192729500666303
@@ -186,25 +917,316 @@
     "strict_gap": null,
     "stability_radius": null,
     "master_margin": 17.746682566879525,
-    "witness": null
+    "witness": null,
+    "trace": [
+      {
+        "lam": [
+          0.5,
+          0.5
+        ],
+        "x": [
+          9,
+          21,
+          17,
+          28,
+          34,
+          37,
+          10,
+          33,
+          30,
+          8,
+          15,
+          7,
+          13,
+          2,
+          27,
+          16,
+          14,
+          35,
+          19,
+          20,
+          31,
+          36,
+          38,
+          4,
+          23,
+          25,
+          11,
+          6,
+          3,
+          24,
+          39,
+          12,
+          29,
+          0,
+          22,
+          32,
+          5,
+          18,
+          26,
+          1
+        ],
+        "f": [
+          277.7973315971386,
+          298.4442726093272
+        ],
+        "difference": [
+          53.367966026105904,
+          -68.65311274425488
+        ]
+      },
+      {
+        "lam": [
+          1.0,
+          0.0
+        ],
+        "x": [
+          13,
+          17,
+          6,
+          8,
+          26,
+          14,
+          31,
+          33,
+          11,
+          3,
+          20,
+          27,
+          30,
+          0,
+          2,
+          9,
+          1,
+          12,
+          19,
+          39,
+          4,
+          18,
+          15,
+          21,
+          37,
+          25,
+          28,
+          7,
+          34,
+          24,
+          23,
+          36,
+          16,
+          32,
+          22,
+          29,
+          5,
+          38,
+          35,
+          10
+        ],
+        "f": [
+          139.2658075126784,
+          1075.1300188848268
+        ],
+        "difference": [
+          -85.16355805835431,
+          708.0326335312448
+        ]
+      },
+      {
+        "lam": [
+          0.8486353693588244,
+          0.15136463064117556
+        ],
+        "x": [
+          13,
+          21,
+          6,
+          8,
+          26,
+          37,
+          31,
+          17,
+          11,
+          33,
+          15,
+          23,
+          20,
+          2,
+          27,
+          9,
+          28,
+          35,
+          19,
+          3,
+          4,
+          36,
+          18,
+          0,
+          16,
+          25,
+          14,
+          7,
+          34,
+          24,
+          39,
+          10,
+          29,
+          30,
+          22,
+          32,
+          5,
+          38,
+          12,
+          1
+        ],
+        "f": [
+          165.6254679140141,
+          570.5183002895445
+        ],
+        "difference": [
+          -58.80389765701861,
+          203.42091493596246
+        ]
+      },
+      {
+        "lam": [
+          0.708072704993337,
+          0.29192729500666303
+        ],
+        "x": [
+          13,
+          21,
+          17,
+          8,
+          34,
+          37,
+          10,
+          11,
+          30,
+          33,
+          15,
+          23,
+          20,
+          2,
+          27,
+          9,
+          28,
+          35,
+          19,
+          3,
+          31,
+          36,
+          38,
+          4,
+          16,
+          25,
+          14,
+          6,
+          5,
+          24,
+          39,
+          12,
+          29,
+          0,
+          22,
+          32,
+          7,
+          18,
+          26,
+          1
+        ],
+        "f": [
+          224.42936557103272,
+          367.09738535358207
+        ],
+        "difference": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "median_ms": 3.447,
+    "repeats_ms": [
+      3.478,
+      3.447,
+      3.413,
+      3.388,
+      3.423,
+      3.46,
+      3.939
+    ]
   },
   {
     "size": 40,
     "seed": 2,
-    "median_ms": 7.887,
-    "repeats_ms": [
-      7.383,
-      7.319,
-      7.998,
-      8.683,
-      7.35,
-      8.313,
-      7.887
+    "generating_weights": [
+      0.6,
+      0.4
     ],
-    "certified": true,
-    "reason": "verified_by_separation",
-    "claim": "pareto_efficient",
+    "selection": "scipy.optimize.linear_sum_assignment, stored permutation",
+    "kit_version": "1.2.0",
+    "domain": {
+      "model": "assignment",
+      "size": 40,
+      "generator_seed": 102,
+      "V": "zero-based column permutation x, minimise the two sums of C[i,x[i]]",
+      "sha256": "7a61bdf9b9487227688e2a660b8647418b5e05cc9a245fc9c91c3131fddcdaeb"
+    },
+    "tolerance": 1e-09,
+    "x0": [
+      10,
+      30,
+      21,
+      17,
+      9,
+      35,
+      11,
+      7,
+      18,
+      4,
+      12,
+      34,
+      0,
+      16,
+      14,
+      39,
+      27,
+      24,
+      22,
+      1,
+      31,
+      3,
+      8,
+      36,
+      29,
+      20,
+      13,
+      6,
+      33,
+      5,
+      25,
+      19,
+      23,
+      32,
+      28,
+      37,
+      2,
+      26,
+      15,
+      38
+    ],
+    "f0": [
+      198.98719425679914,
+      312.1954097765357
+    ],
+    "certified": false,
+    "proposed": true,
+    "claim": null,
+    "conditional_claim": "pareto_efficient",
+    "reason": "candidate_by_separation",
+    "scope": "conditional_on_global_oracle",
     "iters": 6,
+    "separation_calls": 6,
+    "cuts_added": 5,
     "lam": [
       0.6148643481349104,
       0.3851356518650896
@@ -213,25 +1235,428 @@
     "strict_gap": null,
     "stability_radius": null,
     "master_margin": 0.5976758634963533,
-    "witness": null
+    "witness": null,
+    "trace": [
+      {
+        "lam": [
+          0.5,
+          0.5
+        ],
+        "x": [
+          10,
+          30,
+          21,
+          5,
+          9,
+          35,
+          11,
+          7,
+          18,
+          4,
+          12,
+          34,
+          0,
+          16,
+          14,
+          39,
+          27,
+          19,
+          22,
+          1,
+          24,
+          17,
+          8,
+          31,
+          29,
+          20,
+          13,
+          6,
+          33,
+          28,
+          25,
+          3,
+          23,
+          32,
+          36,
+          37,
+          2,
+          26,
+          15,
+          38
+        ],
+        "f": [
+          212.66533244440203,
+          291.9102878484832
+        ],
+        "difference": [
+          13.678138187602883,
+          -20.28512192805249
+        ]
+      },
+      {
+        "lam": [
+          1.0,
+          0.0
+        ],
+        "x": [
+          10,
+          2,
+          30,
+          17,
+          25,
+          4,
+          15,
+          38,
+          18,
+          24,
+          16,
+          34,
+          0,
+          39,
+          35,
+          21,
+          27,
+          29,
+          11,
+          6,
+          13,
+          20,
+          3,
+          36,
+          26,
+          28,
+          33,
+          31,
+          12,
+          8,
+          14,
+          1,
+          32,
+          22,
+          7,
+          19,
+          9,
+          23,
+          5,
+          37
+        ],
+        "f": [
+          118.30719665328397,
+          918.7990630429342
+        ],
+        "difference": [
+          -80.67999760351518,
+          606.6036532663985
+        ]
+      },
+      {
+        "lam": [
+          0.8691736015032916,
+          0.1308263984967084
+        ],
+        "x": [
+          10,
+          21,
+          26,
+          17,
+          5,
+          4,
+          11,
+          30,
+          18,
+          24,
+          32,
+          34,
+          0,
+          16,
+          14,
+          39,
+          27,
+          35,
+          22,
+          1,
+          13,
+          20,
+          8,
+          36,
+          29,
+          28,
+          33,
+          31,
+          12,
+          9,
+          25,
+          19,
+          23,
+          3,
+          7,
+          37,
+          2,
+          6,
+          15,
+          38
+        ],
+        "f": [
+          144.97359011851728,
+          530.7960075236119
+        ],
+        "difference": [
+          -54.01360413828186,
+          218.60059774707622
+        ]
+      },
+      {
+        "lam": [
+          0.7792018308062678,
+          0.22079816919373219
+        ],
+        "x": [
+          10,
+          24,
+          21,
+          5,
+          9,
+          35,
+          11,
+          7,
+          18,
+          4,
+          12,
+          34,
+          0,
+          16,
+          14,
+          39,
+          27,
+          32,
+          22,
+          1,
+          13,
+          17,
+          8,
+          31,
+          29,
+          20,
+          30,
+          6,
+          33,
+          28,
+          25,
+          19,
+          23,
+          3,
+          36,
+          37,
+          2,
+          26,
+          15,
+          38
+        ],
+        "f": [
+          185.81199050231132,
+          348.2287542545522
+        ],
+        "difference": [
+          -13.175203754487825,
+          36.03334447801649
+        ]
+      },
+      {
+        "lam": [
+          0.6771340857507653,
+          0.3228659142492347
+        ],
+        "x": [
+          10,
+          30,
+          21,
+          17,
+          9,
+          35,
+          11,
+          7,
+          18,
+          4,
+          12,
+          34,
+          0,
+          16,
+          14,
+          39,
+          27,
+          24,
+          22,
+          6,
+          31,
+          3,
+          8,
+          36,
+          29,
+          20,
+          33,
+          32,
+          1,
+          5,
+          25,
+          19,
+          23,
+          13,
+          28,
+          37,
+          2,
+          26,
+          15,
+          38
+        ],
+        "f": [
+          194.66385964855533,
+          320.6494185482394
+        ],
+        "difference": [
+          -4.323334608243812,
+          8.454008771703684
+        ]
+      },
+      {
+        "lam": [
+          0.6148643481349104,
+          0.3851356518650896
+        ],
+        "x": [
+          10,
+          30,
+          21,
+          17,
+          9,
+          35,
+          11,
+          7,
+          18,
+          4,
+          12,
+          34,
+          0,
+          16,
+          14,
+          39,
+          27,
+          24,
+          22,
+          1,
+          31,
+          3,
+          8,
+          36,
+          29,
+          20,
+          13,
+          6,
+          33,
+          5,
+          25,
+          19,
+          23,
+          32,
+          28,
+          37,
+          2,
+          26,
+          15,
+          38
+        ],
+        "f": [
+          198.98719425679914,
+          312.1954097765357
+        ],
+        "difference": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "median_ms": 5.789,
+    "repeats_ms": [
+      6.187,
+      5.718,
+      5.831,
+      5.887,
+      5.789,
+      5.609,
+      5.735
+    ]
   },
   {
     "size": 40,
     "seed": 3,
-    "median_ms": 7.659,
-    "repeats_ms": [
-      7.659,
-      7.981,
-      7.948,
-      7.525,
-      7.268,
-      7.707,
-      7.574
+    "generating_weights": [
+      0.6,
+      0.4
     ],
-    "certified": true,
-    "reason": "verified_by_separation",
-    "claim": "pareto_efficient",
+    "selection": "scipy.optimize.linear_sum_assignment, stored permutation",
+    "kit_version": "1.2.0",
+    "domain": {
+      "model": "assignment",
+      "size": 40,
+      "generator_seed": 103,
+      "V": "zero-based column permutation x, minimise the two sums of C[i,x[i]]",
+      "sha256": "52b585828eb7be39a7256b5fbb1182d4e0fdadebc1e0668b7702c68dc39025ae"
+    },
+    "tolerance": 1e-09,
+    "x0": [
+      29,
+      28,
+      25,
+      13,
+      10,
+      37,
+      16,
+      8,
+      34,
+      6,
+      5,
+      1,
+      39,
+      22,
+      12,
+      19,
+      2,
+      38,
+      26,
+      27,
+      24,
+      31,
+      21,
+      15,
+      30,
+      17,
+      3,
+      11,
+      14,
+      18,
+      4,
+      7,
+      36,
+      32,
+      20,
+      0,
+      23,
+      33,
+      35,
+      9
+    ],
+    "f0": [
+      208.92183745588798,
+      358.38571176572555
+    ],
+    "certified": false,
+    "proposed": true,
+    "claim": null,
+    "conditional_claim": "pareto_efficient",
+    "reason": "candidate_by_separation",
+    "scope": "conditional_on_global_oracle",
     "iters": 6,
+    "separation_calls": 6,
+    "cuts_added": 5,
     "lam": [
       0.581406774335058,
       0.41859322566494195
@@ -240,6 +1665,354 @@
     "strict_gap": null,
     "stability_radius": null,
     "master_margin": 1.0263692262707265,
-    "witness": null
+    "witness": null,
+    "trace": [
+      {
+        "lam": [
+          0.5,
+          0.5
+        ],
+        "x": [
+          29,
+          28,
+          1,
+          25,
+          5,
+          37,
+          16,
+          8,
+          39,
+          6,
+          13,
+          27,
+          24,
+          22,
+          12,
+          19,
+          2,
+          38,
+          26,
+          31,
+          35,
+          34,
+          21,
+          15,
+          33,
+          17,
+          30,
+          11,
+          14,
+          18,
+          4,
+          7,
+          36,
+          32,
+          20,
+          0,
+          23,
+          3,
+          10,
+          9
+        ],
+        "f": [
+          283.2922891166761,
+          264.593504952207
+        ],
+        "difference": [
+          74.37045166078812,
+          -93.79220681351853
+        ]
+      },
+      {
+        "lam": [
+          1.0,
+          0.0
+        ],
+        "x": [
+          28,
+          14,
+          25,
+          31,
+          22,
+          26,
+          19,
+          18,
+          16,
+          32,
+          33,
+          20,
+          21,
+          1,
+          8,
+          12,
+          2,
+          23,
+          4,
+          9,
+          24,
+          10,
+          37,
+          0,
+          30,
+          17,
+          34,
+          11,
+          5,
+          29,
+          15,
+          27,
+          36,
+          39,
+          7,
+          38,
+          3,
+          13,
+          6,
+          35
+        ],
+        "f": [
+          102.8097805738854,
+          1042.8707068290557
+        ],
+        "difference": [
+          -106.11205688200258,
+          684.4849950633302
+        ]
+      },
+      {
+        "lam": [
+          0.8117541792992163,
+          0.18824582070078366
+        ],
+        "x": [
+          29,
+          28,
+          25,
+          13,
+          31,
+          37,
+          16,
+          8,
+          38,
+          6,
+          18,
+          1,
+          39,
+          22,
+          3,
+          12,
+          2,
+          23,
+          26,
+          27,
+          24,
+          10,
+          21,
+          15,
+          30,
+          17,
+          34,
+          11,
+          5,
+          14,
+          4,
+          7,
+          36,
+          32,
+          20,
+          0,
+          19,
+          33,
+          35,
+          9
+        ],
+        "f": [
+          158.62293785579695,
+          492.86961378134407
+        ],
+        "difference": [
+          -50.29889960009103,
+          134.48390201561853
+        ]
+      },
+      {
+        "lam": [
+          0.6467744584982531,
+          0.3532255415017469
+        ],
+        "x": [
+          29,
+          28,
+          25,
+          13,
+          10,
+          37,
+          16,
+          8,
+          38,
+          6,
+          5,
+          1,
+          39,
+          22,
+          12,
+          19,
+          2,
+          31,
+          26,
+          27,
+          24,
+          34,
+          21,
+          15,
+          30,
+          17,
+          3,
+          11,
+          14,
+          18,
+          4,
+          7,
+          36,
+          32,
+          20,
+          0,
+          23,
+          33,
+          35,
+          9
+        ],
+        "f": [
+          197.8947234975912,
+          376.15381580318194
+        ],
+        "difference": [
+          -11.02711395829678,
+          17.768104037456396
+        ]
+      },
+      {
+        "lam": [
+          0.566417108319776,
+          0.433582891680224
+        ],
+        "x": [
+          29,
+          28,
+          1,
+          25,
+          5,
+          37,
+          16,
+          8,
+          39,
+          6,
+          13,
+          27,
+          24,
+          22,
+          12,
+          19,
+          2,
+          38,
+          26,
+          31,
+          35,
+          34,
+          21,
+          15,
+          30,
+          17,
+          3,
+          11,
+          14,
+          18,
+          4,
+          7,
+          36,
+          32,
+          20,
+          0,
+          23,
+          33,
+          10,
+          9
+        ],
+        "f": [
+          251.92868766091453,
+          301.1031200858072
+        ],
+        "difference": [
+          43.00685020502655,
+          -57.28259167991837
+        ]
+      },
+      {
+        "lam": [
+          0.581406774335058,
+          0.41859322566494195
+        ],
+        "x": [
+          29,
+          28,
+          25,
+          13,
+          10,
+          37,
+          16,
+          8,
+          34,
+          6,
+          5,
+          1,
+          39,
+          22,
+          12,
+          19,
+          2,
+          38,
+          26,
+          27,
+          24,
+          31,
+          21,
+          15,
+          30,
+          17,
+          3,
+          11,
+          14,
+          18,
+          4,
+          7,
+          36,
+          32,
+          20,
+          0,
+          23,
+          33,
+          35,
+          9
+        ],
+        "f": [
+          208.92183745588798,
+          358.38571176572555
+        ],
+        "difference": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "median_ms": 5.665,
+    "repeats_ms": [
+      5.673,
+      5.687,
+      5.631,
+      5.665,
+      5.613,
+      5.667,
+      5.591
+    ]
   }
 ]

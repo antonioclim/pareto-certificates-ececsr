@@ -1,0 +1,1084 @@
+{
+  "intervals": {
+    "certified_entire_interval": 270,
+    "empty_pool_interval": 3321,
+    "midpoint_failed_nonempty_interval": 216,
+    "midpoint_ok_incomplete_interval": 81,
+    "pool_full_pairs": 6561
+  },
+  "pricing": {
+    "fixed_grid": {
+      "catalogues": 2952,
+      "distinct_zero_mu_rival_sets": 93,
+      "higher_than_eligible": 165,
+      "lower_than_no_penalties": 469,
+      "minimum_mix_size_3": 17,
+      "strict_both_inequalities": 110
+    },
+    "named_bids": {
+      "A": {
+        "all_no_penalties": {
+          "bids_target_first": [
+            [
+              10000,
+              5
+            ],
+            [
+              16000,
+              1
+            ],
+            [
+              8000,
+              4
+            ],
+            [
+              14000,
+              4
+            ],
+            [
+              11000,
+              6
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "0"
+          ],
+          "discount": "2000",
+          "minimum_support": 1,
+          "one_minimum_support_mix": [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "8000",
+          "scores_before_discount": [
+            "10000",
+            "16000",
+            "8000",
+            "14000",
+            "11000"
+          ]
+        },
+        "all_with_active": {
+          "bids_target_first": [
+            [
+              10000,
+              5,
+              0
+            ],
+            [
+              16000,
+              1,
+              -1
+            ],
+            [
+              8000,
+              4,
+              2
+            ],
+            [
+              14000,
+              4,
+              -1
+            ],
+            [
+              11000,
+              6,
+              -1
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "0",
+            "1000"
+          ],
+          "discount": "0",
+          "minimum_support": 1,
+          "one_minimum_support_mix": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "10000",
+          "scores_before_discount": [
+            "10000",
+            "15000",
+            "10000",
+            "13000",
+            "10000"
+          ]
+        },
+        "eligible": {
+          "bids_target_first": [
+            [
+              10000,
+              5
+            ],
+            [
+              16000,
+              1
+            ],
+            [
+              14000,
+              4
+            ],
+            [
+              11000,
+              6
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "0"
+          ],
+          "discount": "0",
+          "minimum_support": 1,
+          "one_minimum_support_mix": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "10000",
+          "scores_before_discount": [
+            "10000",
+            "16000",
+            "14000",
+            "11000"
+          ]
+        },
+        "eligible_order": "ABDE",
+        "full_order": "ABCDE"
+      },
+      "B": {
+        "all_no_penalties": {
+          "bids_target_first": [
+            [
+              16000,
+              1
+            ],
+            [
+              10000,
+              5
+            ],
+            [
+              8000,
+              4
+            ],
+            [
+              14000,
+              4
+            ],
+            [
+              11000,
+              6
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "8000/3"
+          ],
+          "discount": "0",
+          "minimum_support": 1,
+          "one_minimum_support_mix": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "16000",
+          "scores_before_discount": [
+            "56000/3",
+            "70000/3",
+            "56000/3",
+            "74000/3",
+            "27000"
+          ]
+        },
+        "all_with_active": {
+          "bids_target_first": [
+            [
+              16000,
+              1
+            ],
+            [
+              10000,
+              5
+            ],
+            [
+              8000,
+              4
+            ],
+            [
+              14000,
+              4
+            ],
+            [
+              11000,
+              6
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "8000/3"
+          ],
+          "discount": "0",
+          "minimum_support": 1,
+          "one_minimum_support_mix": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "16000",
+          "scores_before_discount": [
+            "56000/3",
+            "70000/3",
+            "56000/3",
+            "74000/3",
+            "27000"
+          ]
+        },
+        "eligible": {
+          "bids_target_first": [
+            [
+              16000,
+              1
+            ],
+            [
+              10000,
+              5
+            ],
+            [
+              14000,
+              4
+            ],
+            [
+              11000,
+              6
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "1500"
+          ],
+          "discount": "0",
+          "minimum_support": 1,
+          "one_minimum_support_mix": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "16000",
+          "scores_before_discount": [
+            "17500",
+            "17500",
+            "20000",
+            "20000"
+          ]
+        },
+        "eligible_order": "BADE",
+        "full_order": "BACDE"
+      },
+      "D": {
+        "all_no_penalties": {
+          "bids_target_first": [
+            [
+              14000,
+              4
+            ],
+            [
+              10000,
+              5
+            ],
+            [
+              16000,
+              1
+            ],
+            [
+              8000,
+              4
+            ],
+            [
+              11000,
+              6
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "0"
+          ],
+          "discount": "6000",
+          "minimum_support": 1,
+          "one_minimum_support_mix": [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "8000",
+          "scores_before_discount": [
+            "14000",
+            "10000",
+            "16000",
+            "8000",
+            "11000"
+          ]
+        },
+        "all_with_active": {
+          "bids_target_first": [
+            [
+              14000,
+              4
+            ],
+            [
+              10000,
+              5
+            ],
+            [
+              16000,
+              1
+            ],
+            [
+              8000,
+              4
+            ],
+            [
+              11000,
+              6
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "0"
+          ],
+          "discount": "6000",
+          "minimum_support": 1,
+          "one_minimum_support_mix": [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "8000",
+          "scores_before_discount": [
+            "14000",
+            "10000",
+            "16000",
+            "8000",
+            "11000"
+          ]
+        },
+        "eligible": {
+          "bids_target_first": [
+            [
+              14000,
+              4
+            ],
+            [
+              10000,
+              5
+            ],
+            [
+              16000,
+              1
+            ],
+            [
+              11000,
+              6
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "1500"
+          ],
+          "discount": "2500",
+          "minimum_support": 2,
+          "one_minimum_support_mix": [
+            "0",
+            "3/4",
+            "1/4",
+            "0"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "11500",
+          "scores_before_discount": [
+            "20000",
+            "17500",
+            "17500",
+            "20000"
+          ]
+        },
+        "eligible_order": "DABE",
+        "full_order": "DABCE"
+      },
+      "E": {
+        "all_no_penalties": {
+          "bids_target_first": [
+            [
+              11000,
+              6
+            ],
+            [
+              10000,
+              5
+            ],
+            [
+              16000,
+              1
+            ],
+            [
+              8000,
+              4
+            ],
+            [
+              14000,
+              4
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "0"
+          ],
+          "discount": "3000",
+          "minimum_support": 1,
+          "one_minimum_support_mix": [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "8000",
+          "scores_before_discount": [
+            "11000",
+            "10000",
+            "16000",
+            "8000",
+            "14000"
+          ]
+        },
+        "all_with_active": {
+          "bids_target_first": [
+            [
+              11000,
+              6
+            ],
+            [
+              10000,
+              5
+            ],
+            [
+              16000,
+              1
+            ],
+            [
+              8000,
+              4
+            ],
+            [
+              14000,
+              4
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "0"
+          ],
+          "discount": "3000",
+          "minimum_support": 1,
+          "one_minimum_support_mix": [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "8000",
+          "scores_before_discount": [
+            "11000",
+            "10000",
+            "16000",
+            "8000",
+            "14000"
+          ]
+        },
+        "eligible": {
+          "bids_target_first": [
+            [
+              11000,
+              6
+            ],
+            [
+              10000,
+              5
+            ],
+            [
+              16000,
+              1
+            ],
+            [
+              14000,
+              4
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "0"
+          ],
+          "discount": "1000",
+          "minimum_support": 1,
+          "one_minimum_support_mix": [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "10000",
+          "scores_before_discount": [
+            "11000",
+            "10000",
+            "16000",
+            "14000"
+          ]
+        },
+        "eligible_order": "EABD",
+        "full_order": "EABCD"
+      },
+      "T_synthetic": {
+        "all_no_penalties": {
+          "bids_target_first": [
+            [
+              11000,
+              4
+            ],
+            [
+              12000,
+              3
+            ],
+            [
+              8000,
+              5
+            ],
+            [
+              7000,
+              4
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "0"
+          ],
+          "discount": "4000",
+          "minimum_support": 1,
+          "one_minimum_support_mix": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "7000",
+          "scores_before_discount": [
+            "11000",
+            "12000",
+            "8000",
+            "7000"
+          ]
+        },
+        "all_with_active": {
+          "bids_target_first": [
+            [
+              11000,
+              4,
+              0
+            ],
+            [
+              12000,
+              3,
+              -1
+            ],
+            [
+              8000,
+              5,
+              -1
+            ],
+            [
+              7000,
+              4,
+              1
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "2000",
+            "1500"
+          ],
+          "discount": "2500",
+          "minimum_support": 3,
+          "one_minimum_support_mix": [
+            "0",
+            "1/4",
+            "1/4",
+            "1/2"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "8500",
+          "scores_before_discount": [
+            "19000",
+            "16500",
+            "16500",
+            "16500"
+          ]
+        },
+        "eligible": {
+          "bids_target_first": [
+            [
+              11000,
+              4
+            ],
+            [
+              12000,
+              3
+            ],
+            [
+              8000,
+              5
+            ]
+          ],
+          "daily_rate_and_multipliers": [
+            "2000"
+          ],
+          "discount": "1000",
+          "minimum_support": 2,
+          "one_minimum_support_mix": [
+            "0",
+            "1/2",
+            "1/2"
+          ],
+          "optimal_dual_vertices": 1,
+          "price_benchmark": "10000",
+          "scores_before_discount": [
+            "19000",
+            "18000",
+            "18000"
+          ]
+        },
+        "eligible_order": "TUW",
+        "full_order": "TUWZ"
+      }
+    },
+    "sharp_q": {
+      "0": {
+        "bids_target_first": [
+          [
+            11,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        "daily_rate_and_multipliers": [
+          "2"
+        ],
+        "discount": "1",
+        "minimum_support": 2,
+        "one_minimum_support_mix": [
+          "0",
+          "1/2",
+          "1/2"
+        ],
+        "optimal_dual_vertices": 1,
+        "price_benchmark": "10",
+        "scores_before_discount": [
+          "15",
+          "14",
+          "14"
+        ]
+      },
+      "1": {
+        "bids_target_first": [
+          [
+            11,
+            2,
+            0
+          ],
+          [
+            8,
+            3,
+            0
+          ],
+          [
+            8,
+            2,
+            1
+          ],
+          [
+            14,
+            1,
+            -1
+          ]
+        ],
+        "daily_rate_and_multipliers": [
+          "2",
+          "2"
+        ],
+        "discount": "1",
+        "minimum_support": 3,
+        "one_minimum_support_mix": [
+          "0",
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "optimal_dual_vertices": 1,
+        "price_benchmark": "10",
+        "scores_before_discount": [
+          "15",
+          "14",
+          "14",
+          "14"
+        ]
+      },
+      "2": {
+        "bids_target_first": [
+          [
+            11,
+            2,
+            0,
+            0
+          ],
+          [
+            8,
+            3,
+            0,
+            0
+          ],
+          [
+            8,
+            2,
+            1,
+            0
+          ],
+          [
+            8,
+            2,
+            0,
+            1
+          ],
+          [
+            16,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "daily_rate_and_multipliers": [
+          "2",
+          "2",
+          "2"
+        ],
+        "discount": "1",
+        "minimum_support": 4,
+        "one_minimum_support_mix": [
+          "0",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "optimal_dual_vertices": 1,
+        "price_benchmark": "10",
+        "scores_before_discount": [
+          "15",
+          "14",
+          "14",
+          "14",
+          "14"
+        ]
+      },
+      "3": {
+        "bids_target_first": [
+          [
+            11,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            8,
+            2,
+            0,
+            1,
+            0
+          ],
+          [
+            8,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            18,
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "daily_rate_and_multipliers": [
+          "2",
+          "2",
+          "2",
+          "2"
+        ],
+        "discount": "1",
+        "minimum_support": 5,
+        "one_minimum_support_mix": [
+          "0",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5"
+        ],
+        "optimal_dual_vertices": 1,
+        "price_benchmark": "10",
+        "scores_before_discount": [
+          "15",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14"
+        ]
+      },
+      "4": {
+        "bids_target_first": [
+          [
+            11,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            8,
+            2,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            8,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            20,
+            1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "daily_rate_and_multipliers": [
+          "2",
+          "2",
+          "2",
+          "2",
+          "2"
+        ],
+        "discount": "1",
+        "minimum_support": 6,
+        "one_minimum_support_mix": [
+          "0",
+          "1/6",
+          "1/6",
+          "1/6",
+          "1/6",
+          "1/6",
+          "1/6"
+        ],
+        "optimal_dual_vertices": 1,
+        "price_benchmark": "10",
+        "scores_before_discount": [
+          "15",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14"
+        ]
+      },
+      "5": {
+        "bids_target_first": [
+          [
+            11,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            8,
+            2,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            8,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            22,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "daily_rate_and_multipliers": [
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2"
+        ],
+        "discount": "1",
+        "minimum_support": 7,
+        "one_minimum_support_mix": [
+          "0",
+          "1/7",
+          "1/7",
+          "1/7",
+          "1/7",
+          "1/7",
+          "1/7",
+          "1/7"
+        ],
+        "optimal_dual_vertices": 1,
+        "price_benchmark": "10",
+        "scores_before_discount": [
+          "15",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,3470 @@
+{
+  "kit_version": "1.2.0",
+  "rounding_cases": [
+    {
+      "model": "assignment",
+      "data": {
+        "C1": [
+          [
+            5.0,
+            5.0
+          ],
+          [
+            5.0,
+            5.0
+          ]
+        ],
+        "C2": [
+          [
+            5.0,
+            4.999999999999999
+          ],
+          [
+            4.999999999999999,
+            5.0
+          ]
+        ],
+        "aggregate": [
+          [
+            5.0,
+            5.0
+          ],
+          [
+            5.0,
+            5.0
+          ]
+        ]
+      },
+      "decisions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "image": [
+        [
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          9.999999999999998
+        ]
+      ],
+      "candidate": 0,
+      "dominators": [
+        1
+      ],
+      "equal_weight_oracle": [
+        0,
+        1
+      ],
+      "numerical_search": {
+        "certified": false,
+        "proposed": true,
+        "claim": null,
+        "conditional_claim": "pareto_efficient",
+        "reason": "candidate_by_separation",
+        "scope": "conditional_on_global_oracle",
+        "iters": 1,
+        "separation_calls": 1,
+        "cuts_added": 0,
+        "lam": [
+          0.5,
+          0.5
+        ],
+        "separator_value": 0.0,
+        "strict_gap": null,
+        "stability_radius": null,
+        "master_margin": null,
+        "witness": null
+      },
+      "equal_weight_verdict": "notCertifiedByThisCertificate",
+      "equal_weight_gap": "-1/1125899906842624",
+      "complete_image_support": {
+        "scope": "supplied_feasible_image",
+        "rows": 2,
+        "candidate_index": 0,
+        "bounds_exact": [
+          "1",
+          "1"
+        ],
+        "witness_indices": [],
+        "certified": true,
+        "reason": "exact_support",
+        "claim": "weak_pareto",
+        "interval_exact": [
+          "1",
+          "1"
+        ],
+        "lam_exact": [
+          "1",
+          "0"
+        ],
+        "gap_exact": "0"
+      }
+    },
+    {
+      "model": "knapsack",
+      "data": {
+        "v1": [
+          4503599627370496,
+          4503599627370497
+        ],
+        "v2": [
+          4503599627370496,
+          4503599627370496
+        ],
+        "w": [
+          1,
+          1
+        ],
+        "capacity": 1,
+        "aggregate": [
+          4503599627370496.0,
+          4503599627370496.0
+        ]
+      },
+      "decisions": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "image": [
+        [
+          -4503599627370496.0,
+          -4503599627370496.0
+        ],
+        [
+          -4503599627370497.0,
+          -4503599627370496.0
+        ],
+        [
+          -0.0,
+          -0.0
+        ]
+      ],
+      "candidate": 0,
+      "dominators": [
+        1
+      ],
+      "equal_weight_oracle": [
+        1,
+        0
+      ],
+      "numerical_search": {
+        "certified": false,
+        "proposed": true,
+        "claim": null,
+        "conditional_claim": "pareto_efficient",
+        "reason": "candidate_by_separation",
+        "scope": "conditional_on_global_oracle",
+        "iters": 1,
+        "separation_calls": 1,
+        "cuts_added": 0,
+        "lam": [
+          0.5,
+          0.5
+        ],
+        "separator_value": 0.0,
+        "strict_gap": null,
+        "stability_radius": null,
+        "master_margin": null,
+        "witness": null
+      },
+      "equal_weight_verdict": "notCertifiedByThisCertificate",
+      "equal_weight_gap": "-1/2",
+      "complete_image_support": {
+        "scope": "supplied_feasible_image",
+        "rows": 3,
+        "candidate_index": 0,
+        "bounds_exact": [
+          "0",
+          "0"
+        ],
+        "witness_indices": [],
+        "certified": true,
+        "reason": "exact_support",
+        "claim": "weak_pareto",
+        "interval_exact": [
+          "0",
+          "0"
+        ],
+        "lam_exact": [
+          "0",
+          "1"
+        ],
+        "gap_exact": "0"
+      }
+    }
+  ],
+  "singleton_family": {
+    "distinct_supports": 255,
+    "exact_confirmations": 255,
+    "numerical_counts": {
+      "candidate_by_separation": 33,
+      "repeated_violated_cut": 222
+    },
+    "one_third": {
+      "image": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "candidate": 1,
+      "search": {
+        "certified": false,
+        "proposed": false,
+        "claim": null,
+        "conditional_claim": null,
+        "reason": "repeated_violated_cut",
+        "scope": "inconclusive",
+        "iters": 3,
+        "separation_calls": 3,
+        "cuts_added": 2,
+        "lam": [
+          0.3333333333333333,
+          0.6666666666666667
+        ],
+        "separator_value": -1.1102230246251565e-16,
+        "strict_gap": null,
+        "stability_radius": null,
+        "master_margin": -0.0,
+        "witness": [
+          [
+            -2.0,
+            1.0
+          ],
+          [
+            2.0,
+            -1.0
+          ]
+        ]
+      },
+      "trace": [
+        {
+          "weights": [
+            0.5,
+            0.5
+          ],
+          "row": 0,
+          "residual_exact": "-1/2"
+        },
+        {
+          "weights": [
+            0.0,
+            1.0
+          ],
+          "row": 2,
+          "residual_exact": "-1"
+        },
+        {
+          "weights": [
+            0.3333333333333333,
+            0.6666666666666667
+          ],
+          "row": 2,
+          "residual_exact": "-1/9007199254740992"
+        }
+      ],
+      "complete_image_support": {
+        "scope": "supplied_feasible_image",
+        "rows": 3,
+        "candidate_index": 1,
+        "bounds_exact": [
+          "1/3",
+          "1/3"
+        ],
+        "witness_indices": [],
+        "certified": true,
+        "reason": "exact_support",
+        "claim": "pareto_efficient",
+        "interval_exact": [
+          "1/3",
+          "1/3"
+        ],
+        "lam_exact": [
+          "1/3",
+          "2/3"
+        ],
+        "gap_exact": "0"
+      }
+    },
+    "cases": [
+      {
+        "m": 1,
+        "n": 1,
+        "t_exact": "1/2",
+        "last_t": "1/2",
+        "raw_pair": [
+          0.5,
+          0.5
+        ],
+        "calls": 1,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 1,
+        "n": 2,
+        "t_exact": "1/3",
+        "last_t": "6004799503160661/18014398509481985",
+        "raw_pair": [
+          0.3333333333333333,
+          0.6666666666666667
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 3,
+        "t_exact": "1/4",
+        "last_t": "1/4",
+        "raw_pair": [
+          0.25,
+          0.75
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 1,
+        "n": 4,
+        "t_exact": "1/5",
+        "last_t": "1/5",
+        "raw_pair": [
+          0.2,
+          0.8
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 1,
+        "n": 5,
+        "t_exact": "1/6",
+        "last_t": "2001599834386887/12009599006321323",
+        "raw_pair": [
+          0.16666666666666666,
+          0.8333333333333334
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 6,
+        "t_exact": "1/7",
+        "last_t": "2573485501354569/18014398509481985",
+        "raw_pair": [
+          0.14285714285714285,
+          0.8571428571428572
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 7,
+        "t_exact": "1/8",
+        "last_t": "1/8",
+        "raw_pair": [
+          0.125,
+          0.875
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 1,
+        "n": 8,
+        "t_exact": "1/9",
+        "last_t": "1/9",
+        "raw_pair": [
+          0.1111111111111111,
+          0.8888888888888888
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 1,
+        "n": 9,
+        "t_exact": "1/10",
+        "last_t": "3602879701896397/36028797018963969",
+        "raw_pair": [
+          0.1,
+          0.9
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 10,
+        "t_exact": "1/11",
+        "last_t": "3275345183542179/36028797018963967",
+        "raw_pair": [
+          0.09090909090909091,
+          0.9090909090909091
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 11,
+        "t_exact": "1/12",
+        "last_t": "6004799503160661/72057594037927933",
+        "raw_pair": [
+          0.08333333333333333,
+          0.9166666666666666
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 12,
+        "t_exact": "1/13",
+        "last_t": "1/13",
+        "raw_pair": [
+          0.07692307692307693,
+          0.9230769230769231
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 1,
+        "n": 13,
+        "t_exact": "1/14",
+        "last_t": "857828500451523/12009599006321323",
+        "raw_pair": [
+          0.07142857142857142,
+          0.9285714285714286
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 14,
+        "t_exact": "1/15",
+        "last_t": "4803839602528529/72057594037927937",
+        "raw_pair": [
+          0.06666666666666667,
+          0.9333333333333333
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 15,
+        "t_exact": "1/16",
+        "last_t": "1/16",
+        "raw_pair": [
+          0.0625,
+          0.9375
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 1,
+        "n": 16,
+        "t_exact": "1/17",
+        "last_t": "1/17",
+        "raw_pair": [
+          0.058823529411764705,
+          0.9411764705882353
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 1,
+        "n": 17,
+        "t_exact": "1/18",
+        "last_t": "2001599834386887/36028797018963967",
+        "raw_pair": [
+          0.05555555555555555,
+          0.9444444444444444
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 18,
+        "t_exact": "1/19",
+        "last_t": "948126237341157/18014398509481985",
+        "raw_pair": [
+          0.05263157894736842,
+          0.9473684210526316
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 19,
+        "t_exact": "1/20",
+        "last_t": "3602879701896397/72057594037927933",
+        "raw_pair": [
+          0.05,
+          0.95
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 1,
+        "n": 20,
+        "t_exact": "1/21",
+        "last_t": "1/21",
+        "raw_pair": [
+          0.047619047619047616,
+          0.9523809523809523
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 2,
+        "n": 1,
+        "t_exact": "2/3",
+        "last_t": "6004799503160661/9007199254740992",
+        "raw_pair": [
+          0.6666666666666666,
+          0.33333333333333337
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 2,
+        "n": 3,
+        "t_exact": "2/5",
+        "last_t": "3602879701896397/9007199254740992",
+        "raw_pair": [
+          0.4,
+          0.6
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 2,
+        "n": 5,
+        "t_exact": "2/7",
+        "last_t": "2573485501354569/9007199254740992",
+        "raw_pair": [
+          0.2857142857142857,
+          0.7142857142857143
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 2,
+        "n": 7,
+        "t_exact": "2/9",
+        "last_t": "2001599834386887/9007199254740992",
+        "raw_pair": [
+          0.2222222222222222,
+          0.7777777777777778
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 2,
+        "n": 9,
+        "t_exact": "2/11",
+        "last_t": "1091781727847393/6004799503160661",
+        "raw_pair": [
+          0.18181818181818182,
+          0.8181818181818181
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 2,
+        "n": 11,
+        "t_exact": "2/13",
+        "last_t": "1385722962267845/9007199254740992",
+        "raw_pair": [
+          0.15384615384615385,
+          0.8461538461538461
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 2,
+        "n": 13,
+        "t_exact": "2/15",
+        "last_t": "4803839602528529/36028797018963969",
+        "raw_pair": [
+          0.13333333333333333,
+          0.8666666666666667
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 2,
+        "n": 15,
+        "t_exact": "2/17",
+        "last_t": "4238682002231055/36028797018963967",
+        "raw_pair": [
+          0.11764705882352941,
+          0.8823529411764706
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 2,
+        "n": 17,
+        "t_exact": "2/19",
+        "last_t": "948126237341157/9007199254740992",
+        "raw_pair": [
+          0.10526315789473684,
+          0.8947368421052632
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 2,
+        "n": 19,
+        "t_exact": "2/21",
+        "last_t": "857828500451523/9007199254740992",
+        "raw_pair": [
+          0.09523809523809523,
+          0.9047619047619048
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 3,
+        "n": 1,
+        "t_exact": "3/4",
+        "last_t": "3/4",
+        "raw_pair": [
+          0.75,
+          0.25
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 3,
+        "n": 2,
+        "t_exact": "3/5",
+        "last_t": "5404319552844595/9007199254740992",
+        "raw_pair": [
+          0.6,
+          0.4
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 3,
+        "n": 4,
+        "t_exact": "3/7",
+        "last_t": "3/7",
+        "raw_pair": [
+          0.42857142857142855,
+          0.5714285714285714
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 3,
+        "n": 5,
+        "t_exact": "3/8",
+        "last_t": "3/8",
+        "raw_pair": [
+          0.375,
+          0.625
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 3,
+        "n": 7,
+        "t_exact": "3/10",
+        "last_t": "5404319552844595/18014398509481983",
+        "raw_pair": [
+          0.3,
+          0.7
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 3,
+        "n": 8,
+        "t_exact": "3/11",
+        "last_t": "1228254443828317/4503599627370496",
+        "raw_pair": [
+          0.2727272727272727,
+          0.7272727272727273
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 3,
+        "n": 10,
+        "t_exact": "3/13",
+        "last_t": "1385722962267845/6004799503160661",
+        "raw_pair": [
+          0.23076923076923078,
+          0.7692307692307692
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 3,
+        "n": 11,
+        "t_exact": "3/14",
+        "last_t": "7720456504063707/36028797018963967",
+        "raw_pair": [
+          0.21428571428571427,
+          0.7857142857142857
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 3,
+        "n": 13,
+        "t_exact": "3/16",
+        "last_t": "3/16",
+        "raw_pair": [
+          0.1875,
+          0.8125
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 3,
+        "n": 14,
+        "t_exact": "3/17",
+        "last_t": "6358023003346583/36028797018963967",
+        "raw_pair": [
+          0.17647058823529413,
+          0.8235294117647058
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 3,
+        "n": 16,
+        "t_exact": "3/19",
+        "last_t": "3/19",
+        "raw_pair": [
+          0.15789473684210525,
+          0.8421052631578947
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 3,
+        "n": 17,
+        "t_exact": "3/20",
+        "last_t": "5404319552844595/36028797018963967",
+        "raw_pair": [
+          0.15,
+          0.85
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 3,
+        "n": 19,
+        "t_exact": "3/22",
+        "last_t": "1228254443828317/9007199254740992",
+        "raw_pair": [
+          0.13636363636363635,
+          0.8636363636363636
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 3,
+        "n": 20,
+        "t_exact": "3/23",
+        "last_t": "3/23",
+        "raw_pair": [
+          0.13043478260869565,
+          0.8695652173913043
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 4,
+        "n": 1,
+        "t_exact": "4/5",
+        "last_t": "3602879701896397/4503599627370496",
+        "raw_pair": [
+          0.8,
+          0.19999999999999996
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 4,
+        "n": 3,
+        "t_exact": "4/7",
+        "last_t": "2573485501354569/4503599627370496",
+        "raw_pair": [
+          0.5714285714285714,
+          0.4285714285714286
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 4,
+        "n": 5,
+        "t_exact": "4/9",
+        "last_t": "2001599834386887/4503599627370496",
+        "raw_pair": [
+          0.4444444444444444,
+          0.5555555555555556
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 4,
+        "n": 7,
+        "t_exact": "4/11",
+        "last_t": "3275345183542179/9007199254740992",
+        "raw_pair": [
+          0.36363636363636365,
+          0.6363636363636364
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 4,
+        "n": 9,
+        "t_exact": "4/13",
+        "last_t": "1385722962267845/4503599627370496",
+        "raw_pair": [
+          0.3076923076923077,
+          0.6923076923076923
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 4,
+        "n": 11,
+        "t_exact": "4/15",
+        "last_t": "4803839602528529/18014398509481985",
+        "raw_pair": [
+          0.26666666666666666,
+          0.7333333333333334
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 4,
+        "n": 13,
+        "t_exact": "4/17",
+        "last_t": "1412894000743685/6004799503160661",
+        "raw_pair": [
+          0.23529411764705882,
+          0.7647058823529411
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 4,
+        "n": 15,
+        "t_exact": "4/19",
+        "last_t": "948126237341157/4503599627370496",
+        "raw_pair": [
+          0.21052631578947367,
+          0.7894736842105263
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 4,
+        "n": 17,
+        "t_exact": "4/21",
+        "last_t": "857828500451523/4503599627370496",
+        "raw_pair": [
+          0.19047619047619047,
+          0.8095238095238095
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 4,
+        "n": 19,
+        "t_exact": "4/23",
+        "last_t": "1566469435607129/9007199254740992",
+        "raw_pair": [
+          0.17391304347826086,
+          0.8260869565217391
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 1,
+        "t_exact": "5/6",
+        "last_t": "7505999378950827/9007199254740992",
+        "raw_pair": [
+          0.8333333333333334,
+          0.16666666666666663
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 2,
+        "t_exact": "5/7",
+        "last_t": "6433713753386423/9007199254740992",
+        "raw_pair": [
+          0.7142857142857143,
+          0.2857142857142857
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 3,
+        "t_exact": "5/8",
+        "last_t": "5/8",
+        "raw_pair": [
+          0.625,
+          0.375
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 5,
+        "n": 4,
+        "t_exact": "5/9",
+        "last_t": "2501999792983609/4503599627370496",
+        "raw_pair": [
+          0.5555555555555556,
+          0.4444444444444444
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 6,
+        "t_exact": "5/11",
+        "last_t": "8188362958855447/18014398509481983",
+        "raw_pair": [
+          0.45454545454545453,
+          0.5454545454545454
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 7,
+        "t_exact": "5/12",
+        "last_t": "2501999792983609/6004799503160661",
+        "raw_pair": [
+          0.4166666666666667,
+          0.5833333333333333
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 8,
+        "t_exact": "5/13",
+        "last_t": "5/13",
+        "raw_pair": [
+          0.38461538461538464,
+          0.6153846153846154
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 5,
+        "n": 9,
+        "t_exact": "5/14",
+        "last_t": "919101964769489/2573485501354569",
+        "raw_pair": [
+          0.35714285714285715,
+          0.6428571428571428
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 11,
+        "t_exact": "5/16",
+        "last_t": "5/16",
+        "raw_pair": [
+          0.3125,
+          0.6875
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 5,
+        "n": 12,
+        "t_exact": "5/17",
+        "last_t": "5298352502788819/18014398509481983",
+        "raw_pair": [
+          0.29411764705882354,
+          0.7058823529411764
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 13,
+        "t_exact": "5/18",
+        "last_t": "2501999792983609/9007199254740992",
+        "raw_pair": [
+          0.2777777777777778,
+          0.7222222222222222
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 14,
+        "t_exact": "5/19",
+        "last_t": "948126237341157/3602879701896397",
+        "raw_pair": [
+          0.2631578947368421,
+          0.736842105263158
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 16,
+        "t_exact": "5/21",
+        "last_t": "5/21",
+        "raw_pair": [
+          0.23809523809523808,
+          0.7619047619047619
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 5,
+        "n": 17,
+        "t_exact": "5/22",
+        "last_t": "8188362958855447/36028797018963967",
+        "raw_pair": [
+          0.22727272727272727,
+          0.7727272727272727
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 18,
+        "t_exact": "5/23",
+        "last_t": "7832347178035645/36028797018963969",
+        "raw_pair": [
+          0.21739130434782608,
+          0.782608695652174
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 5,
+        "n": 19,
+        "t_exact": "5/24",
+        "last_t": "7505999378950827/36028797018963967",
+        "raw_pair": [
+          0.20833333333333334,
+          0.7916666666666666
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 6,
+        "n": 1,
+        "t_exact": "6/7",
+        "last_t": "7720456504063707/9007199254740992",
+        "raw_pair": [
+          0.8571428571428571,
+          0.1428571428571429
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 6,
+        "n": 5,
+        "t_exact": "6/11",
+        "last_t": "1228254443828317/2251799813685248",
+        "raw_pair": [
+          0.5454545454545454,
+          0.4545454545454546
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 6,
+        "n": 7,
+        "t_exact": "6/13",
+        "last_t": "4157168886803535/9007199254740992",
+        "raw_pair": [
+          0.46153846153846156,
+          0.5384615384615384
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 6,
+        "n": 11,
+        "t_exact": "6/17",
+        "last_t": "6358023003346583/18014398509481983",
+        "raw_pair": [
+          0.35294117647058826,
+          0.6470588235294117
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 6,
+        "n": 13,
+        "t_exact": "6/19",
+        "last_t": "2844378712023471/9007199254740992",
+        "raw_pair": [
+          0.3157894736842105,
+          0.6842105263157895
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 6,
+        "n": 17,
+        "t_exact": "6/23",
+        "last_t": "1566469435607129/6004799503160661",
+        "raw_pair": [
+          0.2608695652173913,
+          0.7391304347826086
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 6,
+        "n": 19,
+        "t_exact": "6/25",
+        "last_t": "1080863910568919/4503599627370496",
+        "raw_pair": [
+          0.24,
+          0.76
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 1,
+        "t_exact": "7/8",
+        "last_t": "7/8",
+        "raw_pair": [
+          0.875,
+          0.125
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 7,
+        "n": 2,
+        "t_exact": "7/9",
+        "last_t": "7005599420354105/9007199254740992",
+        "raw_pair": [
+          0.7777777777777778,
+          0.2222222222222222
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 3,
+        "t_exact": "7/10",
+        "last_t": "3152519739159347/4503599627370496",
+        "raw_pair": [
+          0.7,
+          0.30000000000000004
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 4,
+        "t_exact": "7/11",
+        "last_t": "5731854071198813/9007199254740992",
+        "raw_pair": [
+          0.6363636363636364,
+          0.36363636363636365
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 5,
+        "t_exact": "7/12",
+        "last_t": "5254199565265579/9007199254740992",
+        "raw_pair": [
+          0.5833333333333334,
+          0.41666666666666663
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 6,
+        "t_exact": "7/13",
+        "last_t": "4850030367937457/9007199254740992",
+        "raw_pair": [
+          0.5384615384615384,
+          0.46153846153846156
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 8,
+        "t_exact": "7/15",
+        "last_t": "4203359652212463/9007199254740992",
+        "raw_pair": [
+          0.4666666666666667,
+          0.5333333333333333
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 9,
+        "t_exact": "7/16",
+        "last_t": "7/16",
+        "raw_pair": [
+          0.4375,
+          0.5625
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 7,
+        "n": 10,
+        "t_exact": "7/17",
+        "last_t": "3708846751952173/9007199254740992",
+        "raw_pair": [
+          0.4117647058823529,
+          0.5882352941176471
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 11,
+        "t_exact": "7/18",
+        "last_t": "1401119884070821/3602879701896397",
+        "raw_pair": [
+          0.3888888888888889,
+          0.6111111111111112
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 12,
+        "t_exact": "7/19",
+        "last_t": "7/19",
+        "raw_pair": [
+          0.3684210526315789,
+          0.631578947368421
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 7,
+        "n": 13,
+        "t_exact": "7/20",
+        "last_t": "3152519739159347/9007199254740992",
+        "raw_pair": [
+          0.35,
+          0.65
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 15,
+        "t_exact": "7/22",
+        "last_t": "5731854071198813/18014398509481985",
+        "raw_pair": [
+          0.3181818181818182,
+          0.6818181818181819
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 16,
+        "t_exact": "7/23",
+        "last_t": "685330378078119/2251799813685248",
+        "raw_pair": [
+          0.30434782608695654,
+          0.6956521739130435
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 17,
+        "t_exact": "7/24",
+        "last_t": "5254199565265579/18014398509481983",
+        "raw_pair": [
+          0.2916666666666667,
+          0.7083333333333333
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 18,
+        "t_exact": "7/25",
+        "last_t": "1261007895663739/4503599627370496",
+        "raw_pair": [
+          0.28,
+          0.72
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 19,
+        "t_exact": "7/26",
+        "last_t": "4850030367937457/18014398509481985",
+        "raw_pair": [
+          0.2692307692307692,
+          0.7307692307692308
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 7,
+        "n": 20,
+        "t_exact": "7/27",
+        "last_t": "7/27",
+        "raw_pair": [
+          0.25925925925925924,
+          0.7407407407407407
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 8,
+        "n": 1,
+        "t_exact": "8/9",
+        "last_t": "2001599834386887/2251799813685248",
+        "raw_pair": [
+          0.8888888888888888,
+          0.11111111111111116
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 8,
+        "n": 3,
+        "t_exact": "8/11",
+        "last_t": "3275345183542179/4503599627370496",
+        "raw_pair": [
+          0.7272727272727273,
+          0.2727272727272727
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 8,
+        "n": 5,
+        "t_exact": "8/13",
+        "last_t": "1385722962267845/2251799813685248",
+        "raw_pair": [
+          0.6153846153846154,
+          0.3846153846153846
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 8,
+        "n": 7,
+        "t_exact": "8/15",
+        "last_t": "4803839602528529/9007199254740992",
+        "raw_pair": [
+          0.5333333333333333,
+          0.4666666666666667
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 8,
+        "n": 9,
+        "t_exact": "8/17",
+        "last_t": "4238682002231055/9007199254740992",
+        "raw_pair": [
+          0.47058823529411764,
+          0.5294117647058824
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 8,
+        "n": 11,
+        "t_exact": "8/19",
+        "last_t": "948126237341157/2251799813685248",
+        "raw_pair": [
+          0.42105263157894735,
+          0.5789473684210527
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 8,
+        "n": 13,
+        "t_exact": "8/21",
+        "last_t": "857828500451523/2251799813685248",
+        "raw_pair": [
+          0.38095238095238093,
+          0.6190476190476191
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 8,
+        "n": 15,
+        "t_exact": "8/23",
+        "last_t": "1566469435607129/4503599627370496",
+        "raw_pair": [
+          0.34782608695652173,
+          0.6521739130434783
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 8,
+        "n": 17,
+        "t_exact": "8/25",
+        "last_t": "5764607523034235/18014398509481983",
+        "raw_pair": [
+          0.32,
+          0.6799999999999999
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 8,
+        "n": 19,
+        "t_exact": "8/27",
+        "last_t": "667199944795629/2251799813685248",
+        "raw_pair": [
+          0.2962962962962963,
+          0.7037037037037037
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 9,
+        "n": 1,
+        "t_exact": "9/10",
+        "last_t": "8106479329266893/9007199254740992",
+        "raw_pair": [
+          0.9,
+          0.09999999999999998
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 9,
+        "n": 2,
+        "t_exact": "9/11",
+        "last_t": "7369526662969903/9007199254740992",
+        "raw_pair": [
+          0.8181818181818182,
+          0.18181818181818177
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 9,
+        "n": 4,
+        "t_exact": "9/13",
+        "last_t": "3117876665102651/4503599627370496",
+        "raw_pair": [
+          0.6923076923076923,
+          0.3076923076923077
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 9,
+        "n": 5,
+        "t_exact": "9/14",
+        "last_t": "5790342378047781/9007199254740992",
+        "raw_pair": [
+          0.6428571428571429,
+          0.3571428571428571
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 9,
+        "n": 7,
+        "t_exact": "9/16",
+        "last_t": "9/16",
+        "raw_pair": [
+          0.5625,
+          0.4375
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 9,
+        "n": 8,
+        "t_exact": "9/17",
+        "last_t": "4768517252509937/9007199254740992",
+        "raw_pair": [
+          0.5294117647058824,
+          0.47058823529411764
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 9,
+        "n": 10,
+        "t_exact": "9/19",
+        "last_t": "8533136136070413/18014398509481985",
+        "raw_pair": [
+          0.47368421052631576,
+          0.5263157894736843
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 9,
+        "n": 11,
+        "t_exact": "9/20",
+        "last_t": "8106479329266893/18014398509481985",
+        "raw_pair": [
+          0.45,
+          0.55
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 9,
+        "n": 13,
+        "t_exact": "9/22",
+        "last_t": "387869824366837/948126237341157",
+        "raw_pair": [
+          0.4090909090909091,
+          0.5909090909090908
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 9,
+        "n": 14,
+        "t_exact": "9/23",
+        "last_t": "7049112460232081/18014398509481985",
+        "raw_pair": [
+          0.391304347826087,
+          0.6086956521739131
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 9,
+        "n": 16,
+        "t_exact": "9/25",
+        "last_t": "3242591731706757/9007199254740992",
+        "raw_pair": [
+          0.36,
+          0.64
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 9,
+        "n": 17,
+        "t_exact": "9/26",
+        "last_t": "3117876665102651/9007199254740992",
+        "raw_pair": [
+          0.34615384615384615,
+          0.6538461538461539
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 9,
+        "n": 19,
+        "t_exact": "9/28",
+        "last_t": "5790342378047781/18014398509481985",
+        "raw_pair": [
+          0.32142857142857145,
+          0.6785714285714286
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 9,
+        "n": 20,
+        "t_exact": "9/29",
+        "last_t": "5590675399494409/18014398509481985",
+        "raw_pair": [
+          0.3103448275862069,
+          0.6896551724137931
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 10,
+        "n": 1,
+        "t_exact": "10/11",
+        "last_t": "8188362958855447/9007199254740992",
+        "raw_pair": [
+          0.9090909090909091,
+          0.09090909090909094
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 10,
+        "n": 3,
+        "t_exact": "10/13",
+        "last_t": "6928614811339225/9007199254740992",
+        "raw_pair": [
+          0.7692307692307693,
+          0.23076923076923073
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 10,
+        "n": 7,
+        "t_exact": "10/17",
+        "last_t": "5298352502788819/9007199254740992",
+        "raw_pair": [
+          0.5882352941176471,
+          0.4117647058823529
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 10,
+        "n": 9,
+        "t_exact": "10/19",
+        "last_t": "4740631186705785/9007199254740992",
+        "raw_pair": [
+          0.5263157894736842,
+          0.4736842105263158
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 10,
+        "n": 11,
+        "t_exact": "10/21",
+        "last_t": "4289142502257615/9007199254740992",
+        "raw_pair": [
+          0.47619047619047616,
+          0.5238095238095238
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 10,
+        "n": 13,
+        "t_exact": "10/23",
+        "last_t": "1566469435607129/3602879701896397",
+        "raw_pair": [
+          0.43478260869565216,
+          0.5652173913043479
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 10,
+        "n": 17,
+        "t_exact": "10/27",
+        "last_t": "3335999723978145/9007199254740992",
+        "raw_pair": [
+          0.37037037037037035,
+          0.6296296296296297
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 10,
+        "n": 19,
+        "t_exact": "10/29",
+        "last_t": "1552965388748447/4503599627370496",
+        "raw_pair": [
+          0.3448275862068966,
+          0.6551724137931034
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 1,
+        "t_exact": "11/12",
+        "last_t": "8256599316845909/9007199254740992",
+        "raw_pair": [
+          0.9166666666666666,
+          0.08333333333333337
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 2,
+        "t_exact": "11/13",
+        "last_t": "7621476292473147/9007199254740992",
+        "raw_pair": [
+          0.8461538461538461,
+          0.15384615384615385
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 3,
+        "t_exact": "11/14",
+        "last_t": "7077085128725065/9007199254740992",
+        "raw_pair": [
+          0.7857142857142857,
+          0.2142857142857143
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 4,
+        "t_exact": "11/15",
+        "last_t": "6605279453476727/9007199254740992",
+        "raw_pair": [
+          0.7333333333333333,
+          0.2666666666666667
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 5,
+        "t_exact": "11/16",
+        "last_t": "11/16",
+        "raw_pair": [
+          0.6875,
+          0.3125
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 11,
+        "n": 6,
+        "t_exact": "11/17",
+        "last_t": "5828187753067701/9007199254740992",
+        "raw_pair": [
+          0.6470588235294118,
+          0.3529411764705882
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 7,
+        "t_exact": "11/18",
+        "last_t": "1376099886140985/2251799813685248",
+        "raw_pair": [
+          0.6111111111111112,
+          0.38888888888888884
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 8,
+        "t_exact": "11/19",
+        "last_t": "1303673576344091/2251799813685248",
+        "raw_pair": [
+          0.5789473684210527,
+          0.42105263157894735
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 9,
+        "t_exact": "11/20",
+        "last_t": "2476979795053773/4503599627370496",
+        "raw_pair": [
+          0.55,
+          0.44999999999999996
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 10,
+        "t_exact": "11/21",
+        "last_t": "4718056752483377/9007199254740992",
+        "raw_pair": [
+          0.5238095238095238,
+          0.47619047619047616
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 12,
+        "t_exact": "11/23",
+        "last_t": "4307790947919605/9007199254740992",
+        "raw_pair": [
+          0.4782608695652174,
+          0.5217391304347826
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 13,
+        "t_exact": "11/24",
+        "last_t": "8256599316845909/18014398509481985",
+        "raw_pair": [
+          0.4583333333333333,
+          0.5416666666666667
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 14,
+        "t_exact": "11/25",
+        "last_t": "7926335344172073/18014398509481985",
+        "raw_pair": [
+          0.44,
+          0.56
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 15,
+        "t_exact": "11/26",
+        "last_t": "846830699163683/2001599834386887",
+        "raw_pair": [
+          0.4230769230769231,
+          0.5769230769230769
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 16,
+        "t_exact": "11/27",
+        "last_t": "11/27",
+        "raw_pair": [
+          0.4074074074074074,
+          0.5925925925925926
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 11,
+        "n": 17,
+        "t_exact": "11/28",
+        "last_t": "1415417025745013/3602879701896397",
+        "raw_pair": [
+          0.39285714285714285,
+          0.6071428571428572
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 18,
+        "t_exact": "11/29",
+        "last_t": "3416523855246583/9007199254740992",
+        "raw_pair": [
+          0.3793103448275862,
+          0.6206896551724138
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 19,
+        "t_exact": "11/30",
+        "last_t": "6605279453476727/18014398509481983",
+        "raw_pair": [
+          0.36666666666666664,
+          0.6333333333333333
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 11,
+        "n": 20,
+        "t_exact": "11/31",
+        "last_t": "3196102961359707/9007199254740992",
+        "raw_pair": [
+          0.3548387096774194,
+          0.6451612903225806
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 12,
+        "n": 1,
+        "t_exact": "12/13",
+        "last_t": "4157168886803535/4503599627370496",
+        "raw_pair": [
+          0.9230769230769231,
+          0.07692307692307687
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 12,
+        "n": 5,
+        "t_exact": "12/17",
+        "last_t": "6358023003346583/9007199254740992",
+        "raw_pair": [
+          0.7058823529411765,
+          0.2941176470588235
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 12,
+        "n": 7,
+        "t_exact": "12/19",
+        "last_t": "2844378712023471/4503599627370496",
+        "raw_pair": [
+          0.631578947368421,
+          0.368421052631579
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 12,
+        "n": 11,
+        "t_exact": "12/23",
+        "last_t": "4699408306821387/9007199254740992",
+        "raw_pair": [
+          0.5217391304347826,
+          0.4782608695652174
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 12,
+        "n": 13,
+        "t_exact": "12/25",
+        "last_t": "1080863910568919/2251799813685248",
+        "raw_pair": [
+          0.48,
+          0.52
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 12,
+        "n": 17,
+        "t_exact": "12/29",
+        "last_t": "1490846773198509/3602879701896397",
+        "raw_pair": [
+          0.41379310344827586,
+          0.5862068965517242
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 12,
+        "n": 19,
+        "t_exact": "12/31",
+        "last_t": "3486657776028771/9007199254740992",
+        "raw_pair": [
+          0.3870967741935484,
+          0.6129032258064516
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 1,
+        "t_exact": "13/14",
+        "last_t": "4181913939701175/4503599627370496",
+        "raw_pair": [
+          0.9285714285714286,
+          0.0714285714285714
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 2,
+        "t_exact": "13/15",
+        "last_t": "1951559838527215/2251799813685248",
+        "raw_pair": [
+          0.8666666666666667,
+          0.1333333333333333
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 3,
+        "t_exact": "13/16",
+        "last_t": "13/16",
+        "raw_pair": [
+          0.8125,
+          0.1875
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 13,
+        "n": 4,
+        "t_exact": "13/17",
+        "last_t": "860982281703183/1125899906842624",
+        "raw_pair": [
+          0.7647058823529411,
+          0.23529411764705888
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 5,
+        "t_exact": "13/18",
+        "last_t": "6505199461757383/9007199254740992",
+        "raw_pair": [
+          0.7222222222222222,
+          0.2777777777777778
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 6,
+        "t_exact": "13/19",
+        "last_t": "6162820542717521/9007199254740992",
+        "raw_pair": [
+          0.6842105263157895,
+          0.3157894736842105
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 7,
+        "t_exact": "13/20",
+        "last_t": "5854679515581645/9007199254740992",
+        "raw_pair": [
+          0.65,
+          0.35
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 8,
+        "t_exact": "13/21",
+        "last_t": "1393971313233725/2251799813685248",
+        "raw_pair": [
+          0.6190476190476191,
+          0.38095238095238093
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 9,
+        "t_exact": "13/22",
+        "last_t": "5322435923256041/9007199254740992",
+        "raw_pair": [
+          0.5909090909090909,
+          0.40909090909090906
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 10,
+        "t_exact": "13/23",
+        "last_t": "5091025665723169/9007199254740992",
+        "raw_pair": [
+          0.5652173913043478,
+          0.4347826086956522
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 11,
+        "t_exact": "13/24",
+        "last_t": "4878899596318037/9007199254740992",
+        "raw_pair": [
+          0.5416666666666666,
+          0.45833333333333337
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 12,
+        "t_exact": "13/25",
+        "last_t": "1170935903116329/2251799813685248",
+        "raw_pair": [
+          0.52,
+          0.48
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 14,
+        "t_exact": "13/27",
+        "last_t": "667199944795629/1385722962267845",
+        "raw_pair": [
+          0.48148148148148145,
+          0.5185185185185186
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 15,
+        "t_exact": "13/28",
+        "last_t": "4181913939701175/9007199254740992",
+        "raw_pair": [
+          0.4642857142857143,
+          0.5357142857142857
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 16,
+        "t_exact": "13/29",
+        "last_t": "2018855005372981/4503599627370496",
+        "raw_pair": [
+          0.4482758620689655,
+          0.5517241379310345
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 17,
+        "t_exact": "13/30",
+        "last_t": "1951559838527215/4503599627370496",
+        "raw_pair": [
+          0.43333333333333335,
+          0.5666666666666667
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 18,
+        "t_exact": "13/31",
+        "last_t": "7554425181395671/18014398509481983",
+        "raw_pair": [
+          0.41935483870967744,
+          0.5806451612903225
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 13,
+        "n": 19,
+        "t_exact": "13/32",
+        "last_t": "13/32",
+        "raw_pair": [
+          0.40625,
+          0.59375
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 13,
+        "n": 20,
+        "t_exact": "13/33",
+        "last_t": "3548290615504027/9007199254740992",
+        "raw_pair": [
+          0.3939393939393939,
+          0.6060606060606061
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 14,
+        "n": 1,
+        "t_exact": "14/15",
+        "last_t": "4203359652212463/4503599627370496",
+        "raw_pair": [
+          0.9333333333333333,
+          0.06666666666666665
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 14,
+        "n": 3,
+        "t_exact": "14/17",
+        "last_t": "3708846751952173/4503599627370496",
+        "raw_pair": [
+          0.8235294117647058,
+          0.17647058823529416
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 14,
+        "n": 5,
+        "t_exact": "14/19",
+        "last_t": "6636883661388099/9007199254740992",
+        "raw_pair": [
+          0.7368421052631579,
+          0.26315789473684215
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 14,
+        "n": 9,
+        "t_exact": "14/23",
+        "last_t": "685330378078119/1125899906842624",
+        "raw_pair": [
+          0.6086956521739131,
+          0.3913043478260869
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 14,
+        "n": 11,
+        "t_exact": "14/25",
+        "last_t": "1261007895663739/2251799813685248",
+        "raw_pair": [
+          0.56,
+          0.43999999999999995
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 14,
+        "n": 13,
+        "t_exact": "14/27",
+        "last_t": "4670399613569403/9007199254740992",
+        "raw_pair": [
+          0.5185185185185185,
+          0.4814814814814815
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 14,
+        "n": 15,
+        "t_exact": "14/29",
+        "last_t": "8696606176991303/18014398509481983",
+        "raw_pair": [
+          0.4827586206896552,
+          0.5172413793103448
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 14,
+        "n": 17,
+        "t_exact": "14/31",
+        "last_t": "1162219258676257/2573485501354569",
+        "raw_pair": [
+          0.45161290322580644,
+          0.5483870967741935
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 14,
+        "n": 19,
+        "t_exact": "14/33",
+        "last_t": "1091781727847393/2573485501354569",
+        "raw_pair": [
+          0.42424242424242425,
+          0.5757575757575757
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 15,
+        "n": 1,
+        "t_exact": "15/16",
+        "last_t": "15/16",
+        "raw_pair": [
+          0.9375,
+          0.0625
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 15,
+        "n": 2,
+        "t_exact": "15/17",
+        "last_t": "1986882188545807/2251799813685248",
+        "raw_pair": [
+          0.8823529411764706,
+          0.11764705882352944
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 15,
+        "n": 4,
+        "t_exact": "15/19",
+        "last_t": "3555473390029339/4503599627370496",
+        "raw_pair": [
+          0.7894736842105263,
+          0.21052631578947367
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 15,
+        "n": 7,
+        "t_exact": "15/22",
+        "last_t": "6141272219141585/9007199254740992",
+        "raw_pair": [
+          0.6818181818181818,
+          0.31818181818181823
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 15,
+        "n": 8,
+        "t_exact": "15/23",
+        "last_t": "2937130191763367/4503599627370496",
+        "raw_pair": [
+          0.6521739130434783,
+          0.34782608695652173
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 15,
+        "n": 11,
+        "t_exact": "15/26",
+        "last_t": "2598230554252209/4503599627370496",
+        "raw_pair": [
+          0.5769230769230769,
+          0.42307692307692313
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 15,
+        "n": 13,
+        "t_exact": "15/28",
+        "last_t": "4825285315039817/9007199254740992",
+        "raw_pair": [
+          0.5357142857142857,
+          0.4642857142857143
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 15,
+        "n": 14,
+        "t_exact": "15/29",
+        "last_t": "4658896166245341/9007199254740992",
+        "raw_pair": [
+          0.5172413793103449,
+          0.48275862068965514
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 15,
+        "n": 16,
+        "t_exact": "15/31",
+        "last_t": "1089580555008991/2251799813685248",
+        "raw_pair": [
+          0.4838709677419355,
+          0.5161290322580645
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 15,
+        "n": 17,
+        "t_exact": "15/32",
+        "last_t": "15/32",
+        "raw_pair": [
+          0.46875,
+          0.53125
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 15,
+        "n": 19,
+        "t_exact": "15/34",
+        "last_t": "1986882188545807/4503599627370496",
+        "raw_pair": [
+          0.4411764705882353,
+          0.5588235294117647
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 16,
+        "n": 1,
+        "t_exact": "16/17",
+        "last_t": "4238682002231055/4503599627370496",
+        "raw_pair": [
+          0.9411764705882353,
+          0.05882352941176472
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 16,
+        "n": 3,
+        "t_exact": "16/19",
+        "last_t": "948126237341157/1125899906842624",
+        "raw_pair": [
+          0.8421052631578947,
+          0.1578947368421053
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 16,
+        "n": 5,
+        "t_exact": "16/21",
+        "last_t": "857828500451523/1125899906842624",
+        "raw_pair": [
+          0.7619047619047619,
+          0.23809523809523814
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 16,
+        "n": 7,
+        "t_exact": "16/23",
+        "last_t": "1566469435607129/2251799813685248",
+        "raw_pair": [
+          0.6956521739130435,
+          0.30434782608695654
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 16,
+        "n": 9,
+        "t_exact": "16/25",
+        "last_t": "5764607523034235/9007199254740992",
+        "raw_pair": [
+          0.64,
+          0.36
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 16,
+        "n": 11,
+        "t_exact": "16/27",
+        "last_t": "667199944795629/1125899906842624",
+        "raw_pair": [
+          0.5925925925925926,
+          0.40740740740740744
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 16,
+        "n": 13,
+        "t_exact": "16/29",
+        "last_t": "2484744621997515/4503599627370496",
+        "raw_pair": [
+          0.5517241379310345,
+          0.4482758620689655
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 16,
+        "n": 15,
+        "t_exact": "16/31",
+        "last_t": "1162219258676257/2251799813685248",
+        "raw_pair": [
+          0.5161290322580645,
+          0.4838709677419355
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 16,
+        "n": 17,
+        "t_exact": "16/33",
+        "last_t": "1091781727847393/2251799813685248",
+        "raw_pair": [
+          0.48484848484848486,
+          0.5151515151515151
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 16,
+        "n": 19,
+        "t_exact": "16/35",
+        "last_t": "8235153604334621/18014398509481985",
+        "raw_pair": [
+          0.45714285714285713,
+          0.5428571428571429
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 1,
+        "t_exact": "17/18",
+        "last_t": "4253399648072135/4503599627370496",
+        "raw_pair": [
+          0.9444444444444444,
+          0.05555555555555558
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 2,
+        "t_exact": "17/19",
+        "last_t": "8059073017399835/9007199254740992",
+        "raw_pair": [
+          0.8947368421052632,
+          0.10526315789473684
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 3,
+        "t_exact": "17/20",
+        "last_t": "7656119366529843/9007199254740992",
+        "raw_pair": [
+          0.85,
+          0.15000000000000002
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 4,
+        "t_exact": "17/21",
+        "last_t": "3645771126918973/4503599627370496",
+        "raw_pair": [
+          0.8095238095238095,
+          0.19047619047619047
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 5,
+        "t_exact": "17/22",
+        "last_t": "3480054257513565/4503599627370496",
+        "raw_pair": [
+          0.7727272727272727,
+          0.2272727272727273
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 6,
+        "t_exact": "17/23",
+        "last_t": "3328747550665149/4503599627370496",
+        "raw_pair": [
+          0.7391304347826086,
+          0.26086956521739135
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 7,
+        "t_exact": "17/24",
+        "last_t": "6380099472108203/9007199254740992",
+        "raw_pair": [
+          0.7083333333333334,
+          0.29166666666666663
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 8,
+        "t_exact": "17/25",
+        "last_t": "6124895493223875/9007199254740992",
+        "raw_pair": [
+          0.68,
+          0.31999999999999995
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 9,
+        "t_exact": "17/26",
+        "last_t": "5889322589638341/9007199254740992",
+        "raw_pair": [
+          0.6538461538461539,
+          0.34615384615384615
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 10,
+        "t_exact": "17/27",
+        "last_t": "5671199530762847/9007199254740992",
+        "raw_pair": [
+          0.6296296296296297,
+          0.37037037037037035
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 11,
+        "t_exact": "17/28",
+        "last_t": "5468656690378459/9007199254740992",
+        "raw_pair": [
+          0.6071428571428571,
+          0.3928571428571429
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 12,
+        "t_exact": "17/29",
+        "last_t": "5280082321744719/9007199254740992",
+        "raw_pair": [
+          0.5862068965517241,
+          0.4137931034482759
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 13,
+        "t_exact": "17/30",
+        "last_t": "2552039788843281/4503599627370496",
+        "raw_pair": [
+          0.5666666666666667,
+          0.43333333333333335
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 14,
+        "t_exact": "17/31",
+        "last_t": "1234857962343523/2251799813685248",
+        "raw_pair": [
+          0.5483870967741935,
+          0.4516129032258065
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 15,
+        "t_exact": "17/32",
+        "last_t": "17/32",
+        "raw_pair": [
+          0.53125,
+          0.46875
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 17,
+        "n": 16,
+        "t_exact": "17/33",
+        "last_t": "1160018085837855/2251799813685248",
+        "raw_pair": [
+          0.5151515151515151,
+          0.48484848484848486
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 18,
+        "t_exact": "17/35",
+        "last_t": "1249978672086505/2573485501354569",
+        "raw_pair": [
+          0.4857142857142857,
+          0.5142857142857142
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 19,
+        "t_exact": "17/36",
+        "last_t": "4253399648072135/9007199254740992",
+        "raw_pair": [
+          0.4722222222222222,
+          0.5277777777777778
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 17,
+        "n": 20,
+        "t_exact": "17/37",
+        "last_t": "17/37",
+        "raw_pair": [
+          0.4594594594594595,
+          0.5405405405405406
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 18,
+        "n": 1,
+        "t_exact": "18/19",
+        "last_t": "8533136136070413/9007199254740992",
+        "raw_pair": [
+          0.9473684210526315,
+          0.052631578947368474
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 18,
+        "n": 5,
+        "t_exact": "18/23",
+        "last_t": "7049112460232081/9007199254740992",
+        "raw_pair": [
+          0.782608695652174,
+          0.21739130434782605
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 18,
+        "n": 7,
+        "t_exact": "18/25",
+        "last_t": "3242591731706757/4503599627370496",
+        "raw_pair": [
+          0.72,
+          0.28
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 18,
+        "n": 11,
+        "t_exact": "18/29",
+        "last_t": "5590675399494409/9007199254740992",
+        "raw_pair": [
+          0.6206896551724138,
+          0.3793103448275862
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 18,
+        "n": 13,
+        "t_exact": "18/31",
+        "last_t": "5229986664043157/9007199254740992",
+        "raw_pair": [
+          0.5806451612903226,
+          0.4193548387096774
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 18,
+        "n": 17,
+        "t_exact": "18/35",
+        "last_t": "289517118902389/562949953421312",
+        "raw_pair": [
+          0.5142857142857142,
+          0.48571428571428577
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 18,
+        "n": 19,
+        "t_exact": "18/37",
+        "last_t": "4381880718522645/9007199254740992",
+        "raw_pair": [
+          0.4864864864864865,
+          0.5135135135135135
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 1,
+        "t_exact": "19/20",
+        "last_t": "4278419646001971/4503599627370496",
+        "raw_pair": [
+          0.95,
+          0.050000000000000044
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 2,
+        "t_exact": "19/21",
+        "last_t": "8149370754289469/9007199254740992",
+        "raw_pair": [
+          0.9047619047619048,
+          0.09523809523809523
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 3,
+        "t_exact": "19/22",
+        "last_t": "7778944810912675/9007199254740992",
+        "raw_pair": [
+          0.8636363636363636,
+          0.13636363636363635
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 4,
+        "t_exact": "19/23",
+        "last_t": "7440729819133863/9007199254740992",
+        "raw_pair": [
+          0.8260869565217391,
+          0.17391304347826086
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 5,
+        "t_exact": "19/24",
+        "last_t": "7130699410003285/9007199254740992",
+        "raw_pair": [
+          0.7916666666666666,
+          0.20833333333333337
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 6,
+        "t_exact": "19/25",
+        "last_t": "3422735716801577/4503599627370496",
+        "raw_pair": [
+          0.76,
+          0.24
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 7,
+        "t_exact": "19/26",
+        "last_t": "6582184070772263/9007199254740992",
+        "raw_pair": [
+          0.7307692307692307,
+          0.2692307692307693
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 8,
+        "t_exact": "19/27",
+        "last_t": "1584599868889619/2251799813685248",
+        "raw_pair": [
+          0.7037037037037037,
+          0.2962962962962963
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 9,
+        "t_exact": "19/28",
+        "last_t": "3056014032858551/4503599627370496",
+        "raw_pair": [
+          0.6785714285714286,
+          0.3214285714285714
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 10,
+        "t_exact": "19/29",
+        "last_t": "2950634238622049/4503599627370496",
+        "raw_pair": [
+          0.6551724137931034,
+          0.3448275862068966
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 11,
+        "t_exact": "19/30",
+        "last_t": "1426139882000657/2251799813685248",
+        "raw_pair": [
+          0.6333333333333333,
+          0.3666666666666667
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 12,
+        "t_exact": "19/31",
+        "last_t": "5520541478712221/9007199254740992",
+        "raw_pair": [
+          0.6129032258064516,
+          0.3870967741935484
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 13,
+        "t_exact": "19/32",
+        "last_t": "19/32",
+        "raw_pair": [
+          0.59375,
+          0.40625
+        ],
+        "calls": 3,
+        "reason": "candidate_by_separation"
+      },
+      {
+        "m": 19,
+        "n": 14,
+        "t_exact": "19/33",
+        "last_t": "5185963207275117/9007199254740992",
+        "raw_pair": [
+          0.5757575757575758,
+          0.4242424242424242
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 15,
+        "t_exact": "19/34",
+        "last_t": "2516717438824689/4503599627370496",
+        "raw_pair": [
+          0.5588235294117647,
+          0.4411764705882353
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 16,
+        "t_exact": "19/35",
+        "last_t": "4889622452573681/9007199254740992",
+        "raw_pair": [
+          0.5428571428571428,
+          0.4571428571428572
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 17,
+        "t_exact": "19/36",
+        "last_t": "4753799606668857/9007199254740992",
+        "raw_pair": [
+          0.5277777777777778,
+          0.4722222222222222
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 18,
+        "t_exact": "19/37",
+        "last_t": "4625318536218347/9007199254740992",
+        "raw_pair": [
+          0.5135135135135135,
+          0.4864864864864865
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 19,
+        "n": 20,
+        "t_exact": "19/39",
+        "last_t": "8776245427696351/18014398509481983",
+        "raw_pair": [
+          0.48717948717948717,
+          0.5128205128205128
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 20,
+        "n": 1,
+        "t_exact": "20/21",
+        "last_t": "4289142502257615/4503599627370496",
+        "raw_pair": [
+          0.9523809523809523,
+          0.04761904761904767
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 20,
+        "n": 3,
+        "t_exact": "20/23",
+        "last_t": "7832347178035645/9007199254740992",
+        "raw_pair": [
+          0.8695652173913043,
+          0.13043478260869568
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 20,
+        "n": 7,
+        "t_exact": "20/27",
+        "last_t": "3335999723978145/4503599627370496",
+        "raw_pair": [
+          0.7407407407407407,
+          0.2592592592592593
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 20,
+        "n": 9,
+        "t_exact": "20/29",
+        "last_t": "1552965388748447/2251799813685248",
+        "raw_pair": [
+          0.6896551724137931,
+          0.31034482758620685
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 20,
+        "n": 11,
+        "t_exact": "20/31",
+        "last_t": "5811096293381285/9007199254740992",
+        "raw_pair": [
+          0.6451612903225806,
+          0.3548387096774194
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 20,
+        "n": 13,
+        "t_exact": "20/33",
+        "last_t": "5458908639236965/9007199254740992",
+        "raw_pair": [
+          0.6060606060606061,
+          0.3939393939393939
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 20,
+        "n": 17,
+        "t_exact": "20/37",
+        "last_t": "2434378176957025/4503599627370496",
+        "raw_pair": [
+          0.5405405405405406,
+          0.45945945945945943
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      },
+      {
+        "m": 20,
+        "n": 19,
+        "t_exact": "20/39",
+        "last_t": "288692283805801/562949953421312",
+        "raw_pair": [
+          0.5128205128205128,
+          0.4871794871794872
+        ],
+        "calls": 3,
+        "reason": "repeated_violated_cut"
+      }
+    ]
+  },
+  "three_objectives": {
+    "image": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    "candidate": 0,
+    "search": {
+      "certified": false,
+      "proposed": false,
+      "claim": null,
+      "conditional_claim": null,
+      "reason": "unconfirmed_negative_master_margin",
+      "scope": "inconclusive",
+      "iters": 3,
+      "separation_calls": 3,
+      "cuts_added": 3,
+      "lam": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "separator_value": -1.0,
+      "strict_gap": null,
+      "stability_radius": null,
+      "master_margin": -0.3333333333333333,
+      "witness": [
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      ]
+    },
+    "trace": [
+      {
+        "weights": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "row": 1,
+        "residual_exact": "-6004799503160661/18014398509481984"
+      },
+      {
+        "weights": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "row": 2,
+        "residual_exact": "-1"
+      },
+      {
+        "weights": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "row": 3,
+        "residual_exact": "-1"
+      }
+    ],
+    "analytical_master_margin": "-1/3"
+  }
+}
